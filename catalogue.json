@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T16:27:07.144Z",
+ "publieLe": "2026-12-30T16:32:26.504Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -30,7 +30,22 @@
    "question": {
     "demande": "Qu’est-ce qu’un coût irrécupérable ?",
     "reponse": "Une dépense déjà faite",
-    "precision": "Perdue quoi qu’on décide, elle ne devrait pas peser dans le choix."
+    "precision": "Perdue quoi qu’on décide, elle ne devrait pas peser dans le choix.",
+    "leurres": [
+     "Une dépense impossible à prévoir",
+     "Une dette qu’on ne peut plus payer",
+     "Un prix trop élevé pour soi"
+    ]
+   },
+   "quiz": {
+    "demande": "Au théâtre, qui voit le plus des cinq premières pièces ?",
+    "reponse": "Ceux qui ont payé plein tarif",
+    "precision": "4,1 pièces en moyenne, contre 3,3 pour ceux qui ont eu une remise.",
+    "leurres": [
+     "Ceux qui ont eu 2 dollars de remise",
+     "Ceux qui ont eu 7 dollars de remise",
+     "Tous les groupes, à égalité"
+    ]
    },
    "sources": [
     {
@@ -101,7 +116,22 @@
    "question": {
     "demande": "Que dit la loi de Parkinson ?",
     "reponse": "Que le travail s’étale",
-    "precision": "Jusqu’à occuper tout le temps disponible."
+    "precision": "Jusqu’à occuper tout le temps disponible.",
+    "leurres": [
+     "Que le pire finit toujours par arriver",
+     "Que chacun monte jusqu’à son incompétence",
+     "Que 20 % du travail fait 80 % du résultat"
+    ]
+   },
+   "quiz": {
+    "demande": "De 1914 à 1928, la marine britannique perd deux tiers de ses navires. Et ses fonctionnaires ?",
+    "reponse": "Leur nombre augmente de 78 %",
+    "precision": "De 2 000 à 3 569, selon les chiffres de Parkinson.",
+    "leurres": [
+     "Leur nombre baisse d’un tiers",
+     "Leur nombre ne change pas",
+     "Leur nombre baisse de 78 %"
+    ]
    },
    "sources": [
     {
@@ -270,7 +300,22 @@
    "question": {
     "demande": "Dans une négociation, que fait le premier prix annoncé ?",
     "reponse": "Il attire le prix final",
-    "precision": "C’est l’effet d’ancrage. Les experts n’y échappent pas."
+    "precision": "C’est l’effet d’ancrage. Les experts n’y échappent pas.",
+    "leurres": [
+     "Il fait fuir l’acheteur",
+     "Il est vite oublié",
+     "Il affaiblit celui qui le donne"
+    ]
+   },
+   "quiz": {
+    "demande": "Dans une négociation, quand vaut-il mieux ne pas parler le premier ?",
+    "reponse": "Quand l’autre en sait bien plus que toi",
+    "precision": "Renseigne-toi d’abord.",
+    "leurres": [
+     "Quand l’objet vaut très cher",
+     "Quand c’est toi qui vends",
+     "Quand tu connais bien le marché"
+    ]
    },
    "sources": [
     {
@@ -319,7 +364,22 @@
    "question": {
     "demande": "Pourquoi le voleur de la Joconde connaissait-il si bien les lieux ?",
     "reponse": "Il avait travaillé à la vitrine du tableau",
-    "precision": "Vincenzo Peruggia connaissait déjà la maison."
+    "precision": "Vincenzo Peruggia connaissait déjà la maison.",
+    "leurres": [
+     "Il était gardien de nuit au Louvre",
+     "Il venait peindre des copies au musée",
+     "Il avait volé les plans du bâtiment"
+    ]
+   },
+   "quiz": {
+    "demande": "Où la Joconde est-elle réapparue, deux ans après le vol ?",
+    "reponse": "À Florence",
+    "precision": "Le voleur cherchait à la vendre à un antiquaire, Alfredo Geri.",
+    "leurres": [
+     "À Rome",
+     "À Londres",
+     "À New York"
+    ]
    },
    "sources": [
     {
@@ -490,7 +550,22 @@
    "question": {
     "demande": "Que cachaient les « neuf minutes vingt et une secondes » de la loi de 1911 ?",
     "reponse": "Le passage à l’heure de Greenwich",
-    "precision": "La France l’adoptait sans jamais écrire ce nom."
+    "precision": "La France l’adoptait sans jamais écrire ce nom.",
+    "leurres": [
+     "Le retard des horloges des gares",
+     "Le passage à l’heure d’été",
+     "Une erreur de l’Observatoire de Paris"
+    ]
+   },
+   "quiz": {
+    "demande": "En mars 1911, comment des horloges publiques prennent-elles la nouvelle heure ?",
+    "reponse": "Elles s’arrêtent, attendent, puis repartent",
+    "precision": "Neuf minutes et vingt et une secondes, dans la nuit du 10 au 11 mars.",
+    "leurres": [
+     "Elles avancent d’une heure d’un coup",
+     "Elles sonnent deux fois minuit",
+     "Elles ralentissent pendant une semaine"
+    ]
    },
    "sources": [
     {
@@ -650,7 +725,22 @@
    "question": {
     "demande": "Pourquoi a-t-on effacé dix jours du calendrier en 1582 ?",
     "reponse": "L’année y était trop longue",
-    "precision": "De 11 minutes environ, soit un jour de décalage tous les 130 ans."
+    "precision": "De 11 minutes environ, soit un jour de décalage tous les 130 ans.",
+    "leurres": [
+     "L’année y était trop courte",
+     "On avait oublié des années bissextiles",
+     "On voulait suivre le calendrier anglais"
+    ]
+   },
+   "quiz": {
+    "demande": "Quel pays attend 1752 pour changer de calendrier ?",
+    "reponse": "L’Angleterre",
+    "precision": "Il faut y effacer onze jours : le lendemain du 2 septembre est un 14.",
+    "leurres": [
+     "La France",
+     "L’Espagne",
+     "La Pologne"
+    ]
    },
    "sources": [
     {
@@ -737,7 +827,22 @@
    "question": {
     "demande": "Pour retenir une liste de mots, vaut-il mieux l’apprendre le matin ou le soir ?",
     "reponse": "Le soir, avant de dormir",
-    "precision": "Le sommeil sert surtout s’il vient dans les heures qui suivent."
+    "precision": "Le sommeil sert surtout s’il vient dans les heures qui suivent.",
+    "leurres": [
+     "Le matin, l’esprit reposé",
+     "Le soir, même sans dormir ensuite",
+     "Peu importe l’heure"
+    ]
+   },
+   "quiz": {
+    "demande": "Que donne une nuit blanche juste après avoir appris des mots ?",
+    "reponse": "On en oublie plus, même reposé ensuite",
+    "precision": "Deux jours après, il en manque plus qu’après une nuit de sommeil.",
+    "leurres": [
+     "On les retient mieux que les autres",
+     "On rattrape tout la nuit suivante",
+     "On en oublie autant que d’habitude"
+    ]
    },
    "sources": [
     {
@@ -925,7 +1030,22 @@
    "question": {
     "demande": "Quelle forme donner à un plan pour avoir plus de chances de le suivre ?",
     "reponse": "« Si… alors »",
-    "precision": "Si telle situation se présente, alors je ferai telle chose."
+    "precision": "Si telle situation se présente, alors je ferai telle chose.",
+    "leurres": [
+     "« Il faut que… »",
+     "« Je vais essayer de… »",
+     "« Un jour, je… »"
+    ]
+   },
+   "quiz": {
+    "demande": "Sans plan précis, combien de fois une bonne intention est-elle suivie d’un acte ?",
+    "reponse": "Une fois sur deux environ",
+    "precision": "53 % du temps, pour le sport ou un dépistage par exemple.",
+    "leurres": [
+     "Une fois sur dix environ",
+     "Une fois sur cinq environ",
+     "Neuf fois sur dix environ"
+    ]
    },
    "sources": [
     {
@@ -968,7 +1088,22 @@
    "question": {
     "demande": "En moyenne, combien de jours faut-il pour prendre une habitude ?",
     "reponse": "Environ 66 jours",
-    "precision": "Avec de grands écarts, de 18 à 254."
+    "precision": "Avec de grands écarts, de 18 à 254.",
+    "leurres": [
+     "Environ 21 jours",
+     "Environ 40 jours",
+     "Environ 100 jours"
+    ]
+   },
+   "quiz": {
+    "demande": "Tu prends une habitude et tu sautes un jour. Que faire ?",
+    "reponse": "Reprendre le lendemain, c’est tout",
+    "precision": "Manquer une fois ne change pas grand-chose.",
+    "leurres": [
+     "Repartir de zéro, au premier jour",
+     "Faire le double le lendemain",
+     "Attendre le début du mois suivant"
+    ]
    },
    "sources": [
     {
@@ -1018,7 +1153,22 @@
    "question": {
     "demande": "D’où viennent les cornes qu’on prête aux casques vikings ?",
     "reponse": "D’un opéra de Wagner",
-    "precision": "De ses costumes, à Bayreuth, en 1876."
+    "precision": "De ses costumes, à Bayreuth, en 1876.",
+    "leurres": [
+     "D’une saga islandaise",
+     "D’une tapisserie normande",
+     "D’un film muet"
+    ]
+   },
+   "quiz": {
+    "demande": "À quoi ressemble le casque viking retrouvé à Gjermundbu, en Norvège ?",
+    "reponse": "Une calotte de fer, avec des lunettes",
+    "precision": "Arrondie et sans cornes. Les lunettes de métal protégeaient les yeux.",
+    "leurres": [
+     "Un bonnet de cuir, avec des cornes",
+     "Un casque de bronze, avec des ailes",
+     "Un cône de fer, avec des plumes"
+    ]
    },
    "sources": [
     {
@@ -1068,7 +1218,22 @@
    "question": {
     "demande": "Qui a ramené en Espagne le dernier navire de Magellan ?",
     "reponse": "Juan Sebastián Elcano",
-    "precision": "En 1522. Magellan était mort aux Philippines l’année précédente."
+    "precision": "En 1522. Magellan était mort aux Philippines l’année précédente.",
+    "leurres": [
+     "Amerigo Vespucci",
+     "Vasco de Gama",
+     "Hernán Cortés"
+    ]
+   },
+   "quiz": {
+    "demande": "Où Magellan est-il mort ?",
+    "reponse": "Aux Philippines",
+    "precision": "Sur l’île de Mactan, le 27 avril 1521, en attaquant les hommes du chef Lapu-Lapu.",
+    "leurres": [
+     "En Espagne, à son retour",
+     "Au large du Brésil",
+     "En Inde"
+    ]
    },
    "sources": [
     {
@@ -1183,9 +1348,24 @@
    ],
    "retenir": "Avant de t’inquiéter, trie : est-ce que ça dépend de toi ?",
    "question": {
-    "demande": "Pour Épictète, ta réputation dépend-elle de toi ?",
-    "reponse": "Non",
-    "precision": "Il la range avec le corps, les biens et les honneurs, qui ne dépendent pas de nous."
+    "demande": "Pour Épictète, qu’est-ce qui dépend de toi ?",
+    "reponse": "Tes opinions et tes désirs",
+    "precision": "Et aussi ta volonté et tes refus. Pas ton corps, tes biens, ta réputation ni les honneurs.",
+    "leurres": [
+     "Ton corps et ta santé",
+     "Ta réputation et les honneurs",
+     "Tes biens et ton argent"
+    ]
+   },
+   "quiz": {
+    "demande": "Que se dire, selon Épictète, devant ce qui ne dépend pas de nous ?",
+    "reponse": "« Il n’y a rien là qui me regarde, moi »",
+    "precision": "Une réponse à garder toute prête.",
+    "leurres": [
+     "« Tout finit toujours par s’arranger »",
+     "« Ce qui me résiste me rend plus fort »",
+     "« J’aurais dû m’y préparer davantage »"
+    ]
    },
    "sources": [
     {
@@ -1295,7 +1475,22 @@
    "question": {
     "demande": "Quelle question pose le navire de Thésée ?",
     "reponse": "Est-ce encore le même navire ?",
-    "precision": "Une fois toutes ses planches remplacées, une à une."
+    "precision": "Une fois toutes ses planches remplacées, une à une.",
+    "leurres": [
+     "Qui a construit ce navire ?",
+     "Thésée a-t-il vraiment existé ?",
+     "Combien de temps un navire peut-il durer ?"
+    ]
+   },
+   "quiz": {
+    "demande": "Qui raconte que les Athéniens ont gardé le navire de Thésée ?",
+    "reponse": "Plutarque",
+    "precision": "Bien des siècles plus tard : Thésée est un héros de mythe.",
+    "leurres": [
+     "Homère",
+     "Hérodote",
+     "Sophocle"
+    ]
    },
    "sources": [
     {
@@ -1453,7 +1648,22 @@
    "question": {
     "demande": "Dans le film des deux équipes, quelle part des spectateurs n’a pas vu le gorille ?",
     "reponse": "La moitié",
-    "precision": "Ils étaient occupés à compter les passes d’une équipe."
+    "precision": "Ils étaient occupés à compter les passes d’une équipe.",
+    "leurres": [
+     "Un sur dix",
+     "Un sur quatre",
+     "Presque tous"
+    ]
+   },
+   "quiz": {
+    "demande": "Dans le film des deux équipes, qui a vu le gorille le plus souvent ?",
+    "reponse": "Ceux qui suivaient l’équipe en noir",
+    "precision": "Il était de la couleur qu’ils surveillaient.",
+    "leurres": [
+     "Ceux qui suivaient l’équipe en blanc",
+     "Ceux qui suivaient les deux équipes",
+     "Les deux groupes, à égalité"
+    ]
    },
    "sources": [
     {
@@ -1525,7 +1735,22 @@
    "question": {
     "demande": "Une semaine après, qui retrouve le plus, ceux qui ont relu ou ceux qui se sont testés ?",
     "reponse": "Ceux qui se sont testés",
-    "precision": "56 % du texte, contre 42 % en relisant."
+    "precision": "56 % du texte, contre 42 % en relisant.",
+    "leurres": [
+     "Ceux qui ont relu",
+     "Ceux qui se sentaient les plus sûrs",
+     "Les deux groupes, à égalité"
+    ]
+   },
+   "quiz": {
+    "demande": "Dans la seconde expérience sur la mémoire, qui a le plus oublié ?",
+    "reponse": "Ceux qui étaient les plus sûrs d’eux",
+    "precision": "C’étaient aussi ceux qui avaient le plus relu.",
+    "leurres": [
+     "Ceux qui doutaient le plus d’eux",
+     "Ceux qui avaient le moins relu",
+     "Ceux qui s’étaient testés"
+    ]
    },
    "sources": [
     {
@@ -1572,7 +1797,22 @@
    "question": {
     "demande": "Comment sait-on que la Lune s’éloigne de 3,8 cm par an ?",
     "reponse": "En chronométrant un laser",
-    "precision": "Il fait l’aller-retour jusqu’aux réflecteurs laissés par les missions Apollo."
+    "precision": "Il fait l’aller-retour jusqu’aux réflecteurs laissés par les missions Apollo.",
+    "leurres": [
+     "En comparant de vieilles photos",
+     "En suivant une sonde en orbite",
+     "En mesurant sa taille au télescope"
+    ]
+   },
+   "quiz": {
+    "demande": "Qu’est-ce qui éloigne la Lune de la Terre ?",
+    "reponse": "Les marées",
+    "precision": "La Terre entraîne le renflement des océans, qui tire la Lune à son tour.",
+    "leurres": [
+     "La chaleur du Soleil",
+     "Les chutes de météorites",
+     "L’attraction de Mars"
+    ]
    },
    "sources": [
     {
@@ -1623,7 +1863,22 @@
    "question": {
     "demande": "Combien de temps met la lumière du Soleil pour nous parvenir ?",
     "reponse": "8 minutes et 19 secondes",
-    "precision": "Pour près de 150 millions de kilomètres."
+    "precision": "Pour près de 150 millions de kilomètres.",
+    "leurres": [
+     "8 secondes et 19 centièmes",
+     "1 minute et 28 secondes",
+     "1 heure et 23 minutes"
+    ]
+   },
+   "quiz": {
+    "demande": "Si le Soleil s’éteignait maintenant, que verrait-on ici ?",
+    "reponse": "Rien de changé pendant huit minutes",
+    "precision": "Les derniers rayons seraient déjà en route.",
+    "leurres": [
+     "Le noir, tout de suite",
+     "Un ciel rouge pendant huit jours",
+     "Une lumière qui baisse pendant un an"
+    ]
    },
    "sources": [
     {
@@ -1849,7 +2104,22 @@
    "question": {
     "demande": "Pourquoi le ciel rougit-il quand le Soleil se couche ?",
     "reponse": "Le bleu s’est perdu en route",
-    "precision": "La lumière traverse plus d’air, qui éparpille le bleu et laisse passer le rouge."
+    "precision": "La lumière traverse plus d’air, qui éparpille le bleu et laisse passer le rouge.",
+    "leurres": [
+     "Le Soleil se refroidit",
+     "L’air du soir est plus chaud",
+     "La mer renvoie ses reflets"
+    ]
+   },
+   "quiz": {
+    "demande": "De quelle couleur est le ciel de Mars dans la journée ?",
+    "reponse": "Orangé",
+    "precision": "C’est le soir, autour du Soleil, qu’il devient bleu.",
+    "leurres": [
+     "Bleu",
+     "Vert",
+     "Noir"
+    ]
    },
    "sources": [
     {
@@ -1962,7 +2232,22 @@
    "question": {
     "demande": "Dans un saut à la Fosbury, qu’est-ce qui peut passer sous la barre ?",
     "reponse": "Le centre de gravité du sauteur",
-    "precision": "Son corps passe au-dessus, une partie après l’autre."
+    "precision": "Son corps passe au-dessus, une partie après l’autre.",
+    "leurres": [
+     "La jambe d’appel du sauteur",
+     "Le dos du sauteur",
+     "Rien, tout passe au-dessus"
+    ]
+   },
+   "quiz": {
+    "demande": "Où le monde découvre-t-il le saut de Dick Fosbury ?",
+    "reponse": "Aux Jeux de Mexico, en 1968",
+    "precision": "Il y franchit 2,24 m, record olympique.",
+    "leurres": [
+     "Aux Jeux de Rome, en 1960",
+     "Aux Jeux de Tokyo, en 1964",
+     "Aux Jeux de Munich, en 1972"
+    ]
    },
    "sources": [
     {
@@ -2009,7 +2294,22 @@
    "question": {
     "demande": "D’où viennent les 42,195 km du marathon ?",
     "reponse": "Des Jeux de Londres, en 1908",
-    "precision": "C’est la distance entre le château de Windsor et la loge royale du stade."
+    "precision": "C’est la distance entre le château de Windsor et la loge royale du stade.",
+    "leurres": [
+     "Des premiers Jeux modernes, en 1896",
+     "De la Grèce antique",
+     "Des Jeux de Paris, en 1924"
+    ]
+   },
+   "quiz": {
+    "demande": "En quelle année les 42,195 km deviennent-ils la règle du marathon ?",
+    "reponse": "En 1921",
+    "precision": "L’année d’avant, à Anvers, les coureurs faisaient encore 42,750 km.",
+    "leurres": [
+     "En 1896",
+     "En 1908",
+     "En 1948"
+    ]
    },
    "sources": [
     {
@@ -2186,7 +2486,22 @@
    "question": {
     "demande": "Quelle règle a gagné les deux tournois de Robert Axelrod ?",
     "reponse": "Donnant-donnant",
-    "precision": "Coopérer d’abord, puis faire ce que l’autre vient de faire."
+    "precision": "Coopérer d’abord, puis faire ce que l’autre vient de faire.",
+    "leurres": [
+     "Toujours trahir",
+     "Toujours coopérer",
+     "Jouer au hasard"
+    ]
+   },
+   "quiz": {
+    "demande": "Au tout premier tour, que fait le programme qui gagne ?",
+    "reponse": "Il coopère",
+    "precision": "Ensuite, il refait ce que l’autre vient de faire.",
+    "leurres": [
+     "Il trahit",
+     "Il passe son tour",
+     "Il tire au sort"
+    ]
    },
    "sources": [
     {
@@ -2296,7 +2611,22 @@
    "question": {
     "demande": "Dans le dessin de Minard, que dit la largeur du trait ?",
     "reponse": "Le nombre d’hommes",
-    "precision": "Il en montre 422 000 au départ, 100 000 à Moscou et 10 000 au retour."
+    "precision": "Il en montre 422 000 au départ, 100 000 à Moscou et 10 000 au retour.",
+    "leurres": [
+     "La distance parcourue",
+     "Le froid qu’il faisait",
+     "La vitesse de l’armée"
+    ]
+   },
+   "quiz": {
+    "demande": "Quand l’armée de Napoléon fait demi-tour à Moscou, où en est-elle ?",
+    "reponse": "Elle a perdu les trois quarts de ses hommes",
+    "precision": "De 422 000 à 100 000, d’après le dessin de Minard. Le froid n’est pas seul en cause.",
+    "leurres": [
+     "Elle est presque au complet",
+     "Elle a perdu un homme sur dix",
+     "Elle a grossi grâce aux renforts"
+    ]
    },
    "sources": [
     {
@@ -2339,7 +2669,22 @@
    "question": {
     "demande": "Sur les avions rentrés, que signale une zone presque intacte ?",
     "reponse": "Un point faible",
-    "precision": "Les avions touchés à cet endroit ne sont pas rentrés."
+    "precision": "Les avions touchés à cet endroit ne sont pas rentrés.",
+    "leurres": [
+     "Un endroit bien blindé",
+     "Une zone jamais visée",
+     "Un pilote très habile"
+    ]
+   },
+   "quiz": {
+    "demande": "Comment s’appelle le piège qui consiste à ne regarder que les gagnants ?",
+    "reponse": "Le biais du survivant",
+    "precision": "Ceux qui ont échoué ne sont plus là pour le raconter.",
+    "leurres": [
+     "L’effet d’ancrage",
+     "Le coût irrécupérable",
+     "La loi de Parkinson"
+    ]
    },
    "sources": [
     {
@@ -2523,7 +2868,22 @@
    "question": {
     "demande": "Que filmait la première webcam ?",
     "reponse": "Une cafetière",
-    "precision": "À l’université de Cambridge, pour savoir à distance s’il restait du café."
+    "precision": "À l’université de Cambridge, pour savoir à distance s’il restait du café.",
+    "leurres": [
+     "Un aquarium",
+     "Un parking",
+     "Une salle de cours"
+    ]
+   },
+   "quiz": {
+    "demande": "Pourquoi des chercheurs de Cambridge ont-ils filmé leur cafetière ?",
+    "reponse": "Pour ne plus monter l’escalier pour rien",
+    "precision": "Ceux qui travaillaient ailleurs la trouvaient souvent vide.",
+    "leurres": [
+     "Pour surprendre un voleur de café",
+     "Pour gagner un concours d’informatique",
+     "Pour savoir qui buvait le plus"
+    ]
    },
    "sources": [
     {
@@ -2572,7 +2932,22 @@
    "question": {
     "demande": "Pourquoi l’insecte de 1947 n’est-il pas à l’origine du mot « bug » ?",
     "reponse": "Le mot existait déjà",
-    "precision": "Edison parlait de « bugs » dans les années 1870. La note du cahier est un clin d’œil."
+    "precision": "Edison parlait de « bugs » dans les années 1870. La note du cahier est un clin d’œil.",
+    "leurres": [
+     "Le cahier de bord est un faux",
+     "Il n’y avait pas d’insecte",
+     "Le mot n’apparaît qu’en 1960"
+    ]
+   },
+   "quiz": {
+    "demande": "Dans les années 1870, qui appelait déjà « bugs » les défauts de ses inventions ?",
+    "reponse": "Thomas Edison",
+    "precision": "Environ soixante-dix ans avant l’insecte de Harvard.",
+    "leurres": [
+     "Alexander Graham Bell",
+     "Samuel Morse",
+     "Nikola Tesla"
+    ]
    },
    "sources": [
     {
@@ -2618,7 +2993,22 @@
    "question": {
     "demande": "Pourquoi règle-t-on les horloges des satellites GPS un peu trop lentes ?",
     "reponse": "Le temps passe plus vite là-haut",
-    "precision": "Elles prendraient sinon 38 microsecondes d’avance par jour."
+    "precision": "Elles prendraient sinon 38 microsecondes d’avance par jour.",
+    "leurres": [
+     "Le temps passe plus lentement là-haut",
+     "Leur signal met du temps à arriver",
+     "Le froid de l’espace les accélère"
+    ]
+   },
+   "quiz": {
+    "demande": "Sans correction, de combien l’erreur du GPS grandirait-elle chaque jour ?",
+    "reponse": "D’environ 10 kilomètres",
+    "precision": "La position serait déjà fausse au bout de deux minutes.",
+    "leurres": [
+     "D’environ 10 mètres",
+     "D’environ 100 mètres",
+     "D’environ 1 000 kilomètres"
+    ]
    },
    "sources": [
     {
