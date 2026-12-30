@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T11:08:27.214Z",
+ "publieLe": "2026-12-30T16:27:07.144Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -116,6 +116,70 @@
    "verifiee": "2026-12-29",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "la-premiere-greve",
+   "titre": "La première grève connue",
+   "categorie": "business",
+   "etiquettes": [
+    "travail",
+    "Égypte",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "recit"
+   },
+   "repere": {
+    "annee": -1157,
+    "environ": true,
+    "fait": "Les artisans des tombes royales d’Égypte cessent le travail"
+   },
+   "paragraphes": [
+    "Des hommes qui bâtissent les tombes des pharaons posent leurs outils. Ils passent les postes de garde en criant : « Nous avons faim ! »",
+    "La scène se passe en Égypte, vers 1157 av. J.-C. Ces hommes vivent à Deir el-Médineh, un village d’artisans très qualifiés, et on les paie en rations. Or, en l’an 29 de Ramsès III, les rations n’arrivent plus. Ils vont s’asseoir derrière un temple et n’en bougent pas. Ils disent que la faim et la soif les ont menés là, qu’ils n’ont plus ni vêtements, ni poisson, ni légumes.",
+    "Les autorités finissent par verser le grain dû. Quelques jours plus tard, tout recommence. Les mois suivants aussi, de temple en temple. On leur répond un jour qu’il n’y a plus rien dans les greniers, et on leur donne une demi-ration.",
+    "Le scribe de la tombe, Amennakht, note tout sur un papyrus, aujourd’hui à Turin. Le musée y voit la première grève dont on ait une trace écrite. La dernière qu’il raconte a lieu en janvier de l’année suivante."
+   ],
+   "retenir": "La plus vieille grève connue vient d’une paie en retard, et on la connaît parce qu’un scribe a tout noté.",
+   "question": {
+    "demande": "Pourquoi les artisans des tombes royales d’Égypte cessent-ils le travail sous Ramsès III ?",
+    "reponse": "Leurs rations n’arrivent plus",
+    "precision": "C’est leur paie, et ils disent avoir faim et soif.",
+    "leurres": [
+     "Leurs outils sont trop usés",
+     "Leurs journées sont trop longues",
+     "Leur chef les a insultés"
+    ]
+   },
+   "quiz": {
+    "demande": "Où s’assoient les ouvriers de Deir el-Médineh pour protester ?",
+    "reponse": "Derrière un temple",
+    "precision": "Celui de Thoutmosis III, puis d’autres les jours suivants.",
+    "leurres": [
+     "Au bord du Nil",
+     "Devant une pyramide",
+     "Dans le palais du roi"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Museo Egizio",
+     "titre": "Highlights: Turin Strike Papyrus",
+     "editeur": "Turin Papyrus Online Platform",
+     "court": "Museo Egizio, Turin",
+     "lien": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+    },
+    {
+     "auteur": "Paul Frandsen, traducteur du papyrus",
+     "titre": "Records of the strike in Egypt under Ramses III",
+     "editeur": "libcom.org",
+     "annee": 2007,
+     "lien": "https://libcom.org/article/records-strike-egypt-under-ramses-iii-c1157bce"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "le-premier-prix",
@@ -269,6 +333,129 @@
    "verifiee": "2026-12-28",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "la-girafe-de-l-empereur",
+   "titre": "Une girafe pour l’empereur de Chine",
+   "categorie": "culture-generale",
+   "etiquettes": [
+    "Chine",
+    "Afrique",
+    "exploration",
+    "Moyen Âge"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "girafe-en-mer",
+    "annotation": "une girafe, en route pour la Chine",
+    "image": {
+     "description": "Une girafe blanche dépasse du pont d’un grand navire chinois.",
+     "formes": [
+      {
+       "d": "M176 190H184V372H176Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M60 200C100 190 140 190 172 196V336C130 330 90 332 48 342C62 296 66 246 60 200Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M62 236L172 230M62 270L172 264M58 304L172 298",
+       "trait": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M236 372V318C236 306 242 298 252 294L262 212L254 206L256 196L250 190L255 187L261 194L268 184L273 187L270 198L298 212C304 216 302 224 294 224L280 222L286 298C298 306 304 316 304 330V372H292V338H250V372Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.2,
+        0.7
+       ]
+      },
+      {
+       "d": "M26 340L52 366H318L356 330L340 400C336 414 328 420 316 420H74C60 420 52 414 48 402Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M0 418C30 408 50 428 80 418S130 408 160 418 210 428 240 418 290 408 320 418 360 424 380 418V446H0Z",
+       "plein": "encre",
+       "epaisseur": 4,
+       "opacite": 0.25
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "lignesTitre": 2,
+     "vignette": "196 178 176 252",
+     "demi": "14 180 352 246"
+    }
+   },
+   "repere": {
+    "annee": 1414,
+    "fait": "La flotte de Zheng He reçoit une girafe pour l’empereur de Chine"
+   },
+   "paragraphes": [
+    "En 1414, une partie de la flotte chinoise de l’amiral Zheng He est au Bengale. Elle y croise des ambassadeurs de Malindi, une ville de la côte africaine. Dans leurs cadeaux, il y a des girafes. Les Chinois en rapportent une. Malindi en envoie une autre un an plus tard, avec un zèbre et un oryx.",
+    "À la cour, on y voit un qilin, une bête de légende souvent comparée à la licorne. Pour l’empereur Yongle, dont le pouvoir est encore discuté, c’est un signe qui tombe bien. L’historienne Sally Church pense pourtant qu’il n’y a pas vraiment cru. Il demande en tout cas à un artiste de peindre l’animal.",
+    "Ces voyages sont à la mesure du cadeau. L’un d’eux réunit une soixantaine de très grands navires, une centaine de plus petits et près de 30 000 personnes. Christophe Colomb ne partira qu’à la fin du siècle.",
+    "Yongle meurt en 1424. En 1433, la Chine arrête ces voyages, et les grands navires pourrissent à quai."
+   ],
+   "retenir": "En 1414, bien avant Christophe Colomb, une girafe d’Afrique partait déjà en bateau pour la Chine.",
+   "question": {
+    "demande": "Pour quel animal de légende a-t-on pris la girafe arrivée en Chine au XVe siècle ?",
+    "reponse": "Un qilin",
+    "precision": "Une bête imaginaire, souvent comparée à la licorne.",
+    "leurres": [
+     "Un dragon",
+     "Un phénix",
+     "Un tigre blanc"
+    ]
+   },
+   "quiz": {
+    "demande": "D’où venaient les ambassadeurs qui ont offert la girafe à la flotte chinoise en 1414 ?",
+    "reponse": "De Malindi, en Afrique",
+    "precision": "Les Chinois les ont rencontrés au Bengale.",
+    "leurres": [
+     "De Ceylan, en Asie",
+     "D’Ormuz, en Perse",
+     "D’Aden, en Arabie"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Sarah Zielinski",
+     "titre": "The giraffes that sailed to medieval China",
+     "editeur": "Science News",
+     "annee": 2013,
+     "court": "Science News, 2013",
+     "lien": "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"
+    },
+    {
+     "auteur": "Kat Eschner",
+     "titre": "The Peculiar Story of Giraffes in 1400s China",
+     "editeur": "Smithsonian Magazine",
+     "annee": 2017,
+     "lien": "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/"
+    },
+    {
+     "auteur": "Samuel Wilson",
+     "titre": "The Emperor’s Giraffe",
+     "editeur": "Natural History, repris par le John Jay College",
+     "annee": 1992,
+     "lien": "https://jjcweb.jjay.cuny.edu/history/worldspring09/giraffe.html"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "la-loi-qui-evite-greenwich",
@@ -567,6 +754,149 @@
    "publieeLe": "2026-12-30"
   },
   {
+   "id": "dix-mille-heures",
+   "titre": "10 000 heures pour devenir expert",
+   "categorie": "developpement-personnel",
+   "etiquettes": [
+    "idée reçue",
+    "apprentissage",
+    "musique"
+   ],
+   "figure": {
+    "gabarit": "idee-recue",
+    "barre": "10 000 heures",
+    "dessin": "heures-de-violon",
+    "annotation": "heures de violon avant 20 ans",
+    "image": {
+     "description": "Avant 20 ans, les meilleurs et les bons violonistes ont joué 11 000 heures, les moins avancés 6 000.",
+     "formes": [
+      {
+       "d": "M22 234H358V264H22Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.1,
+        0.6
+       ]
+      },
+      {
+       "d": "M22 306H358V336H22Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M22 378H205.3V408H22Z",
+       "plein": "encre",
+       "epaisseur": 4
+      }
+     ],
+     "mots": [
+      {
+       "texte": "les meilleurs",
+       "x": 22,
+       "y": 224
+      },
+      {
+       "texte": "11 000",
+       "x": 358,
+       "y": 224,
+       "graisse": "700",
+       "ancre": "fin"
+      },
+      {
+       "texte": "les bons",
+       "x": 22,
+       "y": 296
+      },
+      {
+       "texte": "11 000",
+       "x": 358,
+       "y": 296,
+       "graisse": "700",
+       "ancre": "fin"
+      },
+      {
+       "texte": "les moins avancés",
+       "x": 22,
+       "y": 368
+      },
+      {
+       "texte": "6 000",
+       "x": 358,
+       "y": 368,
+       "graisse": "700",
+       "ancre": "fin"
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336
+     },
+     "vignette": "14 200 156 223",
+     "demi": "14 206 352 210"
+    }
+   },
+   "repere": {
+    "annee": 2008,
+    "fait": "Un livre lance la règle des 10 000 heures"
+   },
+   "paragraphes": [
+    "En 1993, Anders Ericsson et ses collègues interrogent trente élèves violonistes de Berlin-Ouest, partagés en trois groupes selon leur niveau. Plus le groupe est fort, plus il a accumulé d’heures de travail, seul avec son violon.",
+    "En 2008, Malcolm Gladwell en tire une règle dans un livre à succès : 10 000 heures, ce serait le nombre magique de l’expert.",
+    "Ericsson n’est pas d’accord. Il faut un long entraînement, écrit-il, mais rien dans son étude ne montre un nombre magique. Pour gagner un concours international de piano, il l’estime plutôt à 25 000 heures.",
+    "En 2019, une autre équipe refait l’enquête avec 39 violonistes. Les moins avancés avaient joué 6 000 heures en moyenne avant 20 ans. Les bons, 11 000. Les meilleurs, 11 000 aussi. L’entraînement sépare donc toujours les moins avancés des autres. Mais entre les bons et les meilleurs, ce n’est plus lui qui fait la différence."
+   ],
+   "retenir": "S’entraîner compte beaucoup, mais aucun nombre d’heures ne garantit d’y arriver.",
+   "question": {
+    "demande": "Que répond le chercheur Anders Ericsson à la règle des 10 000 heures, tirée de son étude ?",
+    "reponse": "Qu’aucun nombre n’est magique",
+    "precision": "Pour gagner un concours international de piano, il parle plutôt de 25 000 heures.",
+    "leurres": [
+     "Que 5 000 heures suffisent",
+     "Qu’elle ne vaut que pour le sport",
+     "Que seul le talent compte"
+    ]
+   },
+   "quiz": {
+    "demande": "Dans l’étude de 2019, combien d’heures les meilleurs violonistes avaient-ils jouées avant 20 ans, en moyenne ?",
+    "reponse": "11 000 heures",
+    "precision": "Autant que ceux qui étaient seulement bons.",
+    "leurres": [
+     "4 000 heures",
+     "18 000 heures",
+     "25 000 heures"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Brooke Macnamara et Megha Maitra",
+     "titre": "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Römer (1993)",
+     "editeur": "Royal Society Open Science",
+     "annee": 2019,
+     "court": "Macnamara et Maitra, 2019",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745"
+    },
+    {
+     "auteur": "Anders Ericsson et Kyle Harwell",
+     "titre": "Deliberate Practice and Proposed Limits on the Effects of Practice on the Acquisition of Expert Performance",
+     "editeur": "Frontiers in Psychology",
+     "annee": 2019,
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6824411"
+    },
+    {
+     "auteur": "Phys.org",
+     "titre": "Researchers suggest amount of practice is not what differentiates great musicians from the merely good",
+     "editeur": "Science X",
+     "annee": 2019,
+     "lien": "https://phys.org/news/2019-08-amount-differentiates-great-musicians-good.amp"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
    "id": "si-alors",
    "titre": "Si… alors, pour passer à l’acte",
    "categorie": "developpement-personnel",
@@ -753,6 +1083,83 @@
    "publieeLe": "2026-12-29"
   },
   {
+   "id": "une-guerre-de-38-minutes",
+   "titre": "La guerre qui a duré 38 minutes",
+   "categorie": "histoire",
+   "etiquettes": [
+    "Zanzibar",
+    "Afrique",
+    "Royaume-Uni"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "38 min"
+    ],
+    "annotation": "et environ 500 morts ou blessés"
+   },
+   "repere": {
+    "annee": 1896,
+    "mois": 8,
+    "jour": 27,
+    "fait": "La marine britannique bombarde le palais de Zanzibar"
+   },
+   "paragraphes": [
+    "Le 27 août 1896, à 9 h 02, cinq navires britanniques ouvrent le feu sur le palais du sultan de Zanzibar, une île au large de l’Afrique de l’Est. Vers 9 h 40, c’est fini.",
+    "Deux jours plus tôt, le sultan Hamad est mort. Khalid, un membre de sa famille, s’est aussitôt installé au palais, sans l’accord des Britanniques. Ils lui donnent jusqu’à 9 heures pour partir. Il reste, avec près de 3 000 hommes.",
+    "Sous les obus, Khalid se réfugie au consulat d’Allemagne, qui le fera sortir de l’île en secret. Les Britanniques mettent un autre sultan sur le trône, Hamoud.",
+    "La durée varie selon les récits, de 38 à 45 minutes, parce que les navires n’ont pas noté la même heure pour les derniers tirs. Le bilan aussi : environ 500 morts pour les uns, 500 morts et blessés pour les autres, tous du côté de Zanzibar. En face, un seul blessé."
+   ],
+   "retenir": "La guerre la plus courte connue a fait environ 500 victimes : sa durée ne dit rien de son prix.",
+   "question": {
+    "demande": "Pourquoi la marine britannique bombarde-t-elle le palais de Zanzibar en 1896 ?",
+    "reponse": "Un sultan s’est installé sans son accord",
+    "precision": "Khalid s’est installé au palais à la mort de Hamad, le 25 août, et refuse d’en partir.",
+    "leurres": [
+     "Un navire anglais a été capturé",
+     "Un traité de commerce a été rompu",
+     "Un consul anglais a été enlevé"
+    ]
+   },
+   "quiz": {
+    "demande": "Où Khalid, le sultan bombardé de Zanzibar, trouve-t-il refuge ?",
+    "reponse": "Au consulat allemand",
+    "precision": "Les Allemands lui font ensuite quitter l’île en secret.",
+    "leurres": [
+     "Au consulat français",
+     "Dans une mosquée",
+     "Sur un navire américain"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Alf Wilkinson",
+     "titre": "The shortest war in history: The Anglo-Zanzibar War of 1896",
+     "editeur": "Historical Association",
+     "annee": 2014,
+     "court": "Historical Association, 2014",
+     "lien": "https://www.history.org.uk/secondary/resource/7950"
+    },
+    {
+     "auteur": "Forces News",
+     "titre": "Was this the shortest ever war in military history?",
+     "editeur": "BFBS",
+     "annee": 2021,
+     "lien": "https://www.forcesnews.com/news/was-shortest-ever-war-military-history"
+    },
+    {
+     "auteur": "Ben Johnson",
+     "titre": "The Shortest War in History",
+     "editeur": "Historic UK",
+     "annee": 2015,
+     "lien": "https://historic-uk.com/HistoryUK/HistoryofBritain/The-Shortest-War-in-History"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
    "id": "ce-qui-depend-de-toi",
    "titre": "Ce qui dépend de toi",
    "categorie": "philosophie",
@@ -793,6 +1200,71 @@
    "verifiee": "2026-12-29",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "le-reve-du-papillon",
+   "titre": "L’homme qui rêvait d’être un papillon",
+   "categorie": "philosophie",
+   "etiquettes": [
+    "rêve",
+    "Chine",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "recit"
+   },
+   "repere": {
+    "annee": -320,
+    "environ": true,
+    "fait": "En Chine, Zhuangzi rêve qu’il est un papillon"
+   },
+   "paragraphes": [
+    "Un homme rêve qu’il est un papillon. Il vole, il est content, il ne sait plus rien de l’homme. Puis il se réveille.",
+    "Cet homme est Zhuangzi, un penseur chinois de la fin du IVe siècle avant notre ère. Le voilà de nouveau lui-même, et étonné de l’être. Car il ne peut plus trancher : est-ce lui qui vient de rêver du papillon, ou le papillon qui rêve maintenant de lui ?",
+    "L’histoire tient en quelques lignes, à la fin d’un chapitre qui demande comment on sait ce que l’on sait. Elle ne donne pas la réponse. Elle dit seulement qu’entre l’homme et le papillon il doit bien y avoir une différence, et que passer de l’un à l’autre s’appelle « la transformation des choses ».",
+    "De Zhuangzi, on ne sait presque rien en dehors du livre qui porte son nom. Et ce livre a eu plusieurs mains : on ignore même s’il en a écrit lui-même les plus anciens chapitres."
+   ],
+   "retenir": "Se sentir sûr de soi ne prouve rien. Dans le rêve aussi, on est sûr.",
+   "question": {
+    "demande": "Au réveil de son rêve de papillon, que se demande Zhuangzi ?",
+    "reponse": "S’il n’est pas un papillon qui rêve",
+    "precision": "Un papillon qui rêverait, à cet instant, d’être Zhuangzi.",
+    "leurres": [
+     "Si un papillon peut faire des rêves",
+     "Si son rêve annonce sa propre mort",
+     "S’il pourra refaire le même rêve"
+    ]
+   },
+   "quiz": {
+    "demande": "Comment s’appelle, dans le Zhuangzi, le passage du papillon à l’homme ?",
+    "reponse": "La transformation des choses",
+    "precision": "Ce sont les derniers mots de l’histoire.",
+    "leurres": [
+     "Le partage des âmes",
+     "Le sommeil des sages",
+     "La grande illusion"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Zhuangzi",
+     "titre": "Zhuāngzǐ: Butterfly Dream",
+     "editeur": "University of California, San Diego",
+     "annee": 2016,
+     "court": "Zhuangzi",
+     "lien": "https://pages.ucsd.edu/~dkjordan/chin/LaoJuang/ButterflyDream-e.html"
+    },
+    {
+     "auteur": "Chad Hansen",
+     "titre": "Zhuangzi",
+     "editeur": "Stanford Encyclopedia of Philosophy",
+     "annee": 2024,
+     "lien": "https://plato.stanford.edu/entries/zhuangzi/"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "toujours-le-meme-navire",
@@ -837,6 +1309,122 @@
    "verifiee": "2026-12-28",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "la-porte-qui-fait-oublier",
+   "titre": "C’est la porte qui fait oublier",
+   "categorie": "psychologie",
+   "etiquettes": [
+    "idée reçue",
+    "mémoire",
+    "attention"
+   ],
+   "figure": {
+    "gabarit": "idee-recue",
+    "barre": "la porte",
+    "dessin": "porte-ouverte",
+    "annotation": "de l’autre côté, un autre décor",
+    "image": {
+     "description": "Une porte ouverte dans un mur sombre laisse voir une pièce toute blanche.",
+     "formes": [
+      {
+       "d": "M0 206H380V446H0Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M130 232H250V446H130Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.2,
+        0.7
+       ]
+      },
+      {
+       "d": "M130 232L70 248V446H130Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "cercle": [
+        82,
+        346,
+        6
+       ],
+       "plein": "encre",
+       "epaisseur": 4
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "vignette": "62 212 162 231",
+     "demi": "20 214 330 231"
+    }
+   },
+   "repere": {
+    "annee": 2021,
+    "mois": 3,
+    "fait": "Quatre expériences remettent en cause l’oubli au passage d’une porte"
+   },
+   "paragraphes": [
+    "Tu te lèves pour aller chercher quelque chose. Tu passes la porte, et tu ne sais plus quoi.",
+    "En 2011, l’équipe de Gabriel Radvansky semble tenir la coupable. Des volontaires déplacent des objets d’une table à l’autre, dans un décor virtuel puis dans de vraies pièces. Ils s’en souviennent moins bien après une porte qu’après la même distance dans une seule pièce. Revenir dans la première pièce n’y change rien.",
+    "En 2021, une autre équipe recommence, avec des pièces toutes identiques. Sur 29 personnes, la porte n’a aucun effet. Les chercheurs demandent alors à 45 autres de compter à rebours en même temps, et là, elles confondent davantage les objets après une porte. Sur l’ensemble des quatre expériences, l’effet annoncé n’apparaît pas.",
+    "Leur explication : ce n’est pas tant la porte qui compte que le changement de décor, surtout quand la tête est déjà pleine. Ils prennent l’exemple d’un ascenseur. Passer du parking aux boutiques devrait faire oublier plus que passer d’un étage de boutiques à un autre."
+   ],
+   "retenir": "Pour ne pas oublier en route, évite surtout de penser à autre chose en changeant de pièce.",
+   "question": {
+    "demande": "Dans l’étude de 2021 sur les portes, dans quel cas passer d’une pièce à l’autre brouillait-il la mémoire ?",
+    "reponse": "Quand on comptait en même temps",
+    "precision": "Un calcul difficile à voix haute. Sans lui, passer une porte ne changeait rien.",
+    "leurres": [
+     "Quand on courait d’une salle à l’autre",
+     "Quand la porte se refermait derrière soi",
+     "Quand la lumière était éteinte"
+    ]
+   },
+   "quiz": {
+    "demande": "Selon l’étude de 2011, que se passe-t-il quand on revient dans la première pièce ?",
+    "reponse": "La mémoire n’est pas meilleure",
+    "precision": "On ne s’y souvenait pas mieux que dans la deuxième.",
+    "leurres": [
+     "La mémoire revient aussitôt",
+     "La mémoire revient à moitié",
+     "La mémoire se met à inventer"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Jessica McFadyen et ses collègues",
+     "titre": "Doorways do not always cause forgetting: a multimodal investigation",
+     "editeur": "BMC Psychology",
+     "annee": 2021,
+     "court": "McFadyen, 2021",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7938580"
+    },
+    {
+     "auteur": "Jessica McFadyen et Oliver Baumann",
+     "titre": "Analysis: It’s not just doorways that make us forget what we came for in the next room",
+     "editeur": "UCL News",
+     "annee": 2021,
+     "lien": "https://www.ucl.ac.uk/news/2021/mar/analysis-its-not-just-doorways-make-us-forget-what-we-came-next-room"
+    },
+    {
+     "auteur": "Christian Jarrett",
+     "titre": "How walking through a doorway increases forgetting",
+     "editeur": "British Psychological Society",
+     "annee": 2011,
+     "lien": "https://www.bps.org.uk/research-digest/how-walking-through-doorway-increases-forgetting"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "le-gorille-invisible",
@@ -1052,6 +1640,76 @@
    "publieeLe": "2026-12-29"
   },
   {
+   "id": "mesurer-la-terre-avec-une-ombre",
+   "titre": "Mesurer la Terre avec une ombre",
+   "categorie": "sciences",
+   "etiquettes": [
+    "Terre",
+    "Égypte",
+    "Antiquité",
+    "géométrie"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "1/50"
+    ],
+    "annotation": "du tour de la Terre, d’Alexandrie à Syène"
+   },
+   "repere": {
+    "annee": -240,
+    "environ": true,
+    "fait": "Ératosthène calcule le tour de la Terre"
+   },
+   "paragraphes": [
+    "À Syène, dans le sud de l’Égypte, il y a un puits dont le Soleil éclaire tout le fond, à midi, le jour du solstice d’été. Il est alors juste au-dessus. Ératosthène, qui dirige la bibliothèque d’Alexandrie, en a entendu parler par des voyageurs.",
+    "Le même jour, à la même heure, à Alexandrie, un bâton planté droit fait une ombre. Le Soleil y est donc un peu penché, de 7,2 degrés. C’est un cinquantième de cercle. Comme ses rayons arrivent parallèles, cet écart vient de la Terre, qui est ronde : d’une ville à l’autre, on a fait un cinquantième du tour.",
+    "Il y a environ 5 000 stades entre les deux villes. Cinquante fois plus donne 250 000 stades. Reste à savoir ce que valait un stade, et on en discute encore. Avec 185 mètres, on arrive à 46 000 kilomètres, soit 15 % de trop. La Terre en fait 40 000.",
+    "Ses contemporains le surnommaient « Bêta », la deuxième lettre de leur alphabet : très bon partout, mais jamais tout à fait le premier."
+   ],
+   "retenir": "Une ombre, une distance et un peu de géométrie suffisent à mesurer ce qu’on ne peut pas parcourir.",
+   "question": {
+    "demande": "Qu’a mesuré Ératosthène à Alexandrie pour calculer le tour de la Terre ?",
+    "reponse": "L’angle d’une ombre à midi",
+    "precision": "7,2 degrés, soit un cinquantième de cercle, le jour où le Soleil éclaire le fond d’un puits à Syène.",
+    "leurres": [
+     "La hauteur de la marée",
+     "La durée d’une éclipse",
+     "La position d’une étoile"
+    ]
+   },
+   "quiz": {
+    "demande": "Pourquoi appelait-on Ératosthène « Bêta » ?",
+    "reponse": "On le disait deuxième en tout",
+    "precision": "Bêta est la deuxième lettre de l’alphabet grec.",
+    "leurres": [
+     "Il était le deuxième enfant",
+     "Il bégayait en public",
+     "Il signait d’une seule lettre"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Alan Chodos",
+     "titre": "June, ca. 240 B.C. Eratosthenes Measures the Earth",
+     "editeur": "APS News, American Physical Society",
+     "annee": 2006,
+     "court": "APS News, 2006",
+     "lien": "https://aps.org/publications/apsnews/200606/history.cfm"
+    },
+    {
+     "auteur": "Todd Thompson",
+     "titre": "Aristarchus and Eratosthenes",
+     "editeur": "Ohio State University",
+     "annee": 2014,
+     "lien": "https://www.astronomy.ohio-state.edu/thompson.1847/1101/lecture_aristarchus.html"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
    "id": "sur-mars-le-soir-est-bleu",
    "titre": "Sur Mars, le soir est bleu",
    "categorie": "sciences",
@@ -1214,6 +1872,70 @@
    "publieeLe": "2026-12-30"
   },
   {
+   "id": "le-champion-etait-cuisinier",
+   "titre": "Le cuisinier champion olympique",
+   "categorie": "sport",
+   "etiquettes": [
+    "jeux Olympiques",
+    "Grèce",
+    "Antiquité",
+    "course"
+   ],
+   "figure": {
+    "gabarit": "recit"
+   },
+   "repere": {
+    "annee": -776,
+    "fait": "Koroibos, un cuisinier, gagne la course à Olympie"
+   },
+   "paragraphes": [
+    "Le premier vainqueur olympique dont on connaît le nom est un cuisinier. Il s’appelle Koroibos, et il gagne une course à pied à Olympie, en 776 av. J.-C.",
+    "Il vient d’Élis, en Grèce. Ce jour-là, il n’y a ni lutte, ni disque, ni chars : dans les premiers temps, les Jeux n’ont qu’une seule épreuve et un seul vainqueur. C’est le stadion, une course en ligne droite d’un peu moins de 200 mètres.",
+    "On donne souvent 776 av. J.-C. comme l’année des premiers Jeux. C’est surtout celle du premier nom. Un auteur grec, Aristodème d’Élis, pensait qu’il y avait déjà eu 27 fêtes olympiques avant celle-là, sans que personne note qui avait gagné."
+   ],
+   "retenir": "776 av. J.-C. n’est pas forcément l’année des premiers Jeux, mais celle du premier nom de vainqueur connu.",
+   "legende": "On raconte qu’il reçut une pomme, et que la couronne d’olivier ne serait venue qu’aux septièmes Jeux.",
+   "question": {
+    "demande": "Quel était le métier de Koroibos, premier vainqueur olympique connu ?",
+    "reponse": "Cuisinier",
+    "precision": "Il venait d’Élis, et il a gagné la course à pied de 776 av. J.-C.",
+    "leurres": [
+     "Soldat",
+     "Berger",
+     "Forgeron"
+    ]
+   },
+   "quiz": {
+    "demande": "Quelle épreuve disputait-on aux tout premiers Jeux d’Olympie ?",
+    "reponse": "Une course de moins de 200 mètres",
+    "precision": "En ligne droite. On l’appelait le stadion.",
+    "leurres": [
+     "Une course de chars à quatre chevaux",
+     "Un combat de lutte à mains nues",
+     "Un lancer de disque en pierre"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Olympedia",
+     "titre": "Koroibos",
+     "editeur": "OlyMADMen",
+     "court": "Olympedia",
+     "lien": "https://www.olympedia.org/athletes/2800497"
+    },
+    {
+     "auteur": "Konstantine Panegyres",
+     "titre": "Nude Athletes and Fights to the Death: The Ancient Olympics",
+     "editeur": "University of Melbourne",
+     "annee": 2024,
+     "lien": "https://blogs.unimelb.edu.au/shaps-research/?p=14086"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
    "id": "passer-la-barre-de-dos",
    "titre": "Passer la barre en lui tournant le dos",
    "categorie": "sport",
@@ -1314,6 +2036,125 @@
    "verifiee": "2026-12-29",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "ceder-au-centre",
+   "titre": "Céder au centre pour encercler",
+   "categorie": "strategie",
+   "etiquettes": [
+    "bataille",
+    "Rome",
+    "Carthage",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "cannes",
+    "annotation": "l’armée d’Hannibal, qui se referme",
+    "image": {
+     "description": "Le bloc des Romains avance dans une poche blanche, que ferme la cavalerie.",
+     "formes": [
+      {
+       "d": "M132 214H248V338C230 356 212 364 190 364S150 356 132 338Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M74 232H112V340C130 372 156 386 190 386S250 372 268 340V232H306V350C286 402 240 424 190 424S94 402 74 350Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.2,
+        0.7
+       ]
+      },
+      {
+       "d": "M112 182H184V198H112ZM196 182H268V198H196Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.6,
+        1
+       ]
+      },
+      {
+       "d": "M172 240H208V296H228L190 336L152 296H172Z",
+       "plein": "fond",
+       "epaisseur": 4
+      }
+     ],
+     "mots": [
+      {
+       "texte": "cavalerie",
+       "x": 284,
+       "y": 196
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "lignesTitre": 2,
+     "vignette": "98 172 184 263",
+     "demi": "14 176 352 246"
+    }
+   },
+   "repere": {
+    "annee": -216,
+    "mois": 8,
+    "jour": 2,
+    "fait": "À Cannes, Hannibal encercle une armée plus nombreuse que la sienne"
+   },
+   "paragraphes": [
+    "Le 2 août 216 av. J.-C., dans le sud de l’Italie, Rome a réuni 80 000 fantassins et 6 000 cavaliers. En face, Hannibal a 40 000 fantassins et 10 000 cavaliers.",
+    "Il dispose son infanterie en croissant, la bosse tournée vers l’ennemi. Au milieu, une ligne mince de Gaulois et d’Ibères. Aux deux bouts, en réserve, ses Africains lourdement armés.",
+    "Les Romains foncent sur le milieu, qui plie. Ils le poursuivent, se serrent vers le centre, avancent encore. Quand ils ont assez avancé, les Africains sont sur leurs deux flancs et se tournent vers eux. Pendant ce temps, la cavalerie d’Hannibal a chassé celle de Rome. Elle revient et charge par-derrière.",
+    "Polybe, l’historien grec qui raconte la bataille, compte 70 000 morts chez les Romains et moins de 6 000 chez Hannibal. D’autres estimations descendent à 50 000 morts romains.",
+    "Pour Polybe, c’est l’élan des Romains qui les a perdus : ils se sont jetés dans l’espace qu’on leur laissait."
+   ],
+   "retenir": "À Cannes, les Romains s’enferment eux-mêmes en poussant là où l’adversaire recule.",
+   "question": {
+    "demande": "À Cannes, comment Hannibal encercle-t-il une armée plus nombreuse que la sienne ?",
+    "reponse": "Son centre recule, ses ailes se referment",
+    "precision": "Les Romains poursuivent le centre et se retrouvent pris des deux côtés, puis par-derrière.",
+    "leurres": [
+     "Il attaque de nuit pendant leur sommeil",
+     "Il les attire dans un défilé de montagne",
+     "Il coupe le pont derrière leur armée"
+    ]
+   },
+   "quiz": {
+    "demande": "Qui ferme le piège de Cannes en attaquant les Romains par-derrière ?",
+    "reponse": "La cavalerie",
+    "precision": "Elle a d’abord chassé les cavaliers romains.",
+    "leurres": [
+     "Les éléphants",
+     "Les archers",
+     "Les Gaulois"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Polybe",
+     "titre": "Histoires, livre III, traduction anglaise d’Evelyn Shuckburgh",
+     "editeur": "Macmillan, repris par Fordham University",
+     "annee": 1889,
+     "court": "Polybe, Histoires, livre III",
+     "lien": "https://sourcebooks.web.fordham.edu/ancient/polybius-cannae.asp"
+    },
+    {
+     "auteur": "Evan Andrews",
+     "titre": "Ancient Rome’s Darkest Day: The Battle of Cannae",
+     "editeur": "History",
+     "annee": 2016,
+     "lien": "https://history.com/articles/ancient-romes-darkest-day-the-battle-of-cannae"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "donnant-donnant",
@@ -1512,6 +2353,144 @@
    "verifiee": "2026-12-28",
    "minutes": 1,
    "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "la-machine-d-anticythere",
+   "titre": "Des engrenages au fond de la mer",
+   "categorie": "technologie",
+   "etiquettes": [
+    "Grèce",
+    "astronomie",
+    "invention",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "engrenages",
+    "annotation": "une des 30 roues dentées retrouvées",
+    "image": {
+     "description": "Une grande roue dentée de bronze, mangée par la mer, entraîne une petite roue blanche.",
+     "formes": [
+      {
+       "d": "M272 312L283.9 315.5L283.8 319.4L271.6 321.9L270.9 327.9L282.2 333.1L281.5 337L269 337.7L267.5 343.6L277.9 350.3L276.7 354L264.3 352.9L261.9 358.5L271.3 366.7L269.5 370.2L257.4 367.4L254.2 372.6L262.4 382L260.1 385.2L248.5 380.6L244.6 385.3L251.4 395.8L248.7 398.7L237.8 392.5L233.3 396.6L238.5 408L235.4 410.4L225.6 402.8L220.6 406.2L224 418.2L220.7 420.1L212 411.2L206.5 413.9L208.3 426.2L204.7 427.7L197.3 417.6L191.6 419.5L191.5 431.9L187.7 432.9L181.9 421.8L175.9 422.9L174.1 435.2L170.3 435.6L166.1 423.8L160 424L156.5 435.9L152.6 435.8L150.1 423.6L144.1 422.9L138.9 434.2L135 433.5L134.3 421L128.4 419.5L121.7 429.9L118 428.7L119.1 416.3L113.5 413.9L105.3 423.3L101.8 421.5L104.6 409.4L99.4 406.2L90 414.4L86.8 412.1L91.4 400.5L86.7 396.6L76.2 403.4L73.3 400.7L79.5 389.8L75.4 385.3L64 390.5L61.6 387.4L69.2 377.6L65.8 372.6L53.8 376L51.9 372.7L60.8 364L58.1 358.5L45.8 360.3L44.3 356.7L54.4 349.3L52.5 343.6L40.1 343.5L39.1 339.7L50.2 333.9L49.1 327.9L36.8 326.1L36.4 322.3L48.2 318.1L48 312L36.1 308.5L36.2 304.6L48.4 302.1L49.1 296.1L37.8 290.9L38.5 287L51 286.3L52.5 280.4L42.1 273.7L43.3 270L55.7 271.1L58.1 265.5L48.7 257.3L50.5 253.8L62.6 256.6L65.8 251.4L57.6 242L59.9 238.8L71.5 243.4L75.4 238.7L68.6 228.2L71.3 225.3L82.2 231.5L86.7 227.4L81.5 216L84.6 213.6L94.4 221.2L99.4 217.8L96 205.8L99.3 203.9L108 212.8L113.5 210.1L111.7 197.8L115.3 196.3L122.7 206.4L128.4 204.5L128.5 192.1L132.3 191.1L138.1 202.2L144.1 201.1L145.9 188.8L149.7 188.4L153.9 200.2L160 200L163.5 188.1L167.4 188.2L169.9 200.4L175.9 201.1L181.1 189.8L185 190.5L185.7 203L191.6 204.5L198.3 194.1L202 195.3L200.9 207.7L206.5 210.1L214.7 200.7L218.2 202.5L215.4 214.6L220.6 217.8L230 209.6L233.2 211.9L228.6 223.5L233.3 227.4L243.8 220.6L246.7 223.3L240.5 234.2L244.6 238.7L256 233.5L258.4 236.6L250.8 246.4L254.2 251.4L266.2 248L268.1 251.3L259.2 260L261.9 265.5L274.2 263.7L275.7 267.3L265.6 274.7L267.5 280.4L279.9 280.5L280.9 284.3L269.8 290.1L270.9 296.1L283.2 297.9L283.6 301.7L271.8 305.9Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M194.2 323.3L246.9 326A88 88 0 0 1 174 398.9L171.3 346.2A36 36 0 0 0 194.2 323.3Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M148.7 346.2L146 398.9A88 88 0 0 1 73.1 326L125.8 323.3A36 36 0 0 0 148.7 346.2Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M125.8 300.7L73.1 298A88 88 0 0 1 146 225.1L148.7 277.8A36 36 0 0 0 125.8 300.7Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M171.3 277.8L174 225.1A88 88 0 0 1 246.9 298L194.2 300.7A36 36 0 0 0 171.3 277.8Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M20 372L64 366L82 392L118 398L124 446H20Z",
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "cercle": [
+        160,
+        312,
+        9
+       ],
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M349.8 234L361.2 239.1L360.3 243.6L347.8 243.8L345.4 249.5L354.2 258.5L351.7 262.3L340 258L335.7 262.4L340.7 274L337 276.6L327.6 268.3L322 271L322.4 283.5L318 284.7L312.3 273.6L306.1 274L302 285.9L297.5 285.3L296.1 272.9L290.2 271.1L282.1 280.6L278.1 278.5L281.3 266.4L276.4 262.6L265.4 268.6L262.4 265.2L269.8 255L266.7 249.7L254.2 251.3L252.7 247L263.2 240.3L262.2 234.2L250 231.2L250.1 226.6L262.4 224.1L263.7 218.1L253.4 210.9L255.1 206.7L267.5 208.8L270.8 203.6L263.8 193.1L267 189.8L277.7 196.3L282.7 192.6L280 180.4L284.1 178.5L291.8 188.3L297.8 186.8L299.7 174.4L304.2 174L307.8 186L314 186.7L320.2 175.8L324.6 177.2L323.6 189.7L329.1 192.5L338.8 184.6L342.4 187.4L337 198.8L341 203.4L353 199.5L355.3 203.4L346.2 212.1L348.3 217.9L360.8 218.6L361.6 223.1L349.9 227.8Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.2,
+        0.7
+       ]
+      },
+      {
+       "cercle": [
+        306,
+        230,
+        9
+       ],
+       "plein": "fond",
+       "epaisseur": 4
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "lignesTitre": 2,
+     "vignette": "130 170 226 323",
+     "demi": "24 176 344 240"
+    }
+   },
+   "repere": {
+    "annee": 1901,
+    "fait": "Des pêcheurs d’éponges trouvent la machine d’Anticythère"
+   },
+   "paragraphes": [
+    "En 1901, des pêcheurs d’éponges grecs explorent une épave de l’époque romaine, près de la petite île d’Anticythère. On en retire un objet de bronze rongé par la mer. Dedans, il y a des roues dentées.",
+    "C’est une machine à calculer le ciel, vieille d’environ 2 000 ans. On l’actionnait à la main, et ses engrenages donnaient la position du Soleil, de la Lune et des planètes. Elle annonçait aussi les éclipses, et même les dates des Jeux olympiques.",
+    "Il n’en reste qu’un tiers environ, cassé en 82 fragments. Sur les 30 roues qui ont survécu, 27 tiennent dans un seul morceau.",
+    "Tout le reste est à deviner. En 2021, une équipe de Londres a proposé un modèle de la face avant, avec les cinq planètes que l’on connaissait alors. C’est une reconstitution : les pièces qui la prouveraient manquent toujours."
+   ],
+   "retenir": "Il y a 2 000 ans, des Grecs savaient déjà mettre le ciel dans une boîte à engrenages.",
+   "question": {
+    "demande": "À quoi servait la machine d’Anticythère, sortie d’une épave en 1901 ?",
+    "reponse": "À prévoir le ciel",
+    "precision": "La place du Soleil, de la Lune et des planètes, et les éclipses.",
+    "leurres": [
+     "À mesurer la profondeur",
+     "À peser les marchandises",
+     "À coder des messages"
+    ]
+   },
+   "quiz": {
+    "demande": "Quelle part de la machine d’Anticythère a-t-on retrouvée ?",
+    "reponse": "Environ un tiers",
+    "precision": "En 82 fragments, avec 30 roues dentées.",
+    "leurres": [
+     "Environ un dixième",
+     "Environ la moitié",
+     "Presque la totalité"
+    ]
+   },
+   "sources": [
+    {
+     "auteur": "Tony Freeth et ses collègues",
+     "titre": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+     "editeur": "Scientific Reports",
+     "annee": 2021,
+     "court": "Freeth, 2021",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085"
+    },
+    {
+     "auteur": "University College London",
+     "titre": "Experts recreate a mechanical Cosmos for the world’s first computer",
+     "editeur": "UCL News",
+     "annee": 2021,
+     "lien": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
   },
   {
    "id": "la-premiere-webcam",
