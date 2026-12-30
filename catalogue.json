@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T00:22:56.095Z",
+ "publieLe": "2026-12-30T11:08:27.214Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -44,7 +44,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "la-loi-de-parkinson",
@@ -115,6 +115,117 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
+   "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "le-premier-prix",
+   "titre": "Le premier prix tire les autres",
+   "categorie": "business",
+   "etiquettes": [
+    "biais",
+    "négociation",
+    "argent"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "ancre",
+    "annotation": "le premier prix entendu",
+    "image": {
+     "description": "Une ancre, avec une étiquette de prix blanche accrochée à son anneau.",
+     "formes": [
+      {
+       "cercle": [
+        190,
+        184,
+        17
+       ],
+       "trait": "encre",
+       "epaisseur": 10
+      },
+      {
+       "d": "M182 202H198V404H182Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M138 224H242C247 224 250 227 250 231.5S247 239 242 239H138C133 239 130 236 130 231.5S133 224 138 224Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M190 428C136 426 98 390 92 334L74 352L88 294L128 336L108 334C114 376 146 404 182 407H198C234 404 266 376 272 334L252 336L292 294L306 352L288 334C282 390 244 426 190 428Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M206 186L232 186",
+       "trait": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M230 186L250 166H336C340 166 342 168 342 172V200C342 204 340 206 336 206H250Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.3,
+        0.8
+       ]
+      },
+      {
+       "cercle": [
+        251,
+        186,
+        5
+       ],
+       "plein": "fond",
+       "epaisseur": 4
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "lignesTitre": 2,
+     "vignette": "78 154 224 320",
+     "demi": "6 160 368 262"
+    }
+   },
+   "repere": {
+    "annee": 2001,
+    "fait": "Deux chercheurs mesurent le poids du premier prix annoncé"
+   },
+   "paragraphes": [
+    "En Allemagne, un client demande à des garagistes combien vaut sa voiture d’occasion. Avant leur réponse, il glisse son idée : dans les 2 800 marks. À d’autres garagistes, il dit 5 000. La voiture est la même. Les seconds l’estiment pourtant 1 000 marks de plus.",
+    "C’est l’effet d’ancrage : le premier nombre entendu accroche le jugement, et on ne s’en éloigne pas assez. Des agents immobiliers s’y sont fait prendre aussi, en visitant une maison dont on avait changé le prix affiché. Tous ont suivi ce prix, et tous ont assuré qu’il n’avait pas compté.",
+    "Dans une négociation, c’est la première offre qui joue ce rôle. Quand le vendeur parle le premier, l’accord se fait en général plus haut que quand c’est l’acheteur.",
+    "Il y a une exception : si l’autre en sait bien plus que toi, renseigne-toi avant d’ouvrir la bouche."
+   ],
+   "retenir": "Avant d’écouter le prix de l’autre, écris le tien.",
+   "question": {
+    "demande": "Dans une négociation, que fait le premier prix annoncé ?",
+    "reponse": "Il attire le prix final",
+    "precision": "C’est l’effet d’ancrage. Les experts n’y échappent pas."
+   },
+   "sources": [
+    {
+     "auteur": "Adam Galinsky",
+     "titre": "When to Make the First Offer in Negotiations",
+     "editeur": "Harvard Business School Working Knowledge",
+     "annee": 2004,
+     "lien": "https://hbswk.hbs.edu/archive/when-to-make-the-first-offer-in-negotiations"
+    },
+    {
+     "auteur": "Adam Galinsky et Thomas Mussweiler",
+     "titre": "First Offers as Anchors",
+     "editeur": "Journal of Personality and Social Psychology",
+     "annee": 2001,
+     "lien": "https://www.kellogg.northwestern.edu/faculty/research/detail/2001/first-offers-as-anchors-the-role-of-perspective-taking"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
    "publieeLe": "2026-12-30"
   },
   {
@@ -157,7 +268,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "la-loi-qui-evite-greenwich",
@@ -212,6 +323,247 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
+   "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "les-dix-jours-effaces",
+   "titre": "Dix jours effacés du calendrier",
+   "categorie": "culture-generale",
+   "etiquettes": [
+    "calendrier",
+    "temps",
+    "Renaissance"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "octobre-1582",
+    "annotation": "la nuit où dix jours ont disparu",
+    "image": {
+     "description": "Le calendrier d’octobre 1582. Après le jeudi 4 vient le vendredi 15, séparés par une déchirure blanche.",
+     "formes": [
+      {
+       "d": "M27 212H59A5 5 0 0 1 64 217V269A5 5 0 0 1 59 274H27A5 5 0 0 1 22 269V217A5 5 0 0 1 27 212ZM76 212H108A5 5 0 0 1 113 217V269A5 5 0 0 1 108 274H76A5 5 0 0 1 71 269V217A5 5 0 0 1 76 212ZM125 212H157A5 5 0 0 1 162 217V269A5 5 0 0 1 157 274H125A5 5 0 0 1 120 269V217A5 5 0 0 1 125 212ZM272 212H304A5 5 0 0 1 309 217V269A5 5 0 0 1 304 274H272A5 5 0 0 1 267 269V217A5 5 0 0 1 272 212ZM321 212H353A5 5 0 0 1 358 217V269A5 5 0 0 1 353 274H321A5 5 0 0 1 316 269V217A5 5 0 0 1 321 212ZM27 282H59A5 5 0 0 1 64 287V339A5 5 0 0 1 59 344H27A5 5 0 0 1 22 339V287A5 5 0 0 1 27 282ZM76 282H108A5 5 0 0 1 113 287V339A5 5 0 0 1 108 344H76A5 5 0 0 1 71 339V287A5 5 0 0 1 76 282ZM125 282H157A5 5 0 0 1 162 287V339A5 5 0 0 1 157 344H125A5 5 0 0 1 120 339V287A5 5 0 0 1 125 282ZM174 282H206A5 5 0 0 1 211 287V339A5 5 0 0 1 206 344H174A5 5 0 0 1 169 339V287A5 5 0 0 1 174 282ZM223 282H255A5 5 0 0 1 260 287V339A5 5 0 0 1 255 344H223A5 5 0 0 1 218 339V287A5 5 0 0 1 223 282ZM272 282H304A5 5 0 0 1 309 287V339A5 5 0 0 1 304 344H272A5 5 0 0 1 267 339V287A5 5 0 0 1 272 282ZM321 282H353A5 5 0 0 1 358 287V339A5 5 0 0 1 353 344H321A5 5 0 0 1 316 339V287A5 5 0 0 1 321 282ZM27 352H59A5 5 0 0 1 64 357V409A5 5 0 0 1 59 414H27A5 5 0 0 1 22 409V357A5 5 0 0 1 27 352ZM76 352H108A5 5 0 0 1 113 357V409A5 5 0 0 1 108 414H76A5 5 0 0 1 71 409V357A5 5 0 0 1 76 352ZM125 352H157A5 5 0 0 1 162 357V409A5 5 0 0 1 157 414H125A5 5 0 0 1 120 409V357A5 5 0 0 1 125 352ZM174 352H206A5 5 0 0 1 211 357V409A5 5 0 0 1 206 414H174A5 5 0 0 1 169 409V357A5 5 0 0 1 174 352ZM223 352H255A5 5 0 0 1 260 357V409A5 5 0 0 1 255 414H223A5 5 0 0 1 218 409V357A5 5 0 0 1 223 352ZM272 352H304A5 5 0 0 1 309 357V409A5 5 0 0 1 304 414H272A5 5 0 0 1 267 409V357A5 5 0 0 1 272 352ZM321 352H353A5 5 0 0 1 358 357V409A5 5 0 0 1 353 414H321A5 5 0 0 1 316 409V357A5 5 0 0 1 321 352Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M174 212H206A5 5 0 0 1 211 217V269A5 5 0 0 1 206 274H174A5 5 0 0 1 169 269V217A5 5 0 0 1 174 212ZM223 212H255A5 5 0 0 1 260 217V269A5 5 0 0 1 255 274H223A5 5 0 0 1 218 269V217A5 5 0 0 1 223 212Z",
+       "plein": "encre",
+       "epaisseur": 4,
+       "opacite": 0.2
+      },
+      {
+       "d": "M215 198L207 212L222 227L207 242L222 257L207 272L215 288",
+       "trait": "papier",
+       "epaisseur": 8,
+       "apparait": [
+        0.3,
+        0.8
+       ]
+      }
+     ],
+     "mots": [
+      {
+       "texte": "Octobre 1582",
+       "x": 22,
+       "y": 176,
+       "taille": 18,
+       "graisse": "700"
+      },
+      {
+       "texte": "L",
+       "x": 43,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "M",
+       "x": 92,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "M",
+       "x": 141,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "J",
+       "x": 190,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "V",
+       "x": 239,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "S",
+       "x": 288,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "D",
+       "x": 337,
+       "y": 203,
+       "taille": 15,
+       "ancre": "milieu"
+      },
+      {
+       "texte": "4",
+       "x": 187,
+       "y": 252,
+       "taille": 27,
+       "graisse": "700",
+       "ancre": "milieu"
+      },
+      {
+       "texte": "15",
+       "x": 242,
+       "y": 252,
+       "taille": 27,
+       "graisse": "700",
+       "ancre": "milieu"
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "lignesTitre": 2,
+     "vignette": "146 200 138 197",
+     "demi": "18 196 344 222"
+    }
+   },
+   "repere": {
+    "annee": 1582,
+    "mois": 10,
+    "jour": 15,
+    "fait": "Le lendemain du 4 octobre est le 15 : dix jours disparaissent"
+   },
+   "paragraphes": [
+    "Le jeudi 4 octobre 1582, on se couche en Espagne, au Portugal, en Pologne et dans presque toute l’Italie. Au réveil, on est le vendredi 15 octobre. Entre les deux, rien.",
+    "Le calendrier de Jules César comptait des années trop longues, de 11 minutes environ. C’est peu, mais tous les 130 ans cela fait un jour entier, et la date de Pâques glissait peu à peu vers l’été. Le pape Grégoire XIII décide de couper. Il choisit octobre, un mois qui a peu de fêtes.",
+    "Pour que l’erreur ne revienne pas, il supprime aussi quelques années bissextiles : 1700, 1800 et 1900 n’en sont pas, 2000 en est une.",
+    "La France suit en décembre. L’Angleterre, protestante, attend 1752. L’écart a encore grandi, et il faut cette fois effacer onze jours : là-bas, le lendemain du 2 septembre est un 14."
+   ],
+   "retenir": "Une erreur de quelques minutes, répétée chaque année, finit par se compter en jours.",
+   "question": {
+    "demande": "Pourquoi a-t-on effacé dix jours du calendrier en 1582 ?",
+    "reponse": "L’année y était trop longue",
+    "precision": "De 11 minutes environ, soit un jour de décalage tous les 130 ans."
+   },
+   "sources": [
+    {
+     "auteur": "Brendan Wolfe",
+     "titre": "The Gregorian Calendar",
+     "editeur": "Encyclopedia Virginia",
+     "annee": 2020,
+     "court": "Encyclopedia Virginia, 2020",
+     "lien": "https://encyclopediavirginia.org/entries/the-gregorian-calendar/"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "ce-qu-on-apprend-le-soir",
+   "titre": "Ce qu’on apprend le soir tient mieux",
+   "categorie": "developpement-personnel",
+   "etiquettes": [
+    "mémoire",
+    "sommeil",
+    "apprentissage"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "oreiller",
+    "annotation": "la liste apprise juste avant de dormir",
+    "image": {
+     "description": "Une liste de mots dépasse de sous un oreiller, un soir de lune.",
+     "formes": [
+      {
+       "d": "M142 206L240 192L258 318L160 332Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.2,
+        0.7
+       ]
+      },
+      {
+       "d": "M160 227L224 218M163 247L227 238M166 267L214 260",
+       "trait": "encre",
+       "epaisseur": 5
+      },
+      {
+       "d": "M48 306C36 290 52 276 74 284C146 304 234 304 306 284C328 276 344 290 332 306C318 332 318 384 332 412C344 430 328 442 306 434C234 416 146 416 74 434C52 442 36 430 48 412C62 384 62 332 48 306Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M92 322C150 336 230 336 288 322M92 396C150 384 230 384 288 396",
+       "trait": "fond",
+       "epaisseur": 4,
+       "opacite": 0.35
+      },
+      {
+       "d": "M326 168A34 34 0 1 0 344 214A28 28 0 1 1 326 168Z",
+       "plein": "encre",
+       "epaisseur": 4
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "vignette": "104 180 164 234",
+     "demi": "14 172 352 258"
+    }
+   },
+   "repere": {
+    "annee": 1924,
+    "fait": "Deux psychologues voient qu’on oublie moins en dormant"
+   },
+   "paragraphes": [
+    "Douze lycéens américains apprennent des listes de mots allemands, tantôt à 8 heures du matin, tantôt à 8 heures du soir. On les interroge un jour ou un jour et demi plus tard. Les listes du matin se sont bien plus effacées que celles du soir.",
+    "La différence, c’est ce qui suit la leçon : une journée entière, ou une nuit. Pour le vérifier, les chercheurs refont l’essai avec des élèves qui apprennent tous le soir. Une fois ils dorment, une autre fois ils passent la nuit devant la télé. Deux jours après, même reposés, il leur manque plus de mots quand la nuit a été blanche.",
+    "L’idée n’est pas neuve. En 1924 déjà, deux psychologues avaient vu des syllabes apprises par cœur mieux résister pendant le sommeil que pendant la veille.",
+    "Ces essais comptent peu d’élèves et des listes courtes. Leur leçon tient en une phrase : le sommeil aide surtout quand il arrive dans les heures qui suivent."
+   ],
+   "retenir": "Ce que tu veux garder, apprends-le le soir. La nuit continue le travail.",
+   "question": {
+    "demande": "Pour retenir une liste de mots, vaut-il mieux l’apprendre le matin ou le soir ?",
+    "reponse": "Le soir, avant de dormir",
+    "precision": "Le sommeil sert surtout s’il vient dans les heures qui suivent."
+   },
+   "sources": [
+    {
+     "auteur": "Steffen Gais, Brian Lucas et Jan Born",
+     "titre": "Sleep after learning aids memory recall",
+     "editeur": "Learning & Memory",
+     "annee": 2006,
+     "court": "Gais, Lucas et Born, 2006",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10807868"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
    "publieeLe": "2026-12-30"
   },
   {
@@ -256,7 +608,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "une-habitude-en-21-jours",
@@ -306,7 +658,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "les-vikings-et-leurs-casques",
@@ -355,7 +707,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "magellan-et-le-tour-du-monde",
@@ -398,7 +750,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "ce-qui-depend-de-toi",
@@ -440,7 +792,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "toujours-le-meme-navire",
@@ -484,7 +836,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "le-gorille-invisible",
@@ -534,7 +886,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "se-tester-vaut-mieux-que-relire",
@@ -599,7 +951,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "la-lune-s-eloigne",
@@ -650,7 +1002,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "le-soleil-d-il-y-a-huit-minutes",
@@ -697,6 +1049,168 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
+   "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "sur-mars-le-soir-est-bleu",
+   "titre": "Sur Mars, le soir est bleu",
+   "categorie": "sciences",
+   "etiquettes": [
+    "ciel",
+    "lumière",
+    "Mars"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "soir-sur-mars",
+    "annotation": "le Soleil, vu par le robot Curiosity",
+    "image": {
+     "description": "Un robot à six roues regarde le Soleil, tout blanc, se coucher dans un halo.",
+     "formes": [
+      {
+       "cercle": [
+        262,
+        286,
+        96
+       ],
+       "plein": "papier",
+       "epaisseur": 4,
+       "opacite": 0.16,
+       "apparait": [
+        0.4,
+        1
+       ]
+      },
+      {
+       "cercle": [
+        262,
+        286,
+        56
+       ],
+       "plein": "papier",
+       "epaisseur": 4,
+       "opacite": 0.22,
+       "apparait": [
+        0.2,
+        0.8
+       ]
+      },
+      {
+       "cercle": [
+        262,
+        286,
+        22
+       ],
+       "plein": "papier",
+       "epaisseur": 4
+      },
+      {
+       "d": "M0 384C50 372 110 370 170 378C230 386 300 360 380 372V446H0Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M70 318H146C150 318 152 320 152 324V338C152 342 150 344 146 344H70C66 344 64 342 64 338V324C64 320 66 318 70 318Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M64 322L44 308V326L64 338Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M128 320V276H135V320ZM116 258H150C152 258 153 259 153 261V275C153 277 152 278 150 278H116C114 278 113 277 113 275V261C113 259 114 258 116 258Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "cercle": [
+        145,
+        268,
+        4.5
+       ],
+       "plein": "fond",
+       "epaisseur": 4
+      },
+      {
+       "d": "M76 344L84 362M76 344L56 362M112 344L124 362L146 350",
+       "trait": "encre",
+       "epaisseur": 5
+      },
+      {
+       "cercle": [
+        56,
+        365,
+        11
+       ],
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "cercle": [
+        90,
+        365,
+        11
+       ],
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "cercle": [
+        126,
+        365,
+        11
+       ],
+       "plein": "encre",
+       "epaisseur": 4
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "point"
+     },
+     "vignette": "176 214 132 189",
+     "demi": "22 216 336 230"
+    }
+   },
+   "repere": {
+    "annee": 2015,
+    "mois": 4,
+    "jour": 15,
+    "fait": "Curiosity photographie un coucher de soleil bleu sur Mars"
+   },
+   "paragraphes": [
+    "Le 15 avril 2015, le robot Curiosity photographie un coucher de soleil sur Mars. Dans la journée, le ciel y est orangé. Mais le soir, autour du Soleil, il devient bleu. C’est l’inverse de chez nous.",
+    "Ici, l’air éparpille la lumière du Soleil dans tous les sens, et surtout le bleu, dont les ondes sont plus courtes. En pleine journée, du bleu nous arrive donc de partout : c’est la couleur du ciel. Le soir, la lumière doit traverser beaucoup plus d’air. Le bleu s’est perdu en route. Il reste le jaune et le rouge.",
+    "Sur Mars, l’air est très mince, mais plein d’une poussière fine. Ses grains ne trient pas la lumière comme le fait notre air : ils laissent mieux passer le bleu que le rouge. Le soir, c’est donc du bleu qu’on voit autour du Soleil."
+   ],
+   "retenir": "La couleur du ciel dépend de ce que la lumière traverse avant d’arriver à toi.",
+   "question": {
+    "demande": "Pourquoi le ciel rougit-il quand le Soleil se couche ?",
+    "reponse": "Le bleu s’est perdu en route",
+    "precision": "La lumière traverse plus d’air, qui éparpille le bleu et laisse passer le rouge."
+   },
+   "sources": [
+    {
+     "auteur": "NASA Space Place",
+     "titre": "Why Is the Sky Blue?",
+     "editeur": "NASA",
+     "court": "NASA",
+     "lien": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    {
+     "auteur": "NASA",
+     "titre": "NASA’s Curiosity Sees Blue Sunset On Mars",
+     "editeur": "Scientific Visualization Studio",
+     "annee": 2015,
+     "lien": "https://svs.gsfc.nasa.gov/11875"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
    "publieeLe": "2026-12-30"
   },
   {
@@ -739,7 +1253,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "pourquoi-42-195-kilometres",
@@ -799,7 +1313,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "donnant-donnant",
@@ -851,6 +1365,109 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 1,
+   "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "l-armee-qui-fond",
+   "titre": "L’armée qui fond en un seul trait",
+   "categorie": "strategie",
+   "etiquettes": [
+    "Napoléon",
+    "Russie",
+    "dessin",
+    "données"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "armee-qui-fond",
+    "annotation": "le retour, à la même échelle",
+    "image": {
+     "description": "Une bande de 422 000 hommes s’amincit jusqu’à Moscou, où ils sont 100 000. Celle du retour finit à 10 000.",
+     "formes": [
+      {
+       "d": "M22 194L336 240V265L22 299.5Z",
+       "plein": "encre",
+       "epaisseur": 4
+      },
+      {
+       "d": "M336 277V302L22 381.5V379Z",
+       "plein": "papier",
+       "epaisseur": 4,
+       "apparait": [
+        0.3,
+        0.9
+       ]
+      }
+     ],
+     "mots": [
+      {
+       "texte": "422 000 hommes",
+       "x": 22,
+       "y": 180,
+       "taille": 20,
+       "graisse": "700"
+      },
+      {
+       "texte": "Moscou",
+       "x": 358,
+       "y": 206,
+       "ancre": "fin"
+      },
+      {
+       "texte": "100 000",
+       "x": 358,
+       "y": 229,
+       "taille": 20,
+       "graisse": "700",
+       "ancre": "fin"
+      },
+      {
+       "texte": "10 000",
+       "x": 22,
+       "y": 408,
+       "taille": 20,
+       "graisse": "700"
+      }
+     ],
+     "annotation": {
+      "x": 22,
+      "y": 470,
+      "largeur": 336,
+      "signe": "carre"
+     },
+     "vignette": "196 188 150 214",
+     "demi": "14 186 344 216"
+    }
+   },
+   "repere": {
+    "annee": 1869,
+    "mois": 11,
+    "jour": 20,
+    "fait": "Minard dessine l’armée de Napoléon qui fond en Russie"
+   },
+   "paragraphes": [
+    "En 1869, Charles-Joseph Minard, un ingénieur des ponts à la retraite, veut montrer une armée qui disparaît. Il trace un trait dont la largeur est le nombre d’hommes.",
+    "À la frontière russe, en juin 1812, le trait est énorme : 422 000 soldats, venus de toute l’Europe. Il s’amincit d’étape en étape. À Moscou, il en reste 100 000. Un autre trait, noir, raconte le retour, avec le froid noté juste dessous. Quand il rejoint le point de départ, six mois plus tard, ce n’est presque plus qu’un fil : 10 000 hommes.",
+    "On accuse souvent l’hiver. Le dessin raconte autre chose : quand l’armée fait demi-tour, les trois quarts des hommes ne sont déjà plus là. La faim et les combats ont pu compter autant que le froid.",
+    "Edward Tufte, spécialiste des graphiques, le tient sans doute pour le meilleur jamais dessiné."
+   ],
+   "retenir": "Un bon dessin montre ce que le récit oublie : l’armée de Napoléon avait fondu avant l’hiver.",
+   "question": {
+    "demande": "Dans le dessin de Minard, que dit la largeur du trait ?",
+    "reponse": "Le nombre d’hommes",
+    "precision": "Il en montre 422 000 au départ, 100 000 à Moscou et 10 000 au retour."
+   },
+   "sources": [
+    {
+     "auteur": "Sara Brinch",
+     "titre": "Charles-Joseph Minard’s map of Napoleon’s flawed Russian campaign",
+     "editeur": "ScienceNorway",
+     "annee": 2019,
+     "lien": "https://sciencenorway.no/blog-blog-from-numbers-to-graphics-statistics/charles-joseph-minards-map-of-napoleons-flawed-russian-campaign-an-ever-current-classic/1618695"
+    }
+   ],
+   "verifiee": "2026-12-30",
+   "minutes": 1,
    "publieeLe": "2026-12-30"
   },
   {
@@ -894,7 +1511,7 @@
    ],
    "verifiee": "2026-12-28",
    "minutes": 1,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "la-premiere-webcam",
@@ -946,7 +1563,7 @@
    ],
    "verifiee": "2026-12-29",
    "minutes": 2,
-   "publieeLe": "2026-12-30"
+   "publieeLe": "2026-12-29"
   },
   {
    "id": "le-bug-est-plus-vieux-que-l-ordinateur",
@@ -988,6 +1605,52 @@
     }
    ],
    "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-29"
+  },
+  {
+   "id": "le-gps-et-einstein",
+   "titre": "Le GPS serait perdu sans Einstein",
+   "categorie": "technologie",
+   "etiquettes": [
+    "relativité",
+    "satellites",
+    "temps"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "10 km"
+    ],
+    "annotation": "d’erreur en plus chaque jour, sans la relativité"
+   },
+   "repere": {
+    "annee": 1915,
+    "mois": 11,
+    "fait": "Einstein présente la théorie dont le GPS aura besoin"
+   },
+   "paragraphes": [
+    "Ton téléphone sait où il est parce qu’il écoute l’heure. Chaque satellite GPS envoie la sienne, donnée par une horloge atomique. Le retard du signal à l’arrivée dit à quelle distance se trouve le satellite. Avec au moins quatre satellites en vue, la position est trouvée.",
+    "Seulement, là-haut, le temps ne passe pas comme ici. Les satellites filent à 14 000 km/h, et la vitesse ralentit leurs horloges de 7 microsecondes par jour. Ils volent aussi à 20 000 km du sol, où la gravité est plus faible, et ces mêmes horloges y gagnent 45 microsecondes. Einstein avait prévu les deux effets.",
+    "Au total, elles prennent 38 microsecondes d’avance par jour. Sans correction, ta position serait fausse au bout de deux minutes, et l’erreur grandirait d’environ 10 kilomètres par jour.",
+    "La parade est simple : avant le lancement, on règle ces horloges pour qu’elles battent un peu trop lentement. Une fois en orbite, elles donnent la même heure que celles du sol."
+   ],
+   "retenir": "Une théorie qui semble ne servir à rien peut finir dans ta poche.",
+   "question": {
+    "demande": "Pourquoi règle-t-on les horloges des satellites GPS un peu trop lentes ?",
+    "reponse": "Le temps passe plus vite là-haut",
+    "precision": "Elles prendraient sinon 38 microsecondes d’avance par jour."
+   },
+   "sources": [
+    {
+     "auteur": "Richard Pogge",
+     "titre": "Real-World Relativity, the GPS Navigation System",
+     "editeur": "Ohio State University",
+     "annee": 2017,
+     "lien": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+    }
+   ],
+   "verifiee": "2026-12-30",
    "minutes": 1,
    "publieeLe": "2026-12-30"
   }
