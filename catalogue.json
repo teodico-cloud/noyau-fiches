@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T19:03:55.884Z",
+ "publieLe": "2026-12-30T20:08:34.569Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -47,6 +47,41 @@
      "Tous les groupes, à égalité"
     ]
    },
+   "autres": [
+    {
+     "demande": "Dans l’étude du théâtre, que devient l’effet du prix payé dans la seconde moitié de la saison ?",
+     "reponse": "Il s’efface presque",
+     "precision": "Il n’y a plus de différence nette entre les deux groupes.",
+     "leurres": [
+      "Il double",
+      "Il s’inverse",
+      "Il reste le même",
+      "Il se renforce peu à peu"
+     ]
+    },
+    {
+     "demande": "Tu as payé ta place, et le film est mauvais. Quelle question vaut la peine d’être posée ?",
+     "reponse": "La suite vaut-elle le coup ?",
+     "precision": "L’argent de la place est perdu, que tu restes ou que tu partes.",
+     "leurres": [
+      "Combien ai-je payé ma place ?",
+      "Vais-je rentabiliser mon billet ?",
+      "Qui a choisi ce film ?",
+      "Ai-je déjà vu la moitié du film ?"
+     ]
+    },
+    {
+     "demande": "Comment les chercheurs ont-ils choisi les spectateurs qui paieraient leur abonnement moins cher ?",
+     "reponse": "Au hasard",
+     "precision": "Ils ont eu 2 ou 7 dollars de remise, pour les mêmes pièces.",
+     "leurres": [
+      "Selon leur âge",
+      "Selon leurs revenus",
+      "Selon leur fidélité",
+      "Par ordre d’arrivée"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Hal Arkes et Catherine Blumer",
@@ -133,6 +168,41 @@
      "Leur nombre baisse de 78 %"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quel exemple Parkinson prend-il pour énoncer sa loi, en 1955 ?",
+     "reponse": "Une dame qui envoie une carte postale",
+     "precision": "Elle n’a rien d’autre à faire, et elle peut y passer la journée.",
+     "leurres": [
+      "Un élève qui révise son examen",
+      "Un maçon qui monte un mur",
+      "Un cuisinier qui prépare un banquet",
+      "Un écrivain qui termine un roman"
+     ]
+    },
+    {
+     "demande": "Selon Parkinson, de qui un responsable veut-il s’entourer ?",
+     "reponse": "De subordonnés, pas de rivaux",
+     "precision": "C’est la première raison pour laquelle les bureaux se remplissent.",
+     "leurres": [
+      "De rivaux, pas de subordonnés",
+      "D’experts, pas de débutants",
+      "D’amis, pas de collègues",
+      "De jeunes, pas d’anciens"
+     ]
+    },
+    {
+     "demande": "Quel genre de texte est l’essai de Parkinson ?",
+     "reponse": "Une satire",
+     "precision": "Les chiffres viennent de lui, et sa « loi » n’a rien de scientifique.",
+     "leurres": [
+      "Une thèse",
+      "Un rapport officiel",
+      "Un roman",
+      "Un manuel de gestion"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Cyril Northcote Parkinson",
@@ -191,6 +261,39 @@
      "Dans le palais du roi"
     ]
    },
+   "autres": [
+    {
+     "demande": "Comment connaît-on la grève des artisans de Deir el-Médineh ?",
+     "reponse": "Un scribe l’a notée sur un papyrus",
+     "precision": "Il s’appelait Amennakht. Son papyrus est à Turin.",
+     "leurres": [
+      "Elle est gravée sur une pyramide",
+      "Un historien grec la raconte",
+      "On l’a peinte dans une tombe",
+      "Un marchand en parle dans une lettre"
+     ]
+    },
+    {
+     "demande": "Que crient les artisans en passant les postes de garde ?",
+     "reponse": "« Nous avons faim ! »",
+     "leurres": [
+      "« Nous sommes libres ! »",
+      "« Rendez-nous nos outils ! »",
+      "« Longue vie à Ramsès ! »",
+      "« Ouvrez le temple ! »"
+     ]
+    },
+    {
+     "demande": "Un jour, il n’y a plus rien dans les greniers. Que donne-t-on aux grévistes ?",
+     "reponse": "Une demi-ration",
+     "leurres": [
+      "Un jour de repos",
+      "Des vêtements neufs",
+      "Un lopin de terre",
+      "Une jarre d’huile"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Museo Egizio",
@@ -317,6 +420,41 @@
      "Quand tu connais bien le marché"
     ]
    },
+   "autres": [
+    {
+     "demande": "Un client parle de 5 000 marks au lieu de 2 800. Que font les garagistes ?",
+     "reponse": "Ils estiment la voiture plus cher",
+     "precision": "De 1 000 marks, alors que c’est la même voiture.",
+     "leurres": [
+      "Ils l’estiment moins cher",
+      "Ils refusent de répondre",
+      "Ils donnent tous le même prix",
+      "Ils demandent à l’essayer"
+     ]
+    },
+    {
+     "demande": "Quel nom donne-t-on au poids du premier nombre entendu ?",
+     "reponse": "L’effet d’ancrage",
+     "precision": "Il accroche le jugement, et on ne s’en éloigne pas assez.",
+     "leurres": [
+      "L’effet de halo",
+      "L’effet placebo",
+      "L’effet tunnel",
+      "L’effet de surprise"
+     ]
+    },
+    {
+     "demande": "Des agents immobiliers ont suivi un prix affiché truqué. Qu’en ont-ils dit ensuite ?",
+     "reponse": "Qu’il n’avait pas compté",
+     "precision": "Tous l’ont assuré, et tous l’avaient suivi.",
+     "leurres": [
+      "Qu’il les avait aidés",
+      "Qu’il était trop élevé",
+      "Qu’il fallait le suivre",
+      "Qu’il les avait gênés"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Adam Galinsky",
@@ -381,6 +519,40 @@
      "À New York"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quel jour le voleur de la Joconde a-t-il choisi ?",
+     "reponse": "Un lundi, jour de fermeture",
+     "precision": "Un musée sans visiteurs, et quelqu’un qui savait où aller.",
+     "leurres": [
+      "Un dimanche, jour d’affluence",
+      "Un 14 juillet, jour de fête",
+      "Un samedi, jour de ménage",
+      "Un jeudi, jour de grève"
+     ]
+    },
+    {
+     "demande": "Où le voleur de la Joconde passe-t-il la nuit d’avant ?",
+     "reponse": "Caché dans le Louvre",
+     "leurres": [
+      "Dans un hôtel voisin",
+      "Dans un train de nuit",
+      "Chez un antiquaire",
+      "Sur les quais de la Seine"
+     ]
+    },
+    {
+     "demande": "Comment la Joconde volée a-t-elle été retrouvée ?",
+     "reponse": "Le voleur a voulu la vendre",
+     "precision": "À un antiquaire, Alfredo Geri.",
+     "leurres": [
+      "Un visiteur l’a reconnue",
+      "La police a fouillé un bateau",
+      "Le voleur l’a rendue au musée",
+      "On l’a trouvée dans un grenier"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Musée du Louvre",
@@ -489,6 +661,41 @@
      "D’Aden, en Arabie"
     ]
    },
+   "autres": [
+    {
+     "demande": "Qui commande la flotte chinoise qui rapporte une girafe en 1414 ?",
+     "reponse": "L’amiral Zheng He",
+     "precision": "Une partie de sa flotte était alors au Bengale.",
+     "leurres": [
+      "Le marchand Marco Polo",
+      "L’empereur Yongle",
+      "Le général Sun Tzu",
+      "Le moine Xuanzang"
+     ]
+    },
+    {
+     "demande": "Que deviennent les grands navires chinois après 1433 ?",
+     "reponse": "Ils pourrissent à quai",
+     "precision": "La Chine a arrêté ces voyages.",
+     "leurres": [
+      "Ils partent pour l’Amérique",
+      "Ils sont vendus aux Portugais",
+      "Ils brûlent dans une bataille",
+      "Ils transportent du riz"
+     ]
+    },
+    {
+     "demande": "Combien de personnes embarquent pour l’un des grands voyages chinois du XVe siècle ?",
+     "reponse": "Près de 30 000",
+     "precision": "Sur une soixantaine de très grands navires et une centaine de plus petits.",
+     "leurres": [
+      "Environ 300",
+      "Près de 3 000",
+      "Environ 900",
+      "Près de 300 000"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Sarah Zielinski",
@@ -567,6 +774,40 @@
      "Elles ralentissent pendant une semaine"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quelle heure la France garde-t-elle jusqu’en 1911 ?",
+     "reponse": "L’heure de Paris",
+     "precision": "Elle avait neuf minutes et vingt et une secondes d’avance sur Greenwich.",
+     "leurres": [
+      "L’heure de Rome",
+      "L’heure de Brest",
+      "L’heure de Greenwich",
+      "L’heure de Berlin"
+     ]
+    },
+    {
+     "demande": "Jusqu’en quelle année la formule de la loi de 1911 reste-t-elle en vigueur ?",
+     "reponse": "1978",
+     "leurres": [
+      "1923",
+      "1945",
+      "1968",
+      "1999"
+     ]
+    },
+    {
+     "demande": "En quelle année le monde choisit-il Greenwich comme heure de référence ?",
+     "reponse": "1884",
+     "precision": "La France ne s’y rallie qu’en 1911.",
+     "leurres": [
+      "1789",
+      "1815",
+      "1851",
+      "1925"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Institut de mécanique céleste et de calcul des éphémérides",
@@ -742,6 +983,39 @@
      "La Pologne"
     ]
    },
+   "autres": [
+    {
+     "demande": "Qui décide d’effacer dix jours du calendrier en 1582 ?",
+     "reponse": "Le pape Grégoire XIII",
+     "precision": "La date de Pâques glissait peu à peu vers l’été.",
+     "leurres": [
+      "Le pape Jules II",
+      "Le roi Henri III",
+      "Le savant Galilée",
+      "L’empereur Charles Quint"
+     ]
+    },
+    {
+     "demande": "Pourquoi avoir choisi octobre pour effacer dix jours ?",
+     "reponse": "Ce mois a peu de fêtes",
+     "leurres": [
+      "Ce mois est le plus long",
+      "Les moissons sont finies",
+      "Le pape est né ce mois-là",
+      "Les nuits y sont plus longues"
+     ]
+    },
+    {
+     "demande": "Dans notre calendrier, laquelle de ces années est bissextile ?",
+     "reponse": "2000",
+     "precision": "1700, 1800 et 1900 ne le sont pas : c’est ce qui empêche l’erreur de revenir.",
+     "leurres": [
+      "1700",
+      "1800",
+      "1900"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Brendan Wolfe",
@@ -844,6 +1118,40 @@
      "On en oublie autant que d’habitude"
     ]
    },
+   "autres": [
+    {
+     "demande": "Dans l’étude des mots allemands, que font les élèves qui ne dorment pas ?",
+     "reponse": "Ils passent la nuit devant la télé",
+     "leurres": [
+      "Ils révisent jusqu’au matin",
+      "Ils jouent aux cartes",
+      "Ils marchent dans un parc",
+      "Ils écoutent de la musique"
+     ]
+    },
+    {
+     "demande": "Que découvrent deux psychologues dès 1924 ?",
+     "reponse": "On oublie moins en dormant",
+     "precision": "Avec des syllabes apprises par cœur.",
+     "leurres": [
+      "On apprend en dormant",
+      "La sieste abîme la mémoire",
+      "On oublie plus en dormant",
+      "Les rêves répètent la leçon"
+     ]
+    },
+    {
+     "demande": "Pourquoi rester prudent avec ces études sur le sommeil et la mémoire ?",
+     "reponse": "Elles comptent peu d’élèves",
+     "precision": "Et les listes de mots étaient courtes.",
+     "leurres": [
+      "Elles datent d’avant 1900",
+      "Elles portent sur des adultes",
+      "Elles se contredisent",
+      "Elles n’ont pas été publiées"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Steffen Gais, Brian Lucas et Jan Born",
@@ -973,6 +1281,40 @@
      "25 000 heures"
     ]
    },
+   "autres": [
+    {
+     "demande": "Qui a rendu célèbre la règle des 10 000 heures dans un livre ?",
+     "reponse": "Malcolm Gladwell",
+     "precision": "En 2008, dans un livre à succès.",
+     "leurres": [
+      "Daniel Kahneman",
+      "Angela Duckworth",
+      "Steven Pinker",
+      "Dale Carnegie"
+     ]
+    },
+    {
+     "demande": "Dans l’étude de 2019, qui l’entraînement sépare-t-il encore ?",
+     "reponse": "Les moins avancés des autres",
+     "precision": "Entre les bons et les meilleurs, ce n’est plus lui qui fait la différence.",
+     "leurres": [
+      "Les bons des meilleurs",
+      "Les garçons des filles",
+      "Les solistes des autres",
+      "Les plus jeunes des autres"
+     ]
+    },
+    {
+     "demande": "Selon Ericsson, combien d’heures faut-il pour gagner un concours international de piano ?",
+     "reponse": "Environ 25 000 heures",
+     "leurres": [
+      "Environ 5 000 heures",
+      "Environ 10 000 heures",
+      "Environ 15 000 heures",
+      "Environ 60 000 heures"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Brooke Macnamara et Megha Maitra",
@@ -1047,6 +1389,41 @@
      "Neuf fois sur dix environ"
     ]
    },
+   "autres": [
+    {
+     "demande": "Pourquoi un plan « si… alors » aide-t-il à agir ?",
+     "reponse": "Tout est décidé d’avance",
+     "precision": "Le moment, le lieu et le geste. Le jour venu, il n’y a plus qu’à faire.",
+     "leurres": [
+      "Il donne envie de réussir",
+      "Il rend l’effort plus court",
+      "Il impressionne les autres",
+      "Il oblige à tenir un journal"
+     ]
+    },
+    {
+     "demande": "Laquelle de ces phrases est un bon plan ?",
+     "reponse": "Si je pose mon sac, j’enfile mes baskets",
+     "precision": "Un moment précis, puis un geste précis.",
+     "leurres": [
+      "Demain, je ferai enfin plus de sport",
+      "Cette année, je vais m’y mettre",
+      "Il faut que je coure plus souvent",
+      "Je vais courir dès que j’en ai envie"
+     ]
+    },
+    {
+     "demande": "Qu’est-ce qui fait perdre son avantage à un plan « si… alors » ?",
+     "reponse": "Rester vague",
+     "precision": "« Faire plus de sport demain » ne dit ni quand, ni où.",
+     "leurres": [
+      "L’écrire à la main",
+      "En parler à un ami",
+      "Le répéter chaque jour",
+      "Le faire trop court"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Peter Gollwitzer et Paschal Sheeran",
@@ -1105,6 +1482,40 @@
      "Attendre le début du mois suivant"
     ]
    },
+   "autres": [
+    {
+     "demande": "Dans l’étude de Londres, entre quels extrêmes varie le temps pour prendre une habitude ?",
+     "reponse": "De 18 à 254 jours",
+     "precision": "Aucun nombre ne vaut donc pour tout le monde.",
+     "leurres": [
+      "De 7 à 30 jours",
+      "De 21 à 90 jours",
+      "De 60 à 72 jours",
+      "De 2 à 500 jours"
+     ]
+    },
+    {
+     "demande": "Au bout de trois semaines, où en est-on en général avec une nouvelle habitude ?",
+     "reponse": "C’est encore un effort",
+     "precision": "C’est normal : la moyenne est de plus de deux mois.",
+     "leurres": [
+      "Elle vient toute seule",
+      "On l’a déjà abandonnée",
+      "On la fait deux fois par jour",
+      "On en a pris une autre"
+     ]
+    },
+    {
+     "demande": "À Londres, comment l’équipe savait-elle qu’une habitude était prise ?",
+     "reponse": "Le geste venait tout seul",
+     "leurres": [
+      "Le geste devenait agréable",
+      "Le geste allait plus vite",
+      "Trente jours étaient passés",
+      "Le volontaire en parlait"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Pippa Lally, interrogée par l’Université du Surrey",
@@ -1170,6 +1581,40 @@
      "Un cône de fer, avec des plumes"
     ]
    },
+   "autres": [
+    {
+     "demande": "Combien de casques vikings retrouvés ont des cornes ?",
+     "reponse": "Aucun",
+     "leurres": [
+      "Un seul",
+      "Une dizaine",
+      "Environ la moitié",
+      "Presque tous"
+     ]
+    },
+    {
+     "demande": "Qui était Carl Emil Doepler, à l’origine du casque à cornes ?",
+     "reponse": "Un costumier",
+     "precision": "Il travaillait pour Richard Wagner, et a choisi des cornes de vache.",
+     "leurres": [
+      "Un archéologue",
+      "Un forgeron",
+      "Un compositeur",
+      "Un explorateur"
+     ]
+    },
+    {
+     "demande": "Quand le Nord a-t-il vraiment connu des casques à cornes ?",
+     "reponse": "À l’âge du bronze",
+     "precision": "Près de deux mille ans avant les Vikings.",
+     "leurres": [
+      "Au temps des Vikings",
+      "Sous Charlemagne",
+      "Pendant les croisades",
+      "À la Renaissance"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Roberta Frank",
@@ -1235,6 +1680,40 @@
      "En Inde"
     ]
    },
+   "autres": [
+    {
+     "demande": "Avec combien de navires Magellan quitte-t-il l’Espagne en 1519 ?",
+     "reponse": "Cinq",
+     "precision": "Un seul est revenu, la Victoria.",
+     "leurres": [
+      "Deux",
+      "Trois",
+      "Neuf",
+      "Douze"
+     ]
+    },
+    {
+     "demande": "Quelle part des hommes de l’expédition de Magellan est morte en route ?",
+     "reponse": "Environ 80 %",
+     "leurres": [
+      "Environ 10 %",
+      "Environ 30 %",
+      "Environ 50 %",
+      "Environ 99 %"
+     ]
+    },
+    {
+     "demande": "Qui a peut-être bouclé le premier tour du monde avant tous les autres ?",
+     "reponse": "Enrique, l’esclave de Magellan",
+     "precision": "Il comprenait la langue des Philippines. Rien ne prouve qu’il y avait grandi.",
+     "leurres": [
+      "Lapu-Lapu, un chef de Mactan",
+      "Vasco de Gama, un amiral",
+      "Un marchand de Séville",
+      "Un pêcheur des Philippines"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "National Geographic",
@@ -1296,6 +1775,41 @@
      "Sur un navire américain"
     ]
    },
+   "autres": [
+    {
+     "demande": "Combien de victimes compte-t-on du côté de Zanzibar en 1896 ?",
+     "reponse": "Environ 500",
+     "precision": "En face, un seul blessé.",
+     "leurres": [
+      "Environ 20",
+      "Environ 90",
+      "Environ 3 000",
+      "Environ 10 000"
+     ]
+    },
+    {
+     "demande": "Pourquoi la durée de la guerre de Zanzibar change-t-elle selon les récits ?",
+     "reponse": "Les navires n’ont pas noté la même heure",
+     "precision": "Pour les derniers tirs : de 38 à 45 minutes selon les récits.",
+     "leurres": [
+      "Les horloges du palais ont brûlé",
+      "Les combats ont repris le soir",
+      "Les journaux ont tout exagéré",
+      "Personne n’avait de montre"
+     ]
+    },
+    {
+     "demande": "Que font les Britanniques après avoir bombardé le palais de Zanzibar ?",
+     "reponse": "Ils installent un autre sultan",
+     "precision": "Il s’appelle Hamoud.",
+     "leurres": [
+      "Ils quittent l’île aussitôt",
+      "Ils rendent le trône à Khalid",
+      "Ils donnent l’île à l’Allemagne",
+      "Ils organisent un vote"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Alf Wilkinson",
@@ -1367,6 +1881,40 @@
      "« J’aurais dû m’y préparer davantage »"
     ]
    },
+   "autres": [
+    {
+     "demande": "Pourquoi Épictète dit-il que ton corps ne dépend pas de toi ?",
+     "reponse": "Tu ne peux pas empêcher la maladie",
+     "precision": "Tu peux en prendre soin, mais pas tout décider.",
+     "leurres": [
+      "Il compte moins que l’argent",
+      "Il obéit aux médecins",
+      "Il gêne la réflexion",
+      "Il change trop vite"
+     ]
+    },
+    {
+     "demande": "Le jour d’un examen, qu’est-ce qui dépend de toi ?",
+     "reponse": "Ta préparation",
+     "leurres": [
+      "Le sujet",
+      "L’humeur du correcteur",
+      "Le niveau des autres",
+      "L’heure de l’épreuve"
+     ]
+    },
+    {
+     "demande": "Par quoi commence le Manuel d’Épictète ?",
+     "reponse": "Par un tri",
+     "precision": "Ce qui dépend de nous d’un côté, ce qui n’en dépend pas de l’autre.",
+     "leurres": [
+      "Par une prière",
+      "Par un récit de voyage",
+      "Par une liste de règles",
+      "Par un portrait de l’auteur"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Épictète",
@@ -1425,6 +1973,40 @@
      "La grande illusion"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quand vivait Zhuangzi ?",
+     "reponse": "Au IVe siècle av. J.-C.",
+     "precision": "Vers la fin de ce siècle, en Chine.",
+     "leurres": [
+      "Au IXe siècle av. J.-C.",
+      "Au IIe siècle ap. J.-C.",
+      "Au VIIIe siècle ap. J.-C.",
+      "Au XIIe siècle ap. J.-C."
+     ]
+    },
+    {
+     "demande": "Que sait-on de Zhuangzi en dehors de son livre ?",
+     "reponse": "Presque rien",
+     "leurres": [
+      "Qu’il était général",
+      "Qu’il était peintre",
+      "Qu’il a voyagé en Inde",
+      "Qu’il a été empereur"
+     ]
+    },
+    {
+     "demande": "Qui a écrit le livre qui porte le nom de Zhuangzi ?",
+     "reponse": "Plusieurs personnes",
+     "precision": "On ignore même s’il en a écrit lui-même les plus anciens chapitres.",
+     "leurres": [
+      "Son fils aîné",
+      "Zhuangzi, du début à la fin",
+      "Confucius, son maître",
+      "Un moine du Moyen Âge"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Zhuangzi",
@@ -1492,6 +2074,40 @@
      "Sophocle"
     ]
    },
+   "autres": [
+    {
+     "demande": "Que faisaient les Athéniens d’une planche usée du navire de Thésée ?",
+     "reponse": "Ils la remplaçaient par une neuve",
+     "precision": "D’après Plutarque, le bateau a tenu ainsi pendant des siècles.",
+     "leurres": [
+      "Ils la laissaient en place",
+      "Ils la repeignaient en noir",
+      "Ils la vendaient aux pèlerins",
+      "Ils la gardaient dans un temple"
+     ]
+    },
+    {
+     "demande": "Dire « c’est le même navire », c’est dire que l’essentiel est dans…",
+     "reponse": "La forme, l’usage ou l’histoire",
+     "precision": "Et donc pas dans le bois.",
+     "leurres": [
+      "Le bois des premières planches",
+      "Le nom peint sur la coque",
+      "Le port où il est amarré",
+      "Le nombre de planches"
+     ]
+    },
+    {
+     "demande": "Pour qui pense que le navire a changé, qu’est-ce qui reste à expliquer ?",
+     "reponse": "À quelle planche il a changé",
+     "leurres": [
+      "Qui a payé les réparations",
+      "D’où venait le bois neuf",
+      "Où sont les vieilles planches",
+      "Combien d’hommes il portait"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Plutarque",
@@ -1593,6 +2209,39 @@
      "La mémoire se met à inventer"
     ]
    },
+   "autres": [
+    {
+     "demande": "En 2021, quel effet la porte a-t-elle sur les 29 premiers volontaires ?",
+     "reponse": "Aucun",
+     "precision": "Les pièces étaient toutes identiques.",
+     "leurres": [
+      "Elle double les oublis",
+      "Elle aide la mémoire",
+      "Elle ralentit la marche",
+      "Elle les fait hésiter"
+     ]
+    },
+    {
+     "demande": "D’après l’étude de 2021, qu’est-ce qui brouille la mémoire plus que la porte elle-même ?",
+     "reponse": "Le changement de décor",
+     "precision": "Surtout quand la tête est déjà pleine.",
+     "leurres": [
+      "La distance parcourue",
+      "Le bruit de la porte",
+      "La taille de la pièce",
+      "L’heure de la journée"
+     ]
+    },
+    {
+     "demande": "Dans l’exemple de l’ascenseur, quel trajet devrait faire oublier le plus ?",
+     "reponse": "Du parking aux boutiques",
+     "leurres": [
+      "D’un étage de boutiques à l’autre",
+      "D’un étage de parking à l’autre",
+      "D’un étage de bureaux à l’autre"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Jessica McFadyen et ses collègues",
@@ -1665,6 +2314,40 @@
      "Les deux groupes, à égalité"
     ]
    },
+   "autres": [
+    {
+     "demande": "Combien de temps le gorille reste-t-il à l’écran ?",
+     "reponse": "Environ neuf secondes",
+     "precision": "Il s’arrête même face à la caméra pour se frapper la poitrine.",
+     "leurres": [
+      "Moins d’une seconde",
+      "Environ deux secondes",
+      "Environ trente secondes",
+      "Plus d’une minute"
+     ]
+    },
+    {
+     "demande": "Quand on raconte l’expérience du gorille, combien de gens pensent qu’ils l’auraient vu ?",
+     "reponse": "90 %",
+     "leurres": [
+      "30 %",
+      "50 %",
+      "70 %",
+      "10 %"
+     ]
+    },
+    {
+     "demande": "Quelle consigne reçoit-on avant de voir le film des deux équipes ?",
+     "reponse": "Compter les passes",
+     "precision": "Celles d’une seule des deux équipes.",
+     "leurres": [
+      "Repérer un intrus",
+      "Retenir les visages",
+      "Chronométrer le jeu",
+      "Deviner qui va gagner"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "American Psychological Association",
@@ -1752,6 +2435,40 @@
      "Ceux qui s’étaient testés"
     ]
    },
+   "autres": [
+    {
+     "demande": "Dans l’étude de 2006, qui retrouve le plus de texte au bout de cinq minutes ?",
+     "reponse": "Ceux qui ont relu",
+     "precision": "81 %, contre 75 %. Une semaine plus tard, c’est l’inverse.",
+     "leurres": [
+      "Ceux qui se sont testés",
+      "Ceux qui ont pris des notes",
+      "Ceux qui ont lu à voix haute",
+      "Ceux qui ont fait une pause"
+     ]
+    },
+    {
+     "demande": "Quel est le piège de la relecture ?",
+     "reponse": "L’impression de savoir",
+     "leurres": [
+      "La fatigue des yeux",
+      "La perte de temps",
+      "L’ennui",
+      "Les pages qu’on saute"
+     ]
+    },
+    {
+     "demande": "Comment les étudiants de 2006 se testent-ils ?",
+     "reponse": "Ils écrivent ce qui leur revient",
+     "precision": "La page est fermée.",
+     "leurres": [
+      "Ils répondent à un QCM",
+      "Ils s’interrogent à deux",
+      "Ils récitent devant la classe",
+      "Ils complètent un texte à trous"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Henry Roediger et Jeffrey Karpicke",
@@ -1814,6 +2531,40 @@
      "L’attraction de Mars"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quelle vitesse ressemble à celle de la Lune qui s’éloigne ?",
+     "reponse": "Celle d’un ongle qui pousse",
+     "precision": "3,8 centimètres par an.",
+     "leurres": [
+      "Celle d’une tortue qui marche",
+      "Celle d’un cheveu qui pousse",
+      "Celle d’une plume qui tombe",
+      "Celle d’un escargot qui avance"
+     ]
+    },
+    {
+     "demande": "On envoie un éclair laser vers la Lune. Au bout de combien de temps revient-il ?",
+     "reponse": "Environ 2,5 secondes",
+     "precision": "Pour une distance de 385 000 kilomètres en moyenne.",
+     "leurres": [
+      "Environ 0,1 seconde",
+      "Environ 12 secondes",
+      "Environ 1 minute",
+      "Environ 8 minutes"
+     ]
+    },
+    {
+     "demande": "De combien la Lune s’est-elle éloignée depuis 1969 ?",
+     "reponse": "De plus de deux mètres",
+     "leurres": [
+      "De quelques millimètres",
+      "D’environ dix centimètres",
+      "De plus de vingt mètres",
+      "D’environ un kilomètre"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "NASA",
@@ -1880,6 +2631,40 @@
      "Une lumière qui baisse pendant un an"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quelle distance sépare la Terre du Soleil ?",
+     "reponse": "Près de 150 millions de kilomètres",
+     "precision": "149 597 870 700 mètres : c’est la référence fixée en 2012.",
+     "leurres": [
+      "Près de 15 millions de kilomètres",
+      "Près de 1,5 milliard de kilomètres",
+      "Près de 400 000 kilomètres",
+      "Près de 50 millions de kilomètres"
+     ]
+    },
+    {
+     "demande": "Pourquoi le trajet de la lumière du Soleil varie-t-il un peu dans l’année ?",
+     "reponse": "L’orbite n’est pas un cercle parfait",
+     "leurres": [
+      "La lumière ralentit en hiver",
+      "Le Soleil change de taille",
+      "La Lune gêne le passage",
+      "L’air est plus épais en été"
+     ]
+    },
+    {
+     "demande": "Pourquoi le ciel du soir est-il un mélange d’époques ?",
+     "reponse": "Chaque astre a son propre retard",
+     "precision": "Plus il est loin, plus sa lumière est ancienne.",
+     "leurres": [
+      "Les étoiles changent de place",
+      "La Terre tourne sur elle-même",
+      "Les astres n’ont pas le même âge",
+      "La nuit tombe à des heures variables"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Union astronomique internationale",
@@ -1943,6 +2728,40 @@
      "Il signait d’une seule lettre"
     ]
    },
+   "autres": [
+    {
+     "demande": "Que voit-on à Syène, à midi, le jour du solstice d’été ?",
+     "reponse": "Le Soleil éclaire le fond d’un puits",
+     "precision": "Il est alors juste au-dessus de la ville.",
+     "leurres": [
+      "Une ombre partage le puits en deux",
+      "La Lune se reflète dans un puits",
+      "Le fond du puits reste noir",
+      "Le puits se vide de son eau"
+     ]
+    },
+    {
+     "demande": "Avec un stade de 185 mètres, de combien Ératosthène se trompe-t-il ?",
+     "reponse": "15 % de trop",
+     "precision": "46 000 kilomètres au lieu de 40 000.",
+     "leurres": [
+      "1 % de trop",
+      "50 % de trop",
+      "15 % de moins",
+      "Il trouve le double"
+     ]
+    },
+    {
+     "demande": "Que dirige Ératosthène à Alexandrie ?",
+     "reponse": "La bibliothèque",
+     "leurres": [
+      "Le port",
+      "Le phare",
+      "L’armée",
+      "Le marché aux grains"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Alan Chodos",
@@ -2121,6 +2940,40 @@
      "Noir"
     ]
    },
+   "autres": [
+    {
+     "demande": "Qui photographie un coucher de soleil sur Mars, le 15 avril 2015 ?",
+     "reponse": "Le robot Curiosity",
+     "leurres": [
+      "Le télescope Hubble",
+      "La sonde Voyager",
+      "Le robot Philae",
+      "Le satellite Spoutnik"
+     ]
+    },
+    {
+     "demande": "De quoi l’air de Mars est-il plein ?",
+     "reponse": "D’une poussière fine",
+     "precision": "Ses grains laissent mieux passer le bleu que le rouge.",
+     "leurres": [
+      "De vapeur d’eau",
+      "De fumée de volcan",
+      "De cristaux de sel",
+      "De gouttes de pluie"
+     ]
+    },
+    {
+     "demande": "Pourquoi le ciel de la Terre est-il bleu en pleine journée ?",
+     "reponse": "L’air éparpille surtout le bleu",
+     "precision": "Il nous en arrive donc de partout.",
+     "leurres": [
+      "Le ciel reflète la mer",
+      "Le Soleil envoie surtout du bleu",
+      "L’espace est bleu foncé",
+      "L’air est teinté de bleu"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "NASA Space Place",
@@ -2185,6 +3038,41 @@
      "Un lancer de disque en pierre"
     ]
    },
+   "autres": [
+    {
+     "demande": "Pourquoi retient-on 776 av. J.-C. comme date des premiers Jeux ?",
+     "reponse": "Le premier vainqueur connu date de là",
+     "precision": "Il y avait peut-être déjà eu bien des fêtes avant.",
+     "leurres": [
+      "Le stade porte cette date",
+      "Olympie est fondée cette année-là",
+      "Une longue guerre s’achève",
+      "Homère raconte cette fête"
+     ]
+    },
+    {
+     "demande": "Combien de fêtes olympiques avaient précédé celle de 776 av. J.-C., selon Aristodème d’Élis ?",
+     "reponse": "27",
+     "precision": "Sans que personne note qui avait gagné.",
+     "leurres": [
+      "7",
+      "12",
+      "50",
+      "100"
+     ]
+    },
+    {
+     "demande": "Combien de vainqueurs comptaient les tout premiers Jeux d’Olympie ?",
+     "reponse": "Un seul",
+     "precision": "Il n’y avait qu’une épreuve.",
+     "leurres": [
+      "Trois",
+      "Cinq",
+      "Douze",
+      "Un par cité"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Olympedia",
@@ -2249,6 +3137,39 @@
      "Aux Jeux de Munich, en 1972"
     ]
    },
+   "autres": [
+    {
+     "demande": "Comment des juges ont-ils d’abord accueilli le saut de Fosbury ?",
+     "reponse": "Ils l’ont refusé",
+     "leurres": [
+      "Ils l’ont applaudi",
+      "Ils l’ont filmé",
+      "Ils l’ont fait recopier",
+      "Ils l’ont noté plus haut"
+     ]
+    },
+    {
+     "demande": "Quelle hauteur Dick Fosbury franchit-il pour son record olympique ?",
+     "reponse": "2,24 m",
+     "leurres": [
+      "1,94 m",
+      "2,04 m",
+      "2,34 m",
+      "2,45 m"
+     ]
+    },
+    {
+     "demande": "À détente égale, pourquoi le saut de Fosbury passe-t-il une barre plus haute ?",
+     "reponse": "Le corps passe morceau par morceau",
+     "precision": "À chaque instant, une petite partie seulement est au-dessus de la barre.",
+     "leurres": [
+      "Le sauteur pousse sur deux pieds",
+      "Le sauteur est plus léger",
+      "Les bras tirent le corps",
+      "La barre plie au passage"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Comité international olympique",
@@ -2311,6 +3232,40 @@
      "En 1948"
     ]
    },
+   "autres": [
+    {
+     "demande": "D’où part le marathon des Jeux de 1908 ?",
+     "reponse": "Du château de Windsor",
+     "precision": "Pour que la famille royale voie bien le départ.",
+     "leurres": [
+      "De la Tour de Londres",
+      "Du palais de Buckingham",
+      "Du pont de Westminster",
+      "De l’université d’Oxford"
+     ]
+    },
+    {
+     "demande": "Quelle longueur avaient les tout premiers marathons olympiques ?",
+     "reponse": "Environ 40 km, selon le trajet",
+     "leurres": [
+      "42,195 km, au mètre près",
+      "Environ 30 km, sur une piste",
+      "50 km, en deux étapes",
+      "Environ 20 km, aller-retour"
+     ]
+    },
+    {
+     "demande": "Quelle distance courent encore les marathoniens aux Jeux d’Anvers, en 1920 ?",
+     "reponse": "42,750 km",
+     "precision": "La règle des 42,195 km n’arrive que l’année suivante.",
+     "leurres": [
+      "40,000 km",
+      "41,500 km",
+      "42,195 km",
+      "45,200 km"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Comité international olympique",
@@ -2435,6 +3390,41 @@
      "Les Gaulois"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quelle forme Hannibal donne-t-il à son infanterie, à Cannes ?",
+     "reponse": "Un croissant",
+     "precision": "La bosse est tournée vers l’ennemi.",
+     "leurres": [
+      "Un carré",
+      "Un cercle",
+      "Une pointe de flèche",
+      "Deux longues colonnes"
+     ]
+    },
+    {
+     "demande": "Où Hannibal place-t-il ses soldats les plus lourdement armés ?",
+     "reponse": "Aux deux bouts, en réserve",
+     "precision": "Ce sont ses Africains.",
+     "leurres": [
+      "Au milieu, en première ligne",
+      "Derrière les Romains",
+      "Autour de sa tente",
+      "Sur une colline voisine"
+     ]
+    },
+    {
+     "demande": "Selon Polybe, qu’est-ce qui a perdu les Romains à Cannes ?",
+     "reponse": "Leur propre élan",
+     "precision": "Ils se sont jetés dans l’espace qu’on leur laissait.",
+     "leurres": [
+      "Leur petit nombre",
+      "Le manque de vivres",
+      "Le mauvais temps",
+      "La peur des éléphants"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Polybe",
@@ -2503,6 +3493,40 @@
      "Il tire au sort"
     ]
    },
+   "autres": [
+    {
+     "demande": "Combien de programmes se présentent au second tournoi d’Axelrod ?",
+     "reponse": "Soixante-deux",
+     "precision": "De six pays, écrits par des gens qui savaient quoi battre.",
+     "leurres": [
+      "Six",
+      "Quatorze",
+      "Trente",
+      "Cent vingt"
+     ]
+    },
+    {
+     "demande": "Dans le jeu d’Axelrod, que se passe-t-il quand les deux joueurs trahissent ?",
+     "reponse": "Les deux y perdent",
+     "leurres": [
+      "Les deux y gagnent",
+      "Le premier l’emporte",
+      "La partie s’arrête",
+      "On rejoue le tour"
+     ]
+    },
+    {
+     "demande": "Que fait le programme gagnant d’Axelrod quand on le trahit ?",
+     "reponse": "Il réplique, puis pardonne",
+     "precision": "Il refait simplement ce que l’autre vient de faire.",
+     "leurres": [
+      "Il quitte la partie",
+      "Il trahit jusqu’à la fin",
+      "Il coopère quand même",
+      "Il change de règle"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Robert Axelrod",
@@ -2628,6 +3652,39 @@
      "Elle a grossi grâce aux renforts"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quel était le métier de Minard, qui a dessiné la campagne de Russie ?",
+     "reponse": "Ingénieur des ponts",
+     "precision": "Il était déjà à la retraite.",
+     "leurres": [
+      "Peintre de batailles",
+      "Général de Napoléon",
+      "Géographe du roi",
+      "Professeur de dessin"
+     ]
+    },
+    {
+     "demande": "Sur le dessin de Minard, qu’est-ce qui est noté sous le trait du retour ?",
+     "reponse": "Le froid",
+     "leurres": [
+      "Le nom des généraux",
+      "Le prix du pain",
+      "Le nombre de chevaux",
+      "Les heures de marche"
+     ]
+    },
+    {
+     "demande": "Que pense Edward Tufte, spécialiste des graphiques, du dessin de Minard ?",
+     "reponse": "C’est sans doute le meilleur",
+     "leurres": [
+      "Il est trop compliqué",
+      "Il est faux d’un bout à l’autre",
+      "Il oublie l’essentiel",
+      "Il est trop vieux pour servir"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Sara Brinch",
@@ -2686,6 +3743,39 @@
      "La loi de Parkinson"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quel défaut ont les données d’Abraham Wald sur les avions de guerre ?",
+     "reponse": "Elles viennent des seuls avions rentrés",
+     "leurres": [
+      "Elles comptent chaque tir deux fois",
+      "Elles mélangent deux armées",
+      "Elles datent de la guerre d’avant",
+      "Elles viennent d’avions neufs"
+     ]
+    },
+    {
+     "demande": "De quelle hypothèse part Abraham Wald ?",
+     "reponse": "Les tirs touchent à peu près partout",
+     "precision": "Une zone intacte n’est donc pas une zone épargnée.",
+     "leurres": [
+      "Les tirs visent le pilote",
+      "Les tirs touchent surtout les ailes",
+      "Les avions volent trop bas",
+      "Les avions neufs tiennent mieux"
+     ]
+    },
+    {
+     "demande": "Quel était le métier d’Abraham Wald ?",
+     "reponse": "Statisticien",
+     "leurres": [
+      "Pilote",
+      "Mécanicien",
+      "Général",
+      "Historien"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Bill Casselman",
@@ -2816,6 +3906,38 @@
      "Presque la totalité"
     ]
    },
+   "autres": [
+    {
+     "demande": "Qui explore l’épave d’Anticythère en 1901 ?",
+     "reponse": "Des pêcheurs d’éponges",
+     "leurres": [
+      "Des archéologues italiens",
+      "Des plongeurs de la marine",
+      "Des chercheurs de perles",
+      "Des marchands d’antiquités"
+     ]
+    },
+    {
+     "demande": "En plus du ciel, qu’annonçait la machine d’Anticythère ?",
+     "reponse": "Les dates des Jeux olympiques",
+     "leurres": [
+      "Les crues du Nil",
+      "Les jours de marché",
+      "Les tempêtes en mer",
+      "Les anniversaires des rois"
+     ]
+    },
+    {
+     "demande": "Comment faisait-on tourner les engrenages de la machine d’Anticythère ?",
+     "reponse": "À la main",
+     "leurres": [
+      "Avec un filet d’eau",
+      "Avec un poids",
+      "Avec un ressort",
+      "Avec le vent"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Tony Freeth et ses collègues",
@@ -2885,6 +4007,40 @@
      "Pour savoir qui buvait le plus"
     ]
    },
+   "autres": [
+    {
+     "demande": "Quand la première webcam est-elle reliée au Web ?",
+     "reponse": "En novembre 1993",
+     "precision": "Avant cela, l’image ne quittait pas le laboratoire.",
+     "leurres": [
+      "En janvier 1985",
+      "En mars 1989",
+      "En juin 1996",
+      "En août 2001"
+     ]
+    },
+    {
+     "demande": "Que montre la dernière image de la première webcam, en 2001 ?",
+     "reponse": "Des doigts sur l’interrupteur",
+     "leurres": [
+      "Une pièce vide",
+      "Une pancarte d’adieu",
+      "Le visage d’un chercheur",
+      "Un écran tout noir"
+     ]
+    },
+    {
+     "demande": "Qu’est devenu l’objet que filmait la première webcam ?",
+     "reponse": "Un journal allemand l’a acheté",
+     "precision": "Spiegel Online, aux enchères, pour 3 350 livres.",
+     "leurres": [
+      "Un chercheur l’a gardé",
+      "Un musée de Londres l’expose",
+      "On l’a jeté pendant les travaux",
+      "On l’a perdu au déménagement"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Quentin Stafford-Fraser",
@@ -2949,6 +4105,39 @@
      "Nikola Tesla"
     ]
    },
+   "autres": [
+    {
+     "demande": "Où l’équipe de Harvard scotche-t-elle l’insecte trouvé en 1947 ?",
+     "reponse": "Dans le cahier de bord",
+     "leurres": [
+      "Sur la porte du laboratoire",
+      "Sur la machine",
+      "Dans un album photo",
+      "Dans une lettre au directeur"
+     ]
+    },
+    {
+     "demande": "À qui attribue-t-on souvent, sans doute par erreur, la découverte de l’insecte de Harvard ?",
+     "reponse": "Grace Hopper",
+     "precision": "D’après le musée, le cahier n’était probablement pas le sien.",
+     "leurres": [
+      "Ada Lovelace",
+      "Alan Turing",
+      "Marie Curie",
+      "Albert Einstein"
+     ]
+    },
+    {
+     "demande": "Où est conservé le cahier à l’insecte ?",
+     "reponse": "Au Smithsonian, à Washington",
+     "leurres": [
+      "Au Science Museum, à Londres",
+      "Au Deutsches Museum, à Munich",
+      "Au Louvre, à Paris",
+      "Au Kremlin, à Moscou"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "National Museum of American History",
@@ -3010,6 +4199,39 @@
      "D’environ 1 000 kilomètres"
     ]
    },
+   "autres": [
+    {
+     "demande": "Combien de satellites GPS faut-il au moins pour trouver ta position ?",
+     "reponse": "Quatre",
+     "leurres": [
+      "Un",
+      "Deux",
+      "Dix",
+      "Vingt-quatre"
+     ]
+    },
+    {
+     "demande": "Que fait la vitesse des satellites GPS à leurs horloges ?",
+     "reponse": "Elle les ralentit",
+     "precision": "De 7 microsecondes par jour. La gravité plus faible les accélère de 45.",
+     "leurres": [
+      "Elle les accélère",
+      "Elle les arrête",
+      "Elle les dérègle au hasard",
+      "Elle ne leur fait rien"
+     ]
+    },
+    {
+     "demande": "Comment ton téléphone sait-il à quelle distance est un satellite GPS ?",
+     "reponse": "Par le retard de son signal",
+     "leurres": [
+      "Par la force de son signal",
+      "Par la couleur de sa lumière",
+      "Par sa place dans le ciel",
+      "Par le bruit de son signal"
+     ]
+    }
+   ],
    "sources": [
     {
      "auteur": "Richard Pogge",
