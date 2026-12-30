@@ -1,0 +1,995 @@
+{
+ "format": 1,
+ "publieLe": "2026-12-30T00:03:05.117Z",
+ "fiches": [
+  {
+   "id": "ce-qu-on-a-paye-nous-retient",
+   "titre": "Ce qu’on a payé nous retient",
+   "categorie": "business",
+   "etiquettes": [
+    "biais",
+    "argent",
+    "théâtre"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "abonnements",
+    "annotation": "ce que le plein tarif a fait voir en plus"
+   },
+   "repere": {
+    "annee": 1985,
+    "fait": "Un théâtre montre ce que nous fait faire l’argent déjà dépensé"
+   },
+   "paragraphes": [
+    "Un théâtre vend son abonnement 15 dollars. Au hasard, certains acheteurs le paient 2 ou 7 dollars de moins. Tous ont droit aux mêmes pièces.",
+    "Sur les cinq premières, ceux qui ont payé plein tarif en voient 4,1 en moyenne. Les autres, 3,3. Le programme est le même : ce qui change, c’est l’argent déjà parti.",
+    "L’effet s’use. Dans la seconde moitié de la saison, il n’y a plus de différence nette.",
+    "On appelle cela un coût irrécupérable. C’est lui qui fait finir un mauvais film parce qu’on a payé sa place, ou poursuivre un projet parce qu’on y a déjà mis beaucoup. Or cette dépense est perdue dans tous les cas. La seule question utile : à partir de maintenant, est-ce que ça vaut le coup ?"
+   ],
+   "retenir": "L’argent dépensé ne revient pas. Décide d’après ce qui vient, pas d’après ce que tu as payé.",
+   "question": {
+    "demande": "Qu’est-ce qu’un coût irrécupérable ?",
+    "reponse": "Une dépense déjà faite",
+    "precision": "Perdue quoi qu’on décide, elle ne devrait pas peser dans le choix."
+   },
+   "sources": [
+    {
+     "auteur": "Hal Arkes et Catherine Blumer",
+     "titre": "The Psychology of Sunk Cost",
+     "editeur": "Organizational Behavior and Human Decision Processes",
+     "annee": 1985,
+     "court": "Arkes et Blumer, 1985",
+     "lien": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "la-loi-de-parkinson",
+   "titre": "Moins de navires, plus de bureaux",
+   "categorie": "business",
+   "etiquettes": [
+    "organisation",
+    "bureaucratie",
+    "temps"
+   ],
+   "figure": {
+    "gabarit": "courbe",
+    "mesure": "Marine britannique, par rapport à 1914",
+    "unite": "%",
+    "reperes": [
+     "1914",
+     "1928"
+    ],
+    "series": [
+     {
+      "nom": "fonctionnaires",
+      "valeurs": [
+       100,
+       178
+      ]
+     },
+     {
+      "nom": "marins",
+      "valeurs": [
+       100,
+       68.5
+      ]
+     },
+     {
+      "nom": "navires",
+      "valeurs": [
+       100,
+       33
+      ]
+     }
+    ]
+   },
+   "repere": {
+    "annee": 1955,
+    "fait": "Parkinson énonce sa loi : le travail remplit le temps qu’on lui donne"
+   },
+   "paragraphes": [
+    "Une vieille dame qui n’a rien d’autre à faire peut mettre une journée entière à envoyer une carte postale. C’est l’exemple de Cyril Northcote Parkinson, en 1955, pour énoncer sa loi : le travail s’étale jusqu’à occuper tout le temps disponible.",
+    "Puis il sort les chiffres de la marine britannique. De 1914 à 1928, elle perd près d’un tiers de ses hommes et deux tiers de ses navires. Dans le même temps, les fonctionnaires de l’Amirauté passent de 2 000 à 3 569, soit 78 % de plus.",
+    "Il avance deux raisons. Un responsable veut des subordonnés, pas des rivaux. Et plus il y a de monde dans les bureaux, plus chacun donne du travail aux autres."
+   ],
+   "retenir": "Le travail prend toute la place qu’on lui laisse. Donne-lui moins de temps.",
+   "legende": "L’essai est une satire. Les chiffres viennent de Parkinson lui-même, et sa « loi » n’a rien de scientifique.",
+   "question": {
+    "demande": "Que dit la loi de Parkinson ?",
+    "reponse": "Que le travail s’étale",
+    "precision": "Jusqu’à occuper tout le temps disponible."
+   },
+   "sources": [
+    {
+     "auteur": "Cyril Northcote Parkinson",
+     "titre": "Parkinson’s Law",
+     "editeur": "The Economist",
+     "annee": 1955,
+     "court": "Parkinson, 1955",
+     "lien": "https://econ.st/2lmsHZa"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "deux-ans-sans-la-joconde",
+   "titre": "Deux ans sans la Joconde",
+   "categorie": "culture-generale",
+   "etiquettes": [
+    "vol",
+    "musée",
+    "Louvre"
+   ],
+   "figure": {
+    "gabarit": "recit"
+   },
+   "repere": {
+    "annee": 1911,
+    "mois": 8,
+    "jour": 21,
+    "fait": "La Joconde quitte le Louvre avec son voleur"
+   },
+   "paragraphes": [
+    "Le dimanche 20 août 1911, Vincenzo Peruggia se cache dans le Louvre. Il connaît la maison : il a travaillé à la vitrine qui protège la Joconde.",
+    "Le lendemain est un lundi, jour de fermeture. Il décroche le tableau et quitte le musée avec. Pas de commando, pas de plan compliqué : un jour sans visiteurs et quelqu’un qui savait où aller.",
+    "Pendant deux ans, la Joconde a disparu. Elle réapparaît à Florence, quand le voleur cherche à la vendre à un antiquaire, Alfredo Geri. Elle retrouve le Louvre le 4 janvier 1914."
+   ],
+   "retenir": "Le voleur de la Joconde connaissait bien sa vitrine. Il y avait travaillé.",
+   "question": {
+    "demande": "Pourquoi le voleur de la Joconde connaissait-il si bien les lieux ?",
+    "reponse": "Il avait travaillé à la vitrine du tableau",
+    "precision": "Vincenzo Peruggia connaissait déjà la maison."
+   },
+   "sources": [
+    {
+     "auteur": "Musée du Louvre",
+     "titre": "Transcription textuelle, la Joconde",
+     "editeur": "Musée du Louvre",
+     "annee": 2021,
+     "lien": "https://api-www.louvre.fr/sites/default/files/2021-11/Transcription%20textuelle%20Joconde.pdf"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "la-loi-qui-evite-greenwich",
+   "titre": "La loi qui évite le mot Greenwich",
+   "categorie": "culture-generale",
+   "etiquettes": [
+    "temps",
+    "loi",
+    "Paris"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "9 min",
+     "21 s"
+    ],
+    "annotation": "l’écart entre l’heure de Paris et celle de Greenwich"
+   },
+   "repere": {
+    "annee": 1911,
+    "mois": 3,
+    "jour": 9,
+    "fait": "Une loi donne à la France l’heure de Greenwich, sans la nommer"
+   },
+   "paragraphes": [
+    "En 1884, le monde se choisit une heure de référence : celle de Greenwich, en Angleterre. La France garde la sienne, l’heure de Paris.",
+    "Elle se rallie en 1911, mais à sa façon. Selon la loi du 9 mars, l’heure légale est « l’heure, temps moyen de Paris, retardée de neuf minutes vingt et une secondes ». L’article est unique, et le mot Greenwich n’y figure pas. C’est pourtant exactement son heure.",
+    "Dans la nuit du 10 au 11 mars, des horloges publiques s’arrêtent, attendent neuf minutes et vingt et une secondes, puis repartent.",
+    "La formule est restée en vigueur jusqu’en 1978."
+   ],
+   "retenir": "Quand un texte contourne un mot, le mot manquant en dit parfois plus que le reste.",
+   "question": {
+    "demande": "Que cachaient les « neuf minutes vingt et une secondes » de la loi de 1911 ?",
+    "reponse": "Le passage à l’heure de Greenwich",
+    "precision": "La France l’adoptait sans jamais écrire ce nom."
+   },
+   "sources": [
+    {
+     "auteur": "Institut de mécanique céleste et de calcul des éphémérides",
+     "titre": "Qu’est-ce que l’heure ?",
+     "editeur": "IMCCE, Observatoire de Paris",
+     "court": "Observatoire de Paris",
+     "lien": "https://promenade.imcce.fr/fr/pages5/502.html"
+    },
+    {
+     "auteur": "Journal officiel",
+     "titre": "Loi du 9 mars 1911 sur l’heure légale, texte recopié dans une liste de diffusion de l’IANA",
+     "editeur": "IANA",
+     "annee": 1911,
+     "lien": "https://lists.iana.org/hyperkitty/list/tz@iana.org/message/JUDUVVBB6JUWQCTKQ56MYKZFTHY4UCPO/"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "si-alors",
+   "titre": "Si… alors, pour passer à l’acte",
+   "categorie": "developpement-personnel",
+   "etiquettes": [
+    "motivation",
+    "objectifs"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "53 %"
+    ],
+    "annotation": "des bonnes intentions de santé sont suivies d’un acte"
+   },
+   "repere": {
+    "annee": 2006,
+    "fait": "94 études le confirment : un plan « si… alors » aide à agir"
+   },
+   "paragraphes": [
+    "Vouloir ne suffit pas. Quand il s’agit de faire du sport ou de passer un dépistage, les bonnes intentions ne sont suivies d’un acte que 53 % du temps, à peine plus d’une fois sur deux.",
+    "Le psychologue Peter Gollwitzer propose de compléter une phrase : « Si telle situation se présente, alors je ferai telle chose. » Par exemple : si je pose mon sac en rentrant, alors j’enfile mes chaussures de course.",
+    "La différence paraît mince. Pourtant, sur 94 études, ces plans aident nettement à atteindre un but. Le moment, le lieu et le geste sont choisis d’avance : le jour venu, il n’y a plus rien à décider.",
+    "Deux conditions. Il faut tenir au but, car un plan ne donne pas envie. Et il faut être précis : « faire plus de sport demain » perd tout l’avantage."
+   ],
+   "retenir": "Décide d’avance du moment : « si telle chose arrive, alors je fais ça ».",
+   "question": {
+    "demande": "Quelle forme donner à un plan pour avoir plus de chances de le suivre ?",
+    "reponse": "« Si… alors »",
+    "precision": "Si telle situation se présente, alors je ferai telle chose."
+   },
+   "sources": [
+    {
+     "auteur": "Peter Gollwitzer et Paschal Sheeran",
+     "titre": "Implementation Intentions",
+     "editeur": "National Cancer Institute",
+     "court": "Gollwitzer et Sheeran",
+     "lien": "https://cancercontrol.cancer.gov/brp/research/constructs/goal_intent_attain.pdf"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "une-habitude-en-21-jours",
+   "titre": "Une habitude se prend en 21 jours",
+   "categorie": "developpement-personnel",
+   "etiquettes": [
+    "idée reçue",
+    "habitude"
+   ],
+   "figure": {
+    "gabarit": "idee-recue",
+    "barre": "21 jours",
+    "dessin": "soixante-six",
+    "annotation": "tout dépend de la personne et du geste"
+   },
+   "repere": {
+    "annee": 2009,
+    "fait": "À Londres, une habitude met 66 jours en moyenne à s’installer"
+   },
+   "paragraphes": [
+    "On lit partout qu’il faut 21 jours pour prendre une habitude. À Londres, la chercheuse Phillippa Lally et ses collègues ont préféré mesurer.",
+    "Des volontaires ont choisi un geste à répéter chaque jour, et l’équipe a suivi le moment où il venait tout seul. Résultat : 66 jours en moyenne, et surtout des écarts énormes, de 18 à 254 jours.",
+    "Le chiffre de 66 n’est donc pas une nouvelle règle. Il dit surtout qu’au bout de trois semaines, il est normal que ce soit encore un effort.",
+    "Autre résultat, plutôt rassurant : manquer une fois ne change pas grand-chose. Si tu sautes un jour, reprends le lendemain, sans repartir de zéro."
+   ],
+   "retenir": "Compte en mois, pas en semaines, et ne repars pas de zéro pour un jour manqué.",
+   "question": {
+    "demande": "En moyenne, combien de jours faut-il pour prendre une habitude ?",
+    "reponse": "Environ 66 jours",
+    "precision": "Avec de grands écarts, de 18 à 254."
+   },
+   "sources": [
+    {
+     "auteur": "Pippa Lally, interrogée par l’Université du Surrey",
+     "titre": "Does it really take 66 days to form a habit?",
+     "editeur": "University of Surrey",
+     "court": "Lally, Université du Surrey",
+     "lien": "https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally"
+    },
+    {
+     "auteur": "University College London",
+     "titre": "How long does it take to form a habit?",
+     "editeur": "UCL News",
+     "annee": 2009,
+     "lien": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "les-vikings-et-leurs-casques",
+   "titre": "Les Vikings et leurs casques à cornes",
+   "categorie": "histoire",
+   "etiquettes": [
+    "idée reçue",
+    "Moyen Âge",
+    "opéra"
+   ],
+   "figure": {
+    "gabarit": "idee-recue",
+    "barre": "à cornes",
+    "dessin": "casque-viking",
+    "annotation": "les cornes viennent d’un opéra de 1876"
+   },
+   "repere": {
+    "annee": 1876,
+    "fait": "Un opéra de Wagner met des cornes aux Vikings"
+   },
+   "paragraphes": [
+    "Aucun des casques vikings retrouvés n’a de cornes. L’un des rares exemplaires complets vient de Gjermundbu, en Norvège : une calotte de fer arrondie, avec des sortes de lunettes en métal pour protéger les yeux.",
+    "Les cornes sortent d’un théâtre. En 1876, Richard Wagner présente à Bayreuth L’Anneau du Nibelung. Son costumier, Carl Emil Doepler, crée un casque à cornes de vache. En moins de vingt ans, ce casque veut dire « Viking » jusque dans les publicités.",
+    "Le Nord a bien connu des casques à cornes, mais près de deux mille ans avant les Vikings, à l’âge du bronze."
+   ],
+   "retenir": "Une image répétée partout n’est pas une preuve. Celle-ci sort d’un atelier de costumes.",
+   "question": {
+    "demande": "D’où viennent les cornes qu’on prête aux casques vikings ?",
+    "reponse": "D’un opéra de Wagner",
+    "precision": "De ses costumes, à Bayreuth, en 1876."
+   },
+   "sources": [
+    {
+     "auteur": "Roberta Frank",
+     "titre": "The Invention of the Viking Horned Helmet",
+     "editeur": "International Scandinavian and Medieval Studies in Memory of Gerd Wolfgang Weber",
+     "annee": 2000,
+     "court": "Frank, 2000"
+    },
+    {
+     "auteur": "Popular Science",
+     "titre": "Horned helmets came from Bronze Age artists, not Vikings",
+     "editeur": "Popular Science",
+     "lien": "https://www.popsci.com/science/viking-horns-truth/"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "magellan-et-le-tour-du-monde",
+   "titre": "Magellan a fait le tour du monde",
+   "categorie": "histoire",
+   "etiquettes": [
+    "idée reçue",
+    "exploration"
+   ],
+   "figure": {
+    "gabarit": "idee-recue",
+    "barre": "le tour du monde",
+    "dessin": "tour-inacheve",
+    "annotation": "tué aux Philippines en 1521, avant le retour"
+   },
+   "repere": {
+    "annee": 1522,
+    "mois": 9,
+    "fait": "Elcano achève le premier tour du monde, sans Magellan"
+   },
+   "paragraphes": [
+    "En septembre 1519, Fernand de Magellan quitte l’Espagne avec cinq navires. Son nom est resté attaché au premier tour du monde.",
+    "Pourtant, le 27 avril 1521, il attaque les hommes du chef Lapu-Lapu sur l’île de Mactan, aux Philippines, et il y est tué. C’est le Basque Juan Sebastián Elcano qui rentre en Espagne, en septembre 1522, avec le seul navire restant, la Victoria. Environ 80 % des hommes de l’expédition sont morts.",
+    "Quelqu’un a peut-être bouclé le tour avant lui : Enrique, acheté comme esclave par Magellan avant le voyage. Aux Philippines, il comprenait la langue des habitants. S’il avait grandi là, il venait de rentrer chez lui après avoir fait le tour de la Terre."
+   ],
+   "retenir": "Le nom qu’on retient n’est pas toujours celui de la personne qui a fini le voyage.",
+   "legende": "Le tour d’Enrique reste une hypothèse : rien ne prouve avec certitude où il avait grandi.",
+   "question": {
+    "demande": "Qui a ramené en Espagne le dernier navire de Magellan ?",
+    "reponse": "Juan Sebastián Elcano",
+    "precision": "En 1522. Magellan était mort aux Philippines l’année précédente."
+   },
+   "sources": [
+    {
+     "auteur": "National Geographic",
+     "titre": "Article sur Magellan et le premier tour du monde",
+     "editeur": "National Geographic",
+     "lien": "https://www.nationalgeographic.com/culture/article/magellan-first-sail-around-world-think-again"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "ce-qui-depend-de-toi",
+   "titre": "Ce qui dépend de toi",
+   "categorie": "philosophie",
+   "etiquettes": [
+    "stoïcisme",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "recit"
+   },
+   "repere": {
+    "annee": 125,
+    "environ": true,
+    "fait": "Arrien réunit les leçons d’Épictète dans un manuel"
+   },
+   "paragraphes": [
+    "Le Manuel d’Épictète s’ouvre sur un tri : « Parmi les choses, les unes dépendent de nous, les autres n’en dépendent pas. »",
+    "D’un côté, ce qui est ton œuvre : tes opinions, ta volonté, tes désirs, tes refus. De l’autre, ton corps, tes biens, ta réputation, les honneurs. Le corps surprend dans cette liste. C’est que tu peux en prendre soin, mais pas lui interdire de tomber malade.",
+    "Épictète en fait un réflexe. Quelque chose t’inquiète ? Range-le dans une des deux colonnes. S’il ne dépend pas de toi, garde cette réponse toute prête : « Il n’y a rien là qui me regarde, moi. »",
+    "Ce n’est pas baisser les bras. Le sujet d’un examen ne dépend pas de toi. Ta préparation, si. L’énergie que tu retires à la seconde colonne peut aller à la première."
+   ],
+   "retenir": "Avant de t’inquiéter, trie : est-ce que ça dépend de toi ?",
+   "question": {
+    "demande": "Pour Épictète, ta réputation dépend-elle de toi ?",
+    "reponse": "Non",
+    "precision": "Il la range avec le corps, les biens et les honneurs, qui ne dépendent pas de nous."
+   },
+   "sources": [
+    {
+     "auteur": "Épictète",
+     "titre": "Manuel, traduction de Jean-Marie Guyau",
+     "editeur": "Delagrave, sur Wikisource",
+     "annee": 1875,
+     "court": "Épictète, Manuel",
+     "lien": "https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Guyau)/Manuel"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "toujours-le-meme-navire",
+   "titre": "Toujours le même navire ?",
+   "categorie": "philosophie",
+   "etiquettes": [
+    "identité",
+    "Antiquité"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "navire",
+    "annotation": "en blanc, les planches remplacées"
+   },
+   "repere": {
+    "annee": 110,
+    "environ": true,
+    "fait": "Plutarque raconte le navire de Thésée, refait planche par planche"
+   },
+   "paragraphes": [
+    "Les Athéniens ont longtemps gardé le navire sur lequel Thésée était rentré. Quand une planche s’usait, ils la remplaçaient par une neuve. D’après Plutarque, le bateau a tenu ainsi pendant des siècles.",
+    "À force, que restait-il du premier ? Les philosophes en ont fait un exemple. Pour les uns, c’était toujours le même navire. Pour les autres, ce n’était plus lui.",
+    "Essaie de trancher. Si c’est le même, alors ce n’est pas le bois qui compte, mais la forme, l’usage ou l’histoire. Si ce n’est plus le même, il faut dire à quelle planche il a cessé de l’être.",
+    "Le problème dépasse les bateaux. Un régiment fondé il y a deux siècles, une équipe dont tous les joueurs ont changé, un groupe sans aucun membre d’origine : on parle pourtant du même régiment, de la même équipe, du même groupe."
+   ],
+   "retenir": "Une chose peut changer pièce par pièce. Reste à dire ce qui fait qu’elle est « la même ».",
+   "legende": "Thésée est un héros de mythe. Plutarque rapporte une tradition, bien des siècles plus tard.",
+   "question": {
+    "demande": "Quelle question pose le navire de Thésée ?",
+    "reponse": "Est-ce encore le même navire ?",
+    "precision": "Une fois toutes ses planches remplacées, une à une."
+   },
+   "sources": [
+    {
+     "auteur": "Plutarque",
+     "titre": "Vie de Thésée",
+     "editeur": "Vies des hommes illustres, sur Wikisource",
+     "court": "Plutarque, Vie de Thésée",
+     "lien": "https://fr.wikisource.org/wiki/Vies_des_hommes_illustres/Th%C3%A9s%C3%A9e"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "le-gorille-invisible",
+   "titre": "Le gorille que la moitié ne voit pas",
+   "categorie": "psychologie",
+   "etiquettes": [
+    "attention",
+    "perception"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "gorille",
+    "annotation": "il est resté neuf secondes à l’écran"
+   },
+   "repere": {
+    "annee": 1999,
+    "fait": "La moitié des spectateurs ne voit pas passer un gorille"
+   },
+   "paragraphes": [
+    "Un film montre deux équipes, l’une en noir, l’autre en blanc, qui se passent un ballon. Ta consigne : compter les passes d’une seule équipe.",
+    "Pendant que tu comptes, une personne déguisée en gorille entre dans le jeu, s’arrête face à la caméra, se frappe la poitrine et repart. Elle reste environ neuf secondes à l’écran. Dans l’expérience publiée en 1999 par Daniel Simons et Christopher Chabris, la moitié des spectateurs ne l’a pas remarquée.",
+    "Le gorille était pourtant bien visible. C’est l’attention qui était ailleurs. Ceux qui suivaient l’équipe en noir l’ont vu plus souvent : il était de la couleur qu’ils surveillaient.",
+    "Et quand on raconte l’expérience, 90 % des gens pensent qu’ils l’auraient vu."
+   ],
+   "retenir": "Se concentrer sur une chose rend aveugle au reste, même quand le reste est un gorille.",
+   "question": {
+    "demande": "Dans le film des deux équipes, quelle part des spectateurs n’a pas vu le gorille ?",
+    "reponse": "La moitié",
+    "precision": "Ils étaient occupés à compter les passes d’une équipe."
+   },
+   "sources": [
+    {
+     "auteur": "American Psychological Association",
+     "titre": "Monitor on Psychology, avril 2001",
+     "editeur": "APA",
+     "annee": 2001,
+     "court": "APA, 2001",
+     "lien": "https://www.apa.org/monitor/apr01/blindness"
+    },
+    {
+     "auteur": "Daniel Simons",
+     "titre": "Monkeying around with the gorillas in our midst",
+     "editeur": "i-Perception",
+     "annee": 2010,
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3563049"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "se-tester-vaut-mieux-que-relire",
+   "titre": "Se tester vaut mieux que relire",
+   "categorie": "psychologie",
+   "etiquettes": [
+    "mémoire",
+    "apprentissage"
+   ],
+   "figure": {
+    "gabarit": "courbe",
+    "mesure": "Part du texte retrouvée",
+    "unite": "%",
+    "reperes": [
+     "5 min",
+     "2 jours",
+     "1 semaine"
+    ],
+    "series": [
+     {
+      "nom": "relire",
+      "valeurs": [
+       81,
+       54,
+       42
+      ]
+     },
+     {
+      "nom": "se tester",
+      "valeurs": [
+       75,
+       68,
+       56
+      ]
+     }
+    ]
+   },
+   "repere": {
+    "annee": 2006,
+    "fait": "Des étudiants retiennent mieux en se testant qu’en relisant"
+   },
+   "paragraphes": [
+    "En 2006, deux psychologues donnent deux textes courts à des étudiants. Le premier, ils le relisent. Pour le second, ils ferment la page et écrivent tout ce qui leur revient.",
+    "Cinq minutes plus tard, relire semble gagner : 81 % du texte retrouvé, contre 75 %. Une semaine après, c’est l’inverse : 42 % en relisant, 56 % en se testant.",
+    "Le piège, c’est l’impression de savoir. Dans une seconde expérience, ceux qui avaient le plus relu étaient les plus sûrs d’eux. Ce sont eux qui ont le plus oublié."
+   ],
+   "retenir": "Pour retenir, ferme la page et cherche dans ta tête.",
+   "question": {
+    "demande": "Une semaine après, qui retrouve le plus, ceux qui ont relu ou ceux qui se sont testés ?",
+    "reponse": "Ceux qui se sont testés",
+    "precision": "56 % du texte, contre 42 % en relisant."
+   },
+   "sources": [
+    {
+     "auteur": "Henry Roediger et Jeffrey Karpicke",
+     "titre": "Test-Enhanced Learning",
+     "editeur": "Psychological Science",
+     "annee": 2006,
+     "court": "Roediger et Karpicke, 2006",
+     "lien": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "la-lune-s-eloigne",
+   "titre": "La Lune s’éloigne au rythme de tes ongles",
+   "categorie": "sciences",
+   "etiquettes": [
+    "Lune",
+    "marées",
+    "Apollo"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "3,8 cm"
+    ],
+    "annotation": "de plus chaque année entre la Terre et la Lune"
+   },
+   "repere": {
+    "annee": 1969,
+    "mois": 7,
+    "fait": "Apollo 11 pose un miroir sur la Lune pour mesurer sa distance"
+   },
+   "paragraphes": [
+    "La Lune s’éloigne de la Terre de 3,8 centimètres par an, à peu près la vitesse à laquelle poussent tes ongles.",
+    "On le sait grâce à du matériel laissé là-haut exprès. Les équipages d’Apollo 11, 14 et 15 ont posé sur le sol lunaire des panneaux qui renvoient la lumière droit vers sa source. Depuis la Terre, on leur envoie un éclair laser et on chronomètre : il revient au bout de 2,5 secondes environ. La distance, 385 000 kilomètres en moyenne, se mesure ainsi à quelques millimètres près.",
+    "Ce sont les marées qui l’éloignent. La Lune soulève les océans, et la Terre, qui tourne plus vite qu’elle, entraîne ce renflement un peu en avant. Il tire la Lune à son tour et l’envoie, peu à peu, sur une orbite plus haute.",
+    "Depuis le premier panneau, posé en 1969, elle a pris plus de deux mètres."
+   ],
+   "retenir": "Même un paysage qui semble fixe bouge, si on le mesure assez finement et assez longtemps.",
+   "question": {
+    "demande": "Comment sait-on que la Lune s’éloigne de 3,8 cm par an ?",
+    "reponse": "En chronométrant un laser",
+    "precision": "Il fait l’aller-retour jusqu’aux réflecteurs laissés par les missions Apollo."
+   },
+   "sources": [
+    {
+     "auteur": "NASA",
+     "titre": "Laser Beams Reflected Between Earth and Moon Boost Science",
+     "editeur": "NASA",
+     "lien": "https://www.nasa.gov/solar-system/laser-beams-reflected-between-earth-and-moon-boost-science/"
+    },
+    {
+     "auteur": "Jet Propulsion Laboratory",
+     "titre": "The Apollo Experiment That Keeps on Giving",
+     "editeur": "NASA",
+     "lien": "https://www.jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving/"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "le-soleil-d-il-y-a-huit-minutes",
+   "titre": "Le Soleil que tu vois date d’il y a 8 min 19 s",
+   "categorie": "sciences",
+   "etiquettes": [
+    "lumière",
+    "astronomie"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "8 min",
+     "19 s"
+    ],
+    "annotation": "le trajet de la lumière, du Soleil à la Terre",
+    "dessin": "soleil-terre"
+   },
+   "repere": {
+    "annee": 2012,
+    "fait": "La distance de la Terre au Soleil devient un nombre exact"
+   },
+   "paragraphes": [
+    "Quand un rayon de soleil touche ta main, il est parti depuis plus de huit minutes.",
+    "Le calcul tient en une ligne. En 2012, les astronomes ont fixé la distance de référence entre la Terre et le Soleil à 149 597 870 700 mètres. La lumière parcourt 299 792 458 mètres par seconde. Une division, et on trouve 499 secondes, soit 8 minutes et 19 secondes.",
+    "C’est une valeur de référence : l’orbite de la Terre n’est pas un cercle parfait, donc le trajet s’allonge ou raccourcit un peu au fil de l’année.",
+    "Si le Soleil s’éteignait maintenant, rien ne changerait ici pendant huit minutes. Et plus un astre est loin, plus ce retard grandit. Le ciel du soir est un mélange d’époques."
+   ],
+   "retenir": "Regarder loin, c’est regarder le passé.",
+   "question": {
+    "demande": "Combien de temps met la lumière du Soleil pour nous parvenir ?",
+    "reponse": "8 minutes et 19 secondes",
+    "precision": "Pour près de 150 millions de kilomètres."
+   },
+   "sources": [
+    {
+     "auteur": "Union astronomique internationale",
+     "titre": "Résolution B2 : re-définition de l’unité astronomique de longueur",
+     "editeur": "UAI",
+     "annee": 2012,
+     "court": "UAI, 2012",
+     "lien": "https://iauarchive.eso.org/static/resolutions/IAU2012_ResolB2_French.pdf"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "passer-la-barre-de-dos",
+   "titre": "Passer la barre en lui tournant le dos",
+   "categorie": "sport",
+   "etiquettes": [
+    "saut en hauteur",
+    "jeux Olympiques"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "sauteur",
+    "annotation": "son centre de gravité, sous la barre"
+   },
+   "repere": {
+    "annee": 1968,
+    "mois": 10,
+    "fait": "À Mexico, Fosbury passe la barre en lui tournant le dos"
+   },
+   "paragraphes": [
+    "Aux Jeux de Mexico, en 1968, Dick Fosbury franchit 2,24 m, record olympique. Le monde découvre surtout sa façon de sauter : il tourne le dos à la barre et la passe face au ciel.",
+    "Des juges avaient d’abord refusé ce saut. Il était pourtant très malin. En se cambrant, Fosbury fait passer son corps morceau par morceau. À chaque instant, seule une petite partie se trouve au-dessus de la barre, et son centre de gravité, lui, peut passer dessous.",
+    "À détente égale, il franchit donc une barre plus haute. Il n’a pas appris à sauter plus haut : il a changé ce qu’il fallait faire monter."
+   ],
+   "retenir": "Quand tout le monde cherche à pousser plus fort, change de façon de passer.",
+   "question": {
+    "demande": "Dans un saut à la Fosbury, qu’est-ce qui peut passer sous la barre ?",
+    "reponse": "Le centre de gravité du sauteur",
+    "precision": "Son corps passe au-dessus, une partie après l’autre."
+   },
+   "sources": [
+    {
+     "auteur": "Comité international olympique",
+     "titre": "Richard Fosbury, la révolution du saut en hauteur",
+     "editeur": "CIO",
+     "court": "Comité olympique",
+     "lien": "https://www.olympics.com/cio/news/richard-fosbury-la-revolution-du-saut-en-hauteur"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "pourquoi-42-195-kilometres",
+   "titre": "Pourquoi le marathon fait 42,195 km",
+   "categorie": "sport",
+   "etiquettes": [
+    "marathon",
+    "jeux Olympiques",
+    "Londres"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "42,195",
+     "km"
+    ],
+    "annotation": "du château de Windsor à la loge royale, en 1908"
+   },
+   "repere": {
+    "annee": 1908,
+    "mois": 7,
+    "fait": "À Londres, le marathon mesure 42,195 km pour la première fois"
+   },
+   "paragraphes": [
+    "Les premiers marathons olympiques n’avaient pas de longueur fixe. On courait autour de 40 kilomètres, selon le trajet.",
+    "En 1908, à Londres, le départ est donné au château de Windsor, pour que la famille royale le voie bien. L’arrivée est placée dans le stade, face à la loge royale. Entre les deux, il y a 26 miles et 385 yards : 42,195 kilomètres.",
+    "Rien de sportif là-dedans, et la distance ne s’impose pas aussitôt. Aux Jeux d’Anvers, en 1920, les coureurs font encore 42,750 kilomètres. C’est seulement en 1921 que les 42,195 kilomètres de Londres deviennent la règle."
+   ],
+   "retenir": "Un chiffre très précis cache parfois une histoire plutôt qu’une raison.",
+   "legende": "On raconte que la reine Alexandra voulait que les enfants royaux voient le départ depuis leur chambre. Les récits ne concordent pas.",
+   "question": {
+    "demande": "D’où viennent les 42,195 km du marathon ?",
+    "reponse": "Des Jeux de Londres, en 1908",
+    "precision": "C’est la distance entre le château de Windsor et la loge royale du stade."
+   },
+   "sources": [
+    {
+     "auteur": "Comité international olympique",
+     "titre": "The inaugural modern Olympic marathon",
+     "editeur": "CIO",
+     "court": "Comité olympique",
+     "lien": "https://www.olympics.com/ioc/news/the-inaugural-modern-olympic-marathon"
+    },
+    {
+     "auteur": "Musée olympique",
+     "titre": "Exactly 42.195 kilometres",
+     "editeur": "Google Arts & Culture",
+     "lien": "https://artsandculture.google.com/story/exactly-42-195-kilometres-the-olympic-museum/UQUxmUDpLTLLUA"
+    },
+    {
+     "auteur": "Elizabeth Nix",
+     "titre": "Why Is a Marathon 26.2 Miles?",
+     "editeur": "History",
+     "annee": 2014,
+     "lien": "https://www.history.com/articles/why-is-a-marathon-26-2-miles"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "donnant-donnant",
+   "titre": "Gentil d’abord, mais jamais naïf",
+   "categorie": "strategie",
+   "etiquettes": [
+    "coopération",
+    "théorie des jeux"
+   ],
+   "figure": {
+    "gabarit": "nombre",
+    "lignes": [
+     "62"
+    ],
+    "annotation": "programmes au second tournoi, et le plus simple gagne encore"
+   },
+   "repere": {
+    "annee": 1979,
+    "fait": "Le programme le plus simple gagne le tournoi d’Axelrod"
+   },
+   "paragraphes": [
+    "En 1979, le politologue Robert Axelrod invite des chercheurs à un tournoi de programmes. Le jeu oppose deux joueurs qui, à chaque tour, choisissent de coopérer ou de trahir. Trahir rapporte sur le moment. Si les deux trahissent, les deux y perdent.",
+    "Quatorze programmes se présentent. Le gagnant est le plus simple de tous : coopérer au premier tour, puis refaire ce que l’autre vient de faire.",
+    "Axelrod publie le résultat et relance l’invitation. Soixante-deux programmes arrivent de six pays, écrits par des gens qui savent quoi battre. Le même gagne encore.",
+    "Il y voit un mélange de qualités : ne jamais trahir le premier, répliquer, pardonner, rester facile à comprendre."
+   ],
+   "retenir": "Commence par coopérer, réponds si on te trahit, puis passe à autre chose.",
+   "legende": "On en fait parfois une recette universelle. Des chercheurs rappellent que le résultat dépend aussi des points choisis pour ce jeu.",
+   "question": {
+    "demande": "Quelle règle a gagné les deux tournois de Robert Axelrod ?",
+    "reponse": "Donnant-donnant",
+    "precision": "Coopérer d’abord, puis faire ce que l’autre vient de faire."
+   },
+   "sources": [
+    {
+     "auteur": "Robert Axelrod",
+     "titre": "The Evolution of Cooperation, extraits",
+     "editeur": "Basic Books",
+     "annee": 1984,
+     "court": "Axelrod, 1984",
+     "lien": "https://cse.iitk.ac.in/users/amit/books/axelrod-1984-evolution-of-cooperation.html"
+    },
+    {
+     "auteur": "Étude en accès libre",
+     "titre": "Critique des conclusions tirées des tournois d’Axelrod",
+     "editeur": "PubMed Central",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520619"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "les-avions-qui-manquent",
+   "titre": "Les avions qui manquent",
+   "categorie": "strategie",
+   "etiquettes": [
+    "biais",
+    "statistiques",
+    "Seconde Guerre mondiale"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "avion",
+    "annotation": "sans impact : touchés là, les avions ne sont pas rentrés"
+   },
+   "repere": {
+    "annee": 1943,
+    "fait": "Abraham Wald pense aux avions qui ne sont pas revenus"
+   },
+   "paragraphes": [
+    "En 1943, le statisticien Abraham Wald cherche à mesurer ce qu’un avion de guerre peut encaisser. Ses données ont un défaut : elles viennent des seuls appareils rentrés à la base.",
+    "Il part d’une hypothèse : les tirs touchent un avion à peu près partout. Si une zone est rarement abîmée sur les avions revenus, ce n’est donc pas qu’elle est épargnée. C’est que les avions touchés à cet endroit ne sont pas rentrés.",
+    "Ce piège s’appelle le biais du survivant. Il réapparaît dès qu’on tire des leçons des seuls gagnants : entreprises qui durent, champions, investisseurs chanceux."
+   ],
+   "retenir": "Avant de conclure, demande-toi qui manque dans l’échantillon.",
+   "legende": "La scène où Wald fait « blinder les moteurs » n’apparaît dans aucun de ses mémos.",
+   "question": {
+    "demande": "Sur les avions rentrés, que signale une zone presque intacte ?",
+    "reponse": "Un point faible",
+    "precision": "Les avions touchés à cet endroit ne sont pas rentrés."
+   },
+   "sources": [
+    {
+     "auteur": "Bill Casselman",
+     "titre": "The Legend of Abraham Wald",
+     "editeur": "American Mathematical Society",
+     "annee": 2016,
+     "lien": "https://www.ams.org/samplings/feature-column/fc-2016-06"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "la-premiere-webcam",
+   "titre": "La première webcam surveillait une cafetière",
+   "categorie": "technologie",
+   "etiquettes": [
+    "invention",
+    "Internet"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "cafetiere",
+    "annotation": "filmée à Cambridge de 1991 à 2001"
+   },
+   "repere": {
+    "annee": 1993,
+    "mois": 11,
+    "fait": "Une cafetière de Cambridge devient la première webcam"
+   },
+   "paragraphes": [
+    "Fin 1991, au laboratoire d’informatique de Cambridge, une quinzaine de chercheurs partagent une seule cafetière, près d’une pièce qu’ils appellent la Trojan Room. Ceux qui travaillent ailleurs dans le bâtiment montent l’escalier, et trouvent souvent la cafetière vide.",
+    "Quentin Stafford-Fraser et Paul Jardetzky règlent le problème en informaticiens. Ils braquent une caméra sur la cafetière et écrivent un programme qui affiche l’image sur les écrans de l’équipe. Elle est minuscule et grise, 128 pixels de côté. Elle suffit : on voit s’il reste du café.",
+    "À ce moment-là, l’image ne quitte pas le laboratoire. Le Web existe à peine, et ses pages ne savent pas encore montrer d’images. Elles l’apprennent au début de 1993. En novembre, deux collègues, Dan Gordon et Martyn Johnson, relient la caméra au réseau mondial. La première webcam est née, et elle filme du café.",
+    "Le succès dépasse tout le monde. Vers 1996, l’image passe le million de consultations. Un journaliste s’amuse à calculer qu’elle a reçu plus de visiteurs que la chapelle de King’s College, la gloire de la ville : la cafetière serait donc la première attraction touristique de la région. Deux ans plus tard, on dépasse les deux millions.",
+    "En 2001, le laboratoire déménage et prévient que la caméra sera coupée. La nouvelle arrive à la une du Times de Londres et du Washington Post. Le 22 août, à 10 h 54, la caméra prend sa dernière image : des doigts sur l’interrupteur.",
+    "Restait la cafetière. Elle est vendue aux enchères pour payer le café du nouveau laboratoire. Un journal allemand, Spiegel Online, l’emporte pour 3 350 livres.",
+    "Rien de tout cela n’était prévu. Au départ, il s’agissait seulement de ne plus monter un escalier pour rien."
+   ],
+   "retenir": "Un petit agacement, réglé avec soin, peut devenir une invention.",
+   "question": {
+    "demande": "Que filmait la première webcam ?",
+    "reponse": "Une cafetière",
+    "precision": "À l’université de Cambridge, pour savoir à distance s’il restait du café."
+   },
+   "sources": [
+    {
+     "auteur": "Quentin Stafford-Fraser",
+     "titre": "The Story of the Trojan Room Coffee Pot, a Timeline",
+     "editeur": "Université de Cambridge",
+     "lien": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+    },
+    {
+     "auteur": "Quentin Stafford-Fraser",
+     "titre": "The Life and Times of the First Web Cam",
+     "editeur": "Communications of the ACM",
+     "annee": 2001,
+     "lien": "https://www.cl.cam.ac.uk/coffee/qsf/cacm200107.html"
+    }
+   ],
+   "verifiee": "2026-12-29",
+   "minutes": 2,
+   "publieeLe": "2026-12-30"
+  },
+  {
+   "id": "le-bug-est-plus-vieux-que-l-ordinateur",
+   "titre": "Le « bug » est plus vieux que l’ordinateur",
+   "categorie": "technologie",
+   "etiquettes": [
+    "idée reçue",
+    "mots",
+    "informatique"
+   ],
+   "figure": {
+    "gabarit": "silhouette",
+    "dessin": "papillon-de-nuit",
+    "annotation": "collé dans un cahier de Harvard en 1947"
+   },
+   "repere": {
+    "annee": 1947,
+    "fait": "À Harvard, un insecte finit scotché dans le cahier de bord"
+   },
+   "paragraphes": [
+    "En 1947, à Harvard, une équipe cherche une panne dans le Mark II, un des premiers grands calculateurs. Elle trouve un insecte dans la machine, le scotche dans le cahier de bord et écrit à côté : « premier cas réel de bug découvert ».",
+    "L’histoire est vraie, et le cahier est conservé au Smithsonian, à Washington. Mais relis la phrase. « Premier cas réel » est une plaisanterie, et elle ne fonctionne que si tout le monde connaît déjà le mot.",
+    "C’était le cas. Dans les années 1870, Thomas Edison appelait déjà « bugs » les défauts de ses inventions."
+   ],
+   "retenir": "Une belle histoire sur l’origine d’un mot mérite toujours une vérification.",
+   "legende": "On dit souvent que Grace Hopper a trouvé l’insecte. D’après le musée, le cahier n’était probablement pas le sien.",
+   "question": {
+    "demande": "Pourquoi l’insecte de 1947 n’est-il pas à l’origine du mot « bug » ?",
+    "reponse": "Le mot existait déjà",
+    "precision": "Edison parlait de « bugs » dans les années 1870. La note du cahier est un clin d’œil."
+   },
+   "sources": [
+    {
+     "auteur": "National Museum of American History",
+     "titre": "Log Book With Computer Bug",
+     "editeur": "Smithsonian Institution",
+     "court": "Smithsonian",
+     "lien": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+    }
+   ],
+   "verifiee": "2026-12-28",
+   "minutes": 1,
+   "publieeLe": "2026-12-30"
+  }
+ ]
+}
