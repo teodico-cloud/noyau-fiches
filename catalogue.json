@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T20:08:34.569Z",
+ "publieLe": "2026-12-30T22:58:01.474Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -4243,6 +4243,1739 @@
    ],
    "verifiee": "2026-12-30",
    "minutes": 1,
+   "publieeLe": "2026-12-30"
+  }
+ ],
+ "series": [
+  {
+   "id": "operation-fortitude",
+   "titre": "Opération Fortitude",
+   "accroche": "1944. Les Alliés vont débarquer en Normandie. Il faut que l’ennemi les attende ailleurs, et qu’il les attende encore après.",
+   "categorie": "strategie",
+   "episodes": [
+    {
+     "id": "ne-change-pas-ce-qu-il-croit",
+     "titre": "Ne change pas ce qu’il croit",
+     "categorie": "strategie",
+     "etiquettes": [
+      "ruse",
+      "Seconde Guerre mondiale",
+      "biais"
+     ],
+     "figure": {
+      "gabarit": "silhouette",
+      "dessin": "deux-routes",
+      "image": {
+       "description": "Une carte de la Manche : une flèche courte de Douvres à Calais, une longue du sud de l'Angleterre à la Normandie.",
+       "formes": [
+        {
+         "d": "M-2 251.2L23.7 259.6L33.9 272.4L36.0 261.8L67.2 263.9L72.6 251.2L95.0 251.2L109.9 236.3L125.5 243.7L146.5 250.1L190.6 240.6L216.4 249.0L239.5 237.4L265.9 230.0L280.2 213.0L293.7 205.6L297.8 182.3L274.8 182.3L251.0 172.7L240.8 168.5L264.6 160.0L264.6 156L-2 156Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.26
+        },
+        {
+         "d": "M94.3 257.0L111.9 246.4L126.9 254.3L112.6 266.0Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.26
+        },
+        {
+         "d": "M382 207.7L383.3 207.7L360.9 216.2L325.6 224.7L307.3 235.3L308.7 251.2L306.6 274.5L308.7 304.2L293.1 321.1L273.4 334.9L225.2 352.9L206.9 364.6L208.3 382.6L215.1 387.9L183.2 402.7L158.1 396.4L129.6 392.1L121.4 395.3L116.0 382.6L114.6 361.4L90.2 364.6L68.5 357.2L73.9 380.5L83.4 403.8L91.6 445.1L91.6 446L382 446Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.26
+        },
+        {
+         "d": "M130.9 274.5L155.4 377.7",
+         "trait": "encre",
+         "epaisseur": 8,
+         "pointille": [
+          2,
+          13
+         ]
+        },
+        {
+         "d": "M137.5 367.6L155.4 383.7L164.7 361.6",
+         "trait": "encre",
+         "epaisseur": 8
+        },
+        {
+         "d": "M286.3 208.8L322.2 228.9",
+         "trait": "papier",
+         "epaisseur": 10,
+         "apparait": [
+          0.3,
+          0.8
+         ]
+        },
+        {
+         "d": "M302.4 231.1L322.2 228.9L313.7 210.8",
+         "trait": "papier",
+         "epaisseur": 10,
+         "apparait": [
+          0.3,
+          0.8
+         ]
+        }
+       ],
+       "mots": [
+        {
+         "texte": "Angleterre",
+         "x": 70,
+         "y": 214
+        },
+        {
+         "texte": "Pas-de-Calais",
+         "x": 318,
+         "y": 284,
+         "ancre": "fin"
+        },
+        {
+         "texte": "Normandie",
+         "x": 150,
+         "y": 432
+        }
+       ],
+       "annotation": {
+        "x": 22,
+        "y": 470,
+        "largeur": 336,
+        "signe": "point"
+       },
+       "vignette": "206 178 144 206",
+       "demi": "70 176 310 217"
+      },
+      "annotation": "la route courte, celle qu’Hitler attend"
+     },
+     "repere": {
+      "annee": 1943,
+      "mois": 7,
+      "fait": "Un groupe secret prépare le mensonge qui couvrira le débarquement"
+     },
+     "paragraphes": [
+      "Début 1944, une carte suffit pour deviner la suite. Entre l’Angleterre et la France, la route la plus courte passe par le détroit du Pas-de-Calais. Hitler pense que le débarquement aura lieu là.",
+      "Il se trompe : ce sera en Normandie. Le plus simple est de le laisser se tromper.",
+      "À Londres, un petit groupe d’officiers y travaille en secret depuis juillet 1943. Les militaires connaissent la règle sous le nom de principe de Magruder : il est plus facile d’entretenir une erreur que de faire changer d’avis.",
+      "Une partie du plan s’appelle Fortitude. Elle doit faire attendre les Alliés au Pas-de-Calais, puis faire passer la Normandie pour une diversion.",
+      "Reste à savoir si le mensonge prend. À Bletchley Park, les Britanniques lisent les messages que les Allemands chiffrent avec leur machine Enigma. Ils y voient ce que l’ennemi a cru."
+     ],
+     "retenir": "Il est plus facile d’entretenir une idée fausse que d’en installer une nouvelle.",
+     "question": {
+      "demande": "Que dit le principe de Magruder ?",
+      "reponse": "Qu’entretenir une erreur est le plus facile",
+      "precision": "Faire changer l’ennemi d’avis demande bien plus d’efforts.",
+      "leurres": [
+       "Qu’un gros mensonge passe mieux qu’un petit",
+       "Que le silence trompe mieux que la parole",
+       "Qu’attaquer deux fois surprend davantage"
+      ]
+     },
+     "quiz": {
+      "demande": "Où Hitler attend-il le débarquement, début 1944 ?",
+      "reponse": "Au Pas-de-Calais",
+      "precision": "C’est là que la mer est la moins large.",
+      "leurres": [
+       "En Normandie",
+       "En Bretagne",
+       "En Provence"
+      ]
+     },
+     "autres": [
+      {
+       "demande": "Quelle machine chiffre les messages allemands que lisent les Britanniques ?",
+       "reponse": "Enigma",
+       "precision": "Les Allemands ignorent qu’elle a été cassée.",
+       "leurres": [
+        "Colossus",
+        "Purple",
+        "Univac",
+        "Telstar"
+       ]
+      },
+      {
+       "demande": "Depuis quand un groupe d’officiers prépare-t-il ce mensonge à Londres ?",
+       "reponse": "Juillet 1943",
+       "leurres": [
+        "Septembre 1939",
+        "Décembre 1940",
+        "Janvier 1942",
+        "Mai 1944"
+       ]
+      },
+      {
+       "demande": "Pour quoi la Normandie doit-elle passer aux yeux de l’ennemi ?",
+       "reponse": "Pour une diversion",
+       "leurres": [
+        "Pour un exercice",
+        "Pour un piège à sous-marins",
+        "Pour une base de repli",
+        "Pour une zone abandonnée"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "auteur": "Imperial War Museums",
+       "titre": "The lies and deceptions that made D-Day possible",
+       "editeur": "Imperial War Museums",
+       "lien": "https://www.iwm.org.uk/history/second-world-war/d-day/the-lies-and-deceptions-that-made-d-day-possible"
+      },
+      {
+       "auteur": "Paul Pattison",
+       "titre": "D-Day Deception: Operation Fortitude South",
+       "editeur": "English Heritage",
+       "lien": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/d-day-deception/"
+      }
+     ],
+     "verifiee": "2026-12-30",
+     "minutes": 1,
+     "publieeLe": "2026-12-30"
+    },
+    {
+     "id": "une-armee-sans-soldats",
+     "titre": "Une armée sans soldats",
+     "categorie": "strategie",
+     "etiquettes": [
+      "ruse",
+      "Seconde Guerre mondiale",
+      "Royaume-Uni"
+     ],
+     "figure": {
+      "gabarit": "silhouette",
+      "dessin": "char-gonflable",
+      "image": {
+       "description": "Un char gonflable, tout en rondeurs, dont le canon se dégonfle et pend.",
+       "formes": [
+        {
+         "d": "M88 356H282C312 356 326 374 326 397S312 436 282 436H88C58 436 44 420 44 397S58 356 88 356Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          96,
+          398,
+          17
+         ],
+         "plein": "fond",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          140,
+          398,
+          17
+         ],
+         "plein": "fond",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          184,
+          398,
+          17
+         ],
+         "plein": "fond",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          228,
+          398,
+          17
+         ],
+         "plein": "fond",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          272,
+          398,
+          17
+         ],
+         "plein": "fond",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          96,
+          398,
+          7
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          140,
+          398,
+          7
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          184,
+          398,
+          7
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          228,
+          398,
+          7
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "cercle": [
+          272,
+          398,
+          7
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M60 352C46 352 44 330 58 322L92 306H270C298 306 318 320 322 338C324 348 318 352 308 352Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M112 300C100 300 98 280 106 262C114 244 130 236 150 236H206C232 236 246 254 248 276C249 292 242 300 230 300Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M146 232C146 222 154 216 166 216H184C196 216 204 222 204 232Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M118 268C140 262 214 262 238 268M70 332C130 324 250 324 308 334",
+         "trait": "fond",
+         "epaisseur": 2.5,
+         "opacite": 0.55
+        },
+        {
+         "d": "M250 262C284 252 316 256 330 284C338 302 334 322 326 338",
+         "trait": "papier",
+         "epaisseur": 17,
+         "apparait": [
+          0.25,
+          0.75
+         ]
+        },
+        {
+         "cercle": [
+          325,
+          341,
+          10
+         ],
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.25,
+          0.75
+         ]
+        },
+        {
+         "d": "M46 404C24 404 18 418 20 434",
+         "trait": "encre",
+         "epaisseur": 5
+        },
+        {
+         "cercle": [
+          20,
+          437,
+          8
+         ],
+         "plein": "encre",
+         "epaisseur": 4
+        }
+       ],
+       "annotation": {
+        "x": 22,
+        "y": 470,
+        "largeur": 336
+       },
+       "lignesTitre": 2,
+       "vignette": "176 206 172 246",
+       "demi": "26 204 336 235"
+      },
+      "annotation": "un char plein d’air, à regarder de loin"
+     },
+     "repere": {
+      "annee": 1944,
+      "mois": 1,
+      "fait": "Une armée imaginaire est créée en Angleterre, face à Calais"
+     },
+     "paragraphes": [
+      "En janvier 1944, une armée s’installe au sud-est de l’Angleterre, face à Calais. Elle compterait plus d’un million d’hommes. Elle n’existe pas.",
+      "Pour la commander, les Alliés nomment George Patton : de tous les généraux américains, c’est celui que les Allemands redoutent le plus.",
+      "Il faut qu’elle se voie. À Folkestone, derrière des toiles tendues en travers des rues, on monte de fausses péniches de débarquement avec des tubes d’échafaudage, de la toile et des bidons vides. Il y en aura 255 le long de la côte. À terre, les chars sont gonflables.",
+      "Il faut aussi qu’elle s’entende. Dans les tunnels du château de Douvres, des équipes se relaient jour et nuit pour envoyer les messages de cette armée. Tout est chiffré : ceux qui les envoient ne savent pas ce qu’ils disent.",
+      "Toutes les ruses ne prennent pas. Les pilotes allemands repèrent presque tous les faux aérodromes."
+     ],
+     "retenir": "Une histoire inventée convainc quand plusieurs signes différents la confirment.",
+     "question": {
+      "demande": "Qui commande l’armée imaginaire installée face à Calais ?",
+      "reponse": "Le général Patton",
+      "precision": "De tous les généraux américains, c’est celui que les Allemands redoutent le plus.",
+      "leurres": [
+       "Le général Montgomery",
+       "Le général Eisenhower",
+       "Le général MacArthur"
+      ]
+     },
+     "quiz": {
+      "demande": "Combien de fausses péniches de débarquement sont montées ?",
+      "reponse": "255",
+      "precision": "Elles sont amarrées le long de la côte, comme des vraies.",
+      "leurres": [
+       "85",
+       "140",
+       "410"
+      ]
+     },
+     "autres": [
+      {
+       "demande": "Avec quoi monte-t-on les fausses péniches ?",
+       "reponse": "Des tubes, de la toile et des bidons vides",
+       "leurres": [
+        "Du carton et du fil de fer",
+        "De la tôle et du béton léger",
+        "Des troncs d’arbres et des bâches",
+        "De vieux bateaux de pêche"
+       ]
+      },
+      {
+       "demande": "D’où partent les faux messages de cette armée ?",
+       "reponse": "Des tunnels du château de Douvres",
+       "leurres": [
+        "D’un sous-marin dans la Manche",
+        "D’un phare de la côte écossaise",
+        "D’une ferme près de Plymouth",
+        "Des caves d’un théâtre londonien"
+       ]
+      },
+      {
+       "demande": "Quelle ruse les pilotes allemands repèrent-ils presque à chaque fois ?",
+       "reponse": "Les faux aérodromes",
+       "leurres": [
+        "Les chars gonflables",
+        "Les fausses péniches",
+        "Les faux messages radio",
+        "Les faux camps"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "auteur": "Paul Pattison",
+       "titre": "D-Day Deception: Operation Fortitude South",
+       "editeur": "English Heritage",
+       "court": "Pattison, English Heritage",
+       "lien": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/d-day-deception/"
+      },
+      {
+       "auteur": "Eisenhower Foundation",
+       "titre": "Quicksilver III, V, VI: Overview",
+       "editeur": "Eisenhower Foundation",
+       "lien": "https://www.eisenhowerfoundation.net/sites/default/files/2020-05/File%204%2C%20Quicksilver%20III%2C%20V%2C%20VI%2C%20%20Wireless%2C%20Overview.pdf"
+      },
+      {
+       "auteur": "Richard Ricklefs",
+       "titre": "Fortitude South: D-Day Deception",
+       "editeur": "Military Intelligence Professional Bulletin",
+       "annee": 1996,
+       "lien": "https://irp.fas.org/agency/army/mipb/1996-2/meeks.htm"
+      }
+     ],
+     "verifiee": "2026-12-30",
+     "minutes": 1,
+     "publieeLe": "2026-12-30"
+    },
+    {
+     "id": "l-espion-aux-vingt-sept-agents",
+     "titre": "L’espion aux vingt-sept agents",
+     "categorie": "strategie",
+     "etiquettes": [
+      "ruse",
+      "Seconde Guerre mondiale",
+      "espionnage"
+     ],
+     "figure": {
+      "gabarit": "silhouette",
+      "dessin": "vingt-sept-agents",
+      "image": {
+       "description": "Un cercle blanc relié à vingt-sept cercles vides : un seul homme, et ses agents imaginaires.",
+       "formes": [
+        {
+         "d": "M190 300L190.0 236.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190.0 236.0L168.1 175.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190.0 236.0L211.9 175.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L231.1 251.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M231.1 251.0L253.0 190.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M231.1 251.0L286.5 219.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L253.0 288.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M253.0 288.9L308.4 256.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M253.0 288.9L316.0 300.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L245.4 332.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M245.4 332.0L308.4 343.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M245.4 332.0L286.5 381.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L211.9 360.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M211.9 360.1L253.0 409.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M211.9 360.1L211.9 424.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L168.1 360.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M168.1 360.1L168.1 424.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M168.1 360.1L127.0 409.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L134.6 332.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M134.6 332.0L93.5 381.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M134.6 332.0L71.6 343.1",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L127.0 288.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M127.0 288.9L64.0 300.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M127.0 288.9L71.6 256.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M190 300L148.9 251.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M148.9 251.0L93.5 219.0",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "d": "M148.9 251.0L127.0 190.9",
+         "trait": "encre",
+         "epaisseur": 2.5,
+         "opacite": 0.6
+        },
+        {
+         "cercle": [
+          190,
+          236,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          168.1,
+          175.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          211.9,
+          175.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          231.1,
+          251,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          253,
+          190.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          286.5,
+          219,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          253,
+          288.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          308.4,
+          256.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          316,
+          300,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          245.4,
+          332,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          308.4,
+          343.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          286.5,
+          381,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          211.9,
+          360.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          253,
+          409.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          211.9,
+          424.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          168.1,
+          360.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          168.1,
+          424.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          127,
+          409.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          134.6,
+          332,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          93.5,
+          381,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          71.6,
+          343.1,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          127,
+          288.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          64,
+          300,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          71.6,
+          256.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          148.9,
+          251,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          93.5,
+          219,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          127,
+          190.9,
+          12
+         ],
+         "plein": "fond",
+         "trait": "encre",
+         "epaisseur": 3.5
+        },
+        {
+         "cercle": [
+          190,
+          300,
+          24
+         ],
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.3,
+          0.8
+         ]
+        }
+       ],
+       "annotation": {
+        "x": 22,
+        "y": 470,
+        "largeur": 336,
+        "signe": "point"
+       },
+       "lignesTitre": 2,
+       "vignette": "106 180 168 240",
+       "demi": "44 196 292 204"
+      },
+      "annotation": "le seul qui existe"
+     },
+     "repere": {
+      "annee": 1942,
+      "mois": 4,
+      "fait": "Juan Pujol, dit Garbo, commence à travailler pour le MI5"
+     },
+     "paragraphes": [
+      "En 1941, l’Espagnol Juan Pujol se propose aux services allemands et leur envoie des rapports sur l’Angleterre. Il les écrit à Lisbonne, avec un guide touristique et les livres d’une bibliothèque. D’où quelques perles : à Glasgow, assure-t-il, des hommes feraient n’importe quoi pour un litre de vin.",
+      "En avril 1942, il rejoint Londres. Il travaille désormais pour le MI5, le contre-espionnage britannique, sous le nom de Garbo.",
+      "Avec son officier, Tomás Harris, il s’invente des informateurs : un Vénézuélien à Glasgow, un sergent américain trop bavard, un nationaliste gallois. En 1944, ils sont vingt-sept, chacun avec sa vie et son caractère. Aucun n’existe.",
+      "À eux deux, ils écrivent 315 lettres d’environ deux mille mots. Puis viennent plus de cinq cents messages radio échangés avec l’ennemi, entre janvier 1944 et le débarquement.",
+      "En juillet, les Allemands décorent Garbo de la croix de fer. En décembre, les Britanniques le décorent à leur tour."
+     ],
+     "retenir": "Dix témoins qui ont la même source ne font qu’un seul témoin.",
+     "question": {
+      "demande": "Qui sont les vingt-sept agents de Garbo ?",
+      "reponse": "Des personnages inventés",
+      "precision": "Garbo et son officier leur ont écrit une vie et un caractère.",
+      "leurres": [
+       "Des prisonniers retournés",
+       "Des marins espagnols",
+       "Des résistants français"
+      ]
+     },
+     "quiz": {
+      "demande": "D’où Juan Pujol écrit-il ses premiers rapports sur l’Angleterre ?",
+      "reponse": "De Lisbonne",
+      "leurres": [
+       "De Londres",
+       "De Dublin",
+       "De Gibraltar"
+      ]
+     },
+     "autres": [
+      {
+       "demande": "Sur quoi s’appuie Pujol, au début, pour décrire l’Angleterre ?",
+       "reponse": "Un guide touristique",
+       "precision": "Et les livres d’une bibliothèque de Lisbonne.",
+       "leurres": [
+        "Des photos aériennes",
+        "Les lettres d’un cousin",
+        "Des récits de marins",
+        "Un carnet volé"
+       ]
+      },
+      {
+       "demande": "Que raconte-t-il, à tort, sur des hommes de Glasgow ?",
+       "reponse": "Qu’ils feraient tout pour un litre de vin",
+       "leurres": [
+        "Qu’ils parleraient tous le gallois",
+        "Qu’ils travailleraient le dimanche",
+        "Qu’ils dormiraient tout l’après-midi",
+        "Qu’ils paieraient encore en or"
+       ]
+      },
+      {
+       "demande": "Qui décore Garbo en 1944 ?",
+       "reponse": "Les deux camps",
+       "precision": "Les Allemands en juillet, les Britanniques en décembre.",
+       "leurres": [
+        "Les Allemands seuls",
+        "Les Britanniques seuls",
+        "Les Américains",
+        "Les Espagnols"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "auteur": "MI5",
+       "titre": "Agent GARBO",
+       "editeur": "MI5",
+       "lien": "https://www.mi5.gov.uk/agent-garbo"
+      },
+      {
+       "auteur": "Imperial War Museums",
+       "titre": "The lies and deceptions that made D-Day possible",
+       "editeur": "Imperial War Museums",
+       "lien": "https://www.iwm.org.uk/history/second-world-war/d-day/the-lies-and-deceptions-that-made-d-day-possible"
+      }
+     ],
+     "verifiee": "2026-12-30",
+     "minutes": 1,
+     "publieeLe": "2026-12-30"
+    },
+    {
+     "id": "des-parachutistes-en-toile-de-jute",
+     "titre": "Des parachutistes en toile de jute",
+     "categorie": "strategie",
+     "etiquettes": [
+      "ruse",
+      "Seconde Guerre mondiale",
+      "Normandie"
+     ],
+     "figure": {
+      "gabarit": "silhouette",
+      "dessin": "parachutistes-de-toile",
+      "image": {
+       "description": "Un mannequin de toile blanche, bras écartés, pend sous un parachute. Deux autres descendent plus loin.",
+       "formes": [
+        {
+         "d": "M24.8 262.0C24.8 226.7 107.2 226.7 107.2 262.0C100.4 255.7 87.0 255.7 79.9 262.0C72.7 255.7 59.3 255.7 52.1 262.0C45.0 255.7 31.6 255.7 24.8 262.0Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.5
+        },
+        {
+         "d": "M25.3 261.6L62.2 303.2M52.1 261.6L64.3 303.2M79.9 261.6L67.7 303.2M106.7 261.6L69.8 303.2",
+         "trait": "encre",
+         "epaisseur": 1.5,
+         "opacite": 0.5
+        },
+        {
+         "d": "M61.8 302.3C61.8 296.9 70.2 296.9 70.2 302.3C70.2 304.8 69.4 306.5 68.1 307.4H83.6C87.0 307.4 87.0 313.7 83.6 313.7H72.3L73.1 325.0L74.8 340.1C74.8 343.5 68.5 343.9 68.1 340.5L66.0 328.4L63.9 340.5C63.5 343.9 57.2 343.5 57.2 340.1L58.9 325.0L59.7 313.7H48.4C45.0 313.7 45.0 307.4 48.4 307.4H63.9C62.6 306.5 61.8 304.8 61.8 302.3Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.5
+        },
+        {
+         "d": "M296.7 300.0C296.7 271.4 363.3 271.4 363.3 300.0C357.9 294.9 347.0 294.9 341.2 300.0C335.4 294.9 324.6 294.9 318.8 300.0C313.0 294.9 302.1 294.9 296.7 300.0Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.5
+        },
+        {
+         "d": "M297.0 299.7L326.9 333.3M318.8 299.7L328.6 333.3M341.2 299.7L331.4 333.3M363.0 299.7L333.1 333.3",
+         "trait": "encre",
+         "epaisseur": 1.5,
+         "opacite": 0.5
+        },
+        {
+         "d": "M326.6 332.6C326.6 328.2 333.4 328.2 333.4 332.6C333.4 334.7 332.7 336.0 331.7 336.7H344.3C347.0 336.7 347.0 341.8 344.3 341.8H335.1L335.8 351.0L337.1 363.2C337.1 366.0 332.0 366.3 331.7 363.6L330.0 353.7L328.3 363.6C328.0 366.3 322.9 366.0 322.9 363.2L324.2 351.0L324.9 341.8H315.7C313.0 341.8 313.0 336.7 315.7 336.7H328.3C327.3 336.0 326.6 334.7 326.6 332.6Z",
+         "plein": "encre",
+         "epaisseur": 4,
+         "opacite": 0.5
+        },
+        {
+         "d": "M93.1 240.0C93.1 151.8 298.9 151.8 298.9 240.0C282.1 224.2 248.5 224.2 230.7 240.0C212.8 224.2 179.2 224.2 161.3 240.0C143.5 224.2 109.9 224.2 93.1 240.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M94.1 238.9L186.6 342.9M161.3 238.9L191.8 342.9M230.7 238.9L200.2 342.9M297.9 238.9L205.4 342.9",
+         "trait": "encre",
+         "epaisseur": 2.7
+        },
+        {
+         "d": "M185.5 340.8C185.5 327.1 206.5 327.1 206.5 340.8C206.5 347.1 204.4 351.3 201.2 353.4H240.1C248.5 353.4 248.5 369.1 240.1 369.1H211.8L213.8 397.5L218.1 435.3C218.1 443.7 202.3 444.8 201.2 436.4L196.0 405.9L190.8 436.4C189.7 444.8 173.9 443.7 173.9 435.3L178.2 397.5L180.2 369.1H151.9C143.5 369.1 143.5 353.4 151.9 353.4H190.8C187.6 351.3 185.5 347.1 185.5 340.8Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.3,
+          0.8
+         ]
+        }
+       ],
+       "annotation": {
+        "x": 22,
+        "y": 470,
+        "largeur": 336,
+        "signe": "point"
+       },
+       "lignesTitre": 2,
+       "vignette": "110 176 176 252",
+       "demi": "22 196 348 240"
+      },
+      "annotation": "un sac de toile, plus petit qu’un homme"
+     },
+     "repere": {
+      "annee": 1944,
+      "mois": 6,
+      "jour": 6,
+      "fait": "Des mannequins parachutés en Normandie attirent une brigade allemande"
+     },
+     "paragraphes": [
+      "Dans la nuit du 5 au 6 juin 1944, quarante bombardiers britanniques larguent des parachutistes sur la Normandie. Vus de loin, ce sont des hommes. De près, c’est de la toile de jute, de la corde et des œillets de laiton, en plus petit.",
+      "Les Britanniques les surnomment Rupert. Ils sont quatre ou cinq cents, selon les sources, lâchés en quatre endroits pour éloigner l’ennemi des vrais objectifs. Douze vrais parachutistes des SAS sautent avec eux, pour ajouter les bruits du combat.",
+      "La même nuit, d’autres avions lâchent des bandes d’aluminium au-dessus de la Manche. Sur les radars allemands, elles dessinent deux flottes qui avancent à huit nœuds, comme si elles visaient Boulogne et Fécamp. Elles n’existent pas non plus.",
+      "L’armée allemande envoie une brigade chercher les parachutistes dans les terres. La vraie bataille commence sur les plages."
+     ],
+     "retenir": "Pour cacher quelque chose, montre autre chose.",
+     "legende": "Certains de ces mannequins auraient explosé en touchant le sol. L’Imperial War Museum le donne comme une hypothèse.",
+     "question": {
+      "demande": "De quoi sont faits les mannequins largués sur la Normandie ?",
+      "reponse": "De toile de jute",
+      "precision": "Avec de la corde et des œillets de laiton. Ils sont plus petits qu’un homme.",
+      "leurres": [
+       "De bois et de carton",
+       "De caoutchouc gonflé",
+       "De métal et de cuir"
+      ]
+     },
+     "quiz": {
+      "demande": "Combien de vrais parachutistes sautent avec les mannequins ?",
+      "reponse": "Douze",
+      "precision": "Des SAS britanniques, chargés d’ajouter les bruits du combat.",
+      "leurres": [
+       "Quatre",
+       "Trente",
+       "Soixante"
+      ]
+     },
+     "autres": [
+      {
+       "demande": "Qu’est-ce qui dessine deux fausses flottes sur les radars allemands ?",
+       "reponse": "Des bandes d’aluminium",
+       "precision": "Des avions les lâchent au-dessus de la Manche.",
+       "leurres": [
+        "Des fusées éclairantes",
+        "Des filets d’acier",
+        "Des rideaux de fumée",
+        "Des mines flottantes"
+       ]
+      },
+      {
+       "demande": "À quelle vitesse avancent les flottes fantômes ?",
+       "reponse": "Huit nœuds",
+       "leurres": [
+        "Deux nœuds",
+        "Quinze nœuds",
+        "Vingt-deux nœuds",
+        "Trente nœuds"
+       ]
+      },
+      {
+       "demande": "Que fait l’armée allemande face aux faux parachutistes ?",
+       "reponse": "Elle envoie une brigade les chercher",
+       "leurres": [
+        "Elle évacue les plages",
+        "Elle attend le lever du jour",
+        "Elle bombarde les champs",
+        "Elle demande une trêve"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "auteur": "Airborne Museum",
+       "titre": "Night of the 5 to 6 June 1944",
+       "editeur": "Airborne Museum, Sainte-Mère-Église",
+       "lien": "https://airborne-museum.org/en/fiche-timeline/night-of-the-5-to-6-june-1944/"
+      },
+      {
+       "auteur": "Imperial War Museums",
+       "titre": "The lies and deceptions that made D-Day possible",
+       "editeur": "Imperial War Museums",
+       "lien": "https://www.iwm.org.uk/history/second-world-war/d-day/the-lies-and-deceptions-that-made-d-day-possible"
+      }
+     ],
+     "verifiee": "2026-12-30",
+     "minutes": 1,
+     "publieeLe": "2026-12-30"
+    },
+    {
+     "id": "ils-attendent-encore-le-vrai-debarquement",
+     "titre": "Ils attendent encore le vrai débarquement",
+     "categorie": "strategie",
+     "etiquettes": [
+      "ruse",
+      "Seconde Guerre mondiale",
+      "biais"
+     ],
+     "figure": {
+      "gabarit": "silhouette",
+      "dessin": "cinquante-deux-jours",
+      "image": {
+       "description": "Cinquante-deux cases, une par jour : quatorze prévues, puis trente-huit de plus en blanc.",
+       "formes": [
+        {
+         "d": "M25.0 194.0H45.0Q48.0 194.0 48.0 197.0V217.0Q48.0 220.0 45.0 220.0H25.0Q22.0 220.0 22.0 217.0V197.0Q22.0 194.0 25.0 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M56.5 194.0H76.5Q79.5 194.0 79.5 197.0V217.0Q79.5 220.0 76.5 220.0H56.5Q53.5 220.0 53.5 217.0V197.0Q53.5 194.0 56.5 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M88.0 194.0H108.0Q111.0 194.0 111.0 197.0V217.0Q111.0 220.0 108.0 220.0H88.0Q85.0 220.0 85.0 217.0V197.0Q85.0 194.0 88.0 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M119.5 194.0H139.5Q142.5 194.0 142.5 197.0V217.0Q142.5 220.0 139.5 220.0H119.5Q116.5 220.0 116.5 217.0V197.0Q116.5 194.0 119.5 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M151.0 194.0H171.0Q174.0 194.0 174.0 197.0V217.0Q174.0 220.0 171.0 220.0H151.0Q148.0 220.0 148.0 217.0V197.0Q148.0 194.0 151.0 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M182.5 194.0H202.5Q205.5 194.0 205.5 197.0V217.0Q205.5 220.0 202.5 220.0H182.5Q179.5 220.0 179.5 217.0V197.0Q179.5 194.0 182.5 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M214.0 194.0H234.0Q237.0 194.0 237.0 197.0V217.0Q237.0 220.0 234.0 220.0H214.0Q211.0 220.0 211.0 217.0V197.0Q211.0 194.0 214.0 194.0Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M25.0 225.5H45.0Q48.0 225.5 48.0 228.5V248.5Q48.0 251.5 45.0 251.5H25.0Q22.0 251.5 22.0 248.5V228.5Q22.0 225.5 25.0 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M56.5 225.5H76.5Q79.5 225.5 79.5 228.5V248.5Q79.5 251.5 76.5 251.5H56.5Q53.5 251.5 53.5 248.5V228.5Q53.5 225.5 56.5 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M88.0 225.5H108.0Q111.0 225.5 111.0 228.5V248.5Q111.0 251.5 108.0 251.5H88.0Q85.0 251.5 85.0 248.5V228.5Q85.0 225.5 88.0 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M119.5 225.5H139.5Q142.5 225.5 142.5 228.5V248.5Q142.5 251.5 139.5 251.5H119.5Q116.5 251.5 116.5 248.5V228.5Q116.5 225.5 119.5 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M151.0 225.5H171.0Q174.0 225.5 174.0 228.5V248.5Q174.0 251.5 171.0 251.5H151.0Q148.0 251.5 148.0 248.5V228.5Q148.0 225.5 151.0 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M182.5 225.5H202.5Q205.5 225.5 205.5 228.5V248.5Q205.5 251.5 202.5 251.5H182.5Q179.5 251.5 179.5 248.5V228.5Q179.5 225.5 182.5 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M214.0 225.5H234.0Q237.0 225.5 237.0 228.5V248.5Q237.0 251.5 234.0 251.5H214.0Q211.0 251.5 211.0 248.5V228.5Q211.0 225.5 214.0 225.5Z",
+         "plein": "encre",
+         "epaisseur": 4
+        },
+        {
+         "d": "M25.0 257.0H45.0Q48.0 257.0 48.0 260.0V280.0Q48.0 283.0 45.0 283.0H25.0Q22.0 283.0 22.0 280.0V260.0Q22.0 257.0 25.0 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.15,
+          0.35
+         ]
+        },
+        {
+         "d": "M56.5 257.0H76.5Q79.5 257.0 79.5 260.0V280.0Q79.5 283.0 76.5 283.0H56.5Q53.5 283.0 53.5 280.0V260.0Q53.5 257.0 56.5 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.17,
+          0.37
+         ]
+        },
+        {
+         "d": "M88.0 257.0H108.0Q111.0 257.0 111.0 260.0V280.0Q111.0 283.0 108.0 283.0H88.0Q85.0 283.0 85.0 280.0V260.0Q85.0 257.0 88.0 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.18,
+          0.38
+         ]
+        },
+        {
+         "d": "M119.5 257.0H139.5Q142.5 257.0 142.5 260.0V280.0Q142.5 283.0 139.5 283.0H119.5Q116.5 283.0 116.5 280.0V260.0Q116.5 257.0 119.5 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.2,
+          0.4
+         ]
+        },
+        {
+         "d": "M151.0 257.0H171.0Q174.0 257.0 174.0 260.0V280.0Q174.0 283.0 171.0 283.0H151.0Q148.0 283.0 148.0 280.0V260.0Q148.0 257.0 151.0 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.21,
+          0.41
+         ]
+        },
+        {
+         "d": "M182.5 257.0H202.5Q205.5 257.0 205.5 260.0V280.0Q205.5 283.0 202.5 283.0H182.5Q179.5 283.0 179.5 280.0V260.0Q179.5 257.0 182.5 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.23,
+          0.43
+         ]
+        },
+        {
+         "d": "M214.0 257.0H234.0Q237.0 257.0 237.0 260.0V280.0Q237.0 283.0 234.0 283.0H214.0Q211.0 283.0 211.0 280.0V260.0Q211.0 257.0 214.0 257.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.24,
+          0.44
+         ]
+        },
+        {
+         "d": "M25.0 288.5H45.0Q48.0 288.5 48.0 291.5V311.5Q48.0 314.5 45.0 314.5H25.0Q22.0 314.5 22.0 311.5V291.5Q22.0 288.5 25.0 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.26,
+          0.46
+         ]
+        },
+        {
+         "d": "M56.5 288.5H76.5Q79.5 288.5 79.5 291.5V311.5Q79.5 314.5 76.5 314.5H56.5Q53.5 314.5 53.5 311.5V291.5Q53.5 288.5 56.5 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.28,
+          0.48
+         ]
+        },
+        {
+         "d": "M88.0 288.5H108.0Q111.0 288.5 111.0 291.5V311.5Q111.0 314.5 108.0 314.5H88.0Q85.0 314.5 85.0 311.5V291.5Q85.0 288.5 88.0 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.29,
+          0.49
+         ]
+        },
+        {
+         "d": "M119.5 288.5H139.5Q142.5 288.5 142.5 291.5V311.5Q142.5 314.5 139.5 314.5H119.5Q116.5 314.5 116.5 311.5V291.5Q116.5 288.5 119.5 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.31,
+          0.51
+         ]
+        },
+        {
+         "d": "M151.0 288.5H171.0Q174.0 288.5 174.0 291.5V311.5Q174.0 314.5 171.0 314.5H151.0Q148.0 314.5 148.0 311.5V291.5Q148.0 288.5 151.0 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.32,
+          0.52
+         ]
+        },
+        {
+         "d": "M182.5 288.5H202.5Q205.5 288.5 205.5 291.5V311.5Q205.5 314.5 202.5 314.5H182.5Q179.5 314.5 179.5 311.5V291.5Q179.5 288.5 182.5 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.34,
+          0.54
+         ]
+        },
+        {
+         "d": "M214.0 288.5H234.0Q237.0 288.5 237.0 291.5V311.5Q237.0 314.5 234.0 314.5H214.0Q211.0 314.5 211.0 311.5V291.5Q211.0 288.5 214.0 288.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.36,
+          0.56
+         ]
+        },
+        {
+         "d": "M25.0 320.0H45.0Q48.0 320.0 48.0 323.0V343.0Q48.0 346.0 45.0 346.0H25.0Q22.0 346.0 22.0 343.0V323.0Q22.0 320.0 25.0 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.37,
+          0.57
+         ]
+        },
+        {
+         "d": "M56.5 320.0H76.5Q79.5 320.0 79.5 323.0V343.0Q79.5 346.0 76.5 346.0H56.5Q53.5 346.0 53.5 343.0V323.0Q53.5 320.0 56.5 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.39,
+          0.59
+         ]
+        },
+        {
+         "d": "M88.0 320.0H108.0Q111.0 320.0 111.0 323.0V343.0Q111.0 346.0 108.0 346.0H88.0Q85.0 346.0 85.0 343.0V323.0Q85.0 320.0 88.0 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.4,
+          0.6
+         ]
+        },
+        {
+         "d": "M119.5 320.0H139.5Q142.5 320.0 142.5 323.0V343.0Q142.5 346.0 139.5 346.0H119.5Q116.5 346.0 116.5 343.0V323.0Q116.5 320.0 119.5 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.42,
+          0.62
+         ]
+        },
+        {
+         "d": "M151.0 320.0H171.0Q174.0 320.0 174.0 323.0V343.0Q174.0 346.0 171.0 346.0H151.0Q148.0 346.0 148.0 343.0V323.0Q148.0 320.0 151.0 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.43,
+          0.63
+         ]
+        },
+        {
+         "d": "M182.5 320.0H202.5Q205.5 320.0 205.5 323.0V343.0Q205.5 346.0 202.5 346.0H182.5Q179.5 346.0 179.5 343.0V323.0Q179.5 320.0 182.5 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.45,
+          0.65
+         ]
+        },
+        {
+         "d": "M214.0 320.0H234.0Q237.0 320.0 237.0 323.0V343.0Q237.0 346.0 234.0 346.0H214.0Q211.0 346.0 211.0 343.0V323.0Q211.0 320.0 214.0 320.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.47,
+          0.67
+         ]
+        },
+        {
+         "d": "M25.0 351.5H45.0Q48.0 351.5 48.0 354.5V374.5Q48.0 377.5 45.0 377.5H25.0Q22.0 377.5 22.0 374.5V354.5Q22.0 351.5 25.0 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.48,
+          0.68
+         ]
+        },
+        {
+         "d": "M56.5 351.5H76.5Q79.5 351.5 79.5 354.5V374.5Q79.5 377.5 76.5 377.5H56.5Q53.5 377.5 53.5 374.5V354.5Q53.5 351.5 56.5 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.5,
+          0.7
+         ]
+        },
+        {
+         "d": "M88.0 351.5H108.0Q111.0 351.5 111.0 354.5V374.5Q111.0 377.5 108.0 377.5H88.0Q85.0 377.5 85.0 374.5V354.5Q85.0 351.5 88.0 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.51,
+          0.71
+         ]
+        },
+        {
+         "d": "M119.5 351.5H139.5Q142.5 351.5 142.5 354.5V374.5Q142.5 377.5 139.5 377.5H119.5Q116.5 377.5 116.5 374.5V354.5Q116.5 351.5 119.5 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.53,
+          0.73
+         ]
+        },
+        {
+         "d": "M151.0 351.5H171.0Q174.0 351.5 174.0 354.5V374.5Q174.0 377.5 171.0 377.5H151.0Q148.0 377.5 148.0 374.5V354.5Q148.0 351.5 151.0 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.54,
+          0.74
+         ]
+        },
+        {
+         "d": "M182.5 351.5H202.5Q205.5 351.5 205.5 354.5V374.5Q205.5 377.5 202.5 377.5H182.5Q179.5 377.5 179.5 374.5V354.5Q179.5 351.5 182.5 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.56,
+          0.76
+         ]
+        },
+        {
+         "d": "M214.0 351.5H234.0Q237.0 351.5 237.0 354.5V374.5Q237.0 377.5 234.0 377.5H214.0Q211.0 377.5 211.0 374.5V354.5Q211.0 351.5 214.0 351.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.58,
+          0.78
+         ]
+        },
+        {
+         "d": "M25.0 383.0H45.0Q48.0 383.0 48.0 386.0V406.0Q48.0 409.0 45.0 409.0H25.0Q22.0 409.0 22.0 406.0V386.0Q22.0 383.0 25.0 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.59,
+          0.79
+         ]
+        },
+        {
+         "d": "M56.5 383.0H76.5Q79.5 383.0 79.5 386.0V406.0Q79.5 409.0 76.5 409.0H56.5Q53.5 409.0 53.5 406.0V386.0Q53.5 383.0 56.5 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.61,
+          0.81
+         ]
+        },
+        {
+         "d": "M88.0 383.0H108.0Q111.0 383.0 111.0 386.0V406.0Q111.0 409.0 108.0 409.0H88.0Q85.0 409.0 85.0 406.0V386.0Q85.0 383.0 88.0 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.62,
+          0.82
+         ]
+        },
+        {
+         "d": "M119.5 383.0H139.5Q142.5 383.0 142.5 386.0V406.0Q142.5 409.0 139.5 409.0H119.5Q116.5 409.0 116.5 406.0V386.0Q116.5 383.0 119.5 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.64,
+          0.84
+         ]
+        },
+        {
+         "d": "M151.0 383.0H171.0Q174.0 383.0 174.0 386.0V406.0Q174.0 409.0 171.0 409.0H151.0Q148.0 409.0 148.0 406.0V386.0Q148.0 383.0 151.0 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.66,
+          0.86
+         ]
+        },
+        {
+         "d": "M182.5 383.0H202.5Q205.5 383.0 205.5 386.0V406.0Q205.5 409.0 202.5 409.0H182.5Q179.5 409.0 179.5 406.0V386.0Q179.5 383.0 182.5 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.67,
+          0.87
+         ]
+        },
+        {
+         "d": "M214.0 383.0H234.0Q237.0 383.0 237.0 386.0V406.0Q237.0 409.0 234.0 409.0H214.0Q211.0 409.0 211.0 406.0V386.0Q211.0 383.0 214.0 383.0Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.69,
+          0.89
+         ]
+        },
+        {
+         "d": "M25.0 414.5H45.0Q48.0 414.5 48.0 417.5V437.5Q48.0 440.5 45.0 440.5H25.0Q22.0 440.5 22.0 437.5V417.5Q22.0 414.5 25.0 414.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.7,
+          0.9
+         ]
+        },
+        {
+         "d": "M56.5 414.5H76.5Q79.5 414.5 79.5 417.5V437.5Q79.5 440.5 76.5 440.5H56.5Q53.5 440.5 53.5 437.5V417.5Q53.5 414.5 56.5 414.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.72,
+          0.92
+         ]
+        },
+        {
+         "d": "M88.0 414.5H108.0Q111.0 414.5 111.0 417.5V437.5Q111.0 440.5 108.0 440.5H88.0Q85.0 440.5 85.0 437.5V417.5Q85.0 414.5 88.0 414.5Z",
+         "plein": "papier",
+         "epaisseur": 4,
+         "apparait": [
+          0.73,
+          0.93
+         ]
+        }
+       ],
+       "mots": [
+        {
+         "texte": "14 prévus",
+         "x": 252,
+         "y": 229.5
+        },
+        {
+         "texte": "38 de plus",
+         "x": 252,
+         "y": 338
+        },
+        {
+         "texte": "28 juillet",
+         "x": 124.5,
+         "y": 433.5
+        }
+       ],
+       "annotation": {
+        "x": 22,
+        "y": 470,
+        "largeur": 336,
+        "signe": "carre"
+       },
+       "vignette": "16 186 152 217",
+       "demi": "10 188 330 231"
+      },
+      "annotation": "les jours gagnés en plus"
+     },
+     "repere": {
+      "annee": 1944,
+      "mois": 6,
+      "jour": 9,
+      "fait": "Un message de Garbo fait passer la Normandie pour une diversion"
+     },
+     "paragraphes": [
+      "Le 6 juin 1944, les Alliés sont en Normandie. Le mensonge pourrait s’arrêter là. Il continue.",
+      "Le 9 juin, Garbo prévient les Allemands : l’armée de Patton n’a pas quitté l’Angleterre. La Normandie n’est donc qu’une diversion, et le vrai débarquement viendra au Pas-de-Calais.",
+      "Une armée qui n’existe pas ne risque pas de bouger.",
+      "Rommel voudrait envoyer en Normandie les troupes qui gardent le Pas-de-Calais. Le maréchal von Rundstedt refuse. En juillet et en août, dix-neuf divisions d’infanterie et deux divisions blindées y attendent encore.",
+      "Les Alliés espéraient gagner quatorze jours. La 15e armée allemande n’a le droit de partir que le 28 juillet, et en partie seulement. Ce que cela a pesé dans la victoire, personne ne sait le chiffrer."
+     ],
+     "retenir": "Quand on tient à une idée, même ce qui la contredit semble la confirmer.",
+     "question": {
+      "demande": "Comment Garbo explique-t-il aux Allemands le débarquement du 6 juin ?",
+      "reponse": "C’est une diversion",
+      "precision": "Le vrai, dit-il, viendra au Pas-de-Calais.",
+      "leurres": [
+       "C’est un exercice raté",
+       "C’est une erreur de route",
+       "C’est un coup de bluff"
+      ]
+     },
+     "quiz": {
+      "demande": "Combien de jours les Alliés espéraient-ils gagner après le débarquement ?",
+      "reponse": "Quatorze",
+      "precision": "La 15e armée allemande n’est partie, en partie seulement, que le 28 juillet.",
+      "leurres": [
+       "Trois",
+       "Trente",
+       "Soixante"
+      ]
+     },
+     "autres": [
+      {
+       "demande": "Quelle preuve Garbo donne-t-il aux Allemands le 9 juin ?",
+       "reponse": "L’armée de Patton n’a pas bougé",
+       "precision": "Elle n’existe pas. Elle ne risquait pas de partir.",
+       "leurres": [
+        "Les ports anglais se sont vidés",
+        "La flotte est partie en Norvège",
+        "Les avions alliés ne volent plus",
+        "Les péniches ont fait demi-tour"
+       ]
+      },
+      {
+       "demande": "Quel maréchal refuse d’envoyer ces troupes en Normandie ?",
+       "reponse": "Von Rundstedt",
+       "leurres": [
+        "Rommel",
+        "Paulus",
+        "Kesselring",
+        "Von Manstein"
+       ]
+      },
+      {
+       "demande": "Combien de divisions d’infanterie attendent encore au Pas-de-Calais en juillet ?",
+       "reponse": "Dix-neuf",
+       "leurres": [
+        "Quatre",
+        "Onze",
+        "Trente",
+        "Quarante"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "auteur": "MI5",
+       "titre": "Agent GARBO",
+       "editeur": "MI5",
+       "lien": "https://www.mi5.gov.uk/agent-garbo"
+      },
+      {
+       "auteur": "Richard Ricklefs",
+       "titre": "Fortitude South: D-Day Deception",
+       "editeur": "Military Intelligence Professional Bulletin",
+       "annee": 1996,
+       "lien": "https://irp.fas.org/agency/army/mipb/1996-2/meeks.htm"
+      },
+      {
+       "auteur": "Imperial War Museums",
+       "titre": "The lies and deceptions that made D-Day possible",
+       "editeur": "Imperial War Museums",
+       "lien": "https://www.iwm.org.uk/history/second-world-war/d-day/the-lies-and-deceptions-that-made-d-day-possible"
+      }
+     ],
+     "verifiee": "2026-12-30",
+     "minutes": 1,
+     "publieeLe": "2026-12-30"
+    }
+   ],
    "publieeLe": "2026-12-30"
   }
  ]
