@@ -1,6 +1,6 @@
 {
  "format": 1,
- "publieLe": "2026-12-30T22:58:01.474Z",
+ "publieLe": "2026-12-31T00:29:52.439Z",
  "fiches": [
   {
    "id": "ce-qu-on-a-paye-nous-retient",
@@ -284,7 +284,7 @@
      ]
     },
     {
-     "demande": "Un jour, il n’y a plus rien dans les greniers. Que donne-t-on aux grévistes ?",
+     "demande": "On dit aux artisans de Ramsès III, en grève, que les greniers sont vides. Que leur donne-t-on ?",
      "reponse": "Une demi-ration",
      "leurres": [
       "Un jour de repos",
@@ -1130,7 +1130,7 @@
      ]
     },
     {
-     "demande": "Que découvrent deux psychologues dès 1924 ?",
+     "demande": "Que découvrent deux psychologues sur la mémoire, dès 1924 ?",
      "reponse": "On oublie moins en dormant",
      "precision": "Avec des syllabes apprises par cœur.",
      "leurres": [
@@ -1141,7 +1141,7 @@
      ]
     },
     {
-     "demande": "Pourquoi rester prudent avec ces études sur le sommeil et la mémoire ?",
+     "demande": "Pourquoi rester prudent avec les études sur le sommeil et la mémoire ?",
      "reponse": "Elles comptent peu d’élèves",
      "precision": "Et les listes de mots étaient courtes.",
      "leurres": [
@@ -2098,7 +2098,7 @@
      ]
     },
     {
-     "demande": "Pour qui pense que le navire a changé, qu’est-ce qui reste à expliquer ?",
+     "demande": "Pour qui pense que le navire de Thésée a changé, qu’est-ce qui reste à expliquer ?",
      "reponse": "À quelle planche il a changé",
      "leurres": [
       "Qui a payé les réparations",
@@ -2200,7 +2200,7 @@
     ]
    },
    "quiz": {
-    "demande": "Selon l’étude de 2011, que se passe-t-il quand on revient dans la première pièce ?",
+    "demande": "Selon l’étude de 2011 sur les portes, que se passe-t-il quand on revient dans la première pièce ?",
     "reponse": "La mémoire n’est pas meilleure",
     "precision": "On ne s’y souvenait pas mieux que dans la deuxième.",
     "leurres": [
@@ -2211,7 +2211,7 @@
    },
    "autres": [
     {
-     "demande": "En 2021, quel effet la porte a-t-elle sur les 29 premiers volontaires ?",
+     "demande": "Dans l’étude de 2021 sur les portes, quel effet voit-on sur les 29 premiers volontaires ?",
      "reponse": "Aucun",
      "precision": "Les pièces étaient toutes identiques.",
      "leurres": [
@@ -2426,7 +2426,7 @@
     ]
    },
    "quiz": {
-    "demande": "Dans la seconde expérience sur la mémoire, qui a le plus oublié ?",
+    "demande": "Dans l’étude de 2006 sur la relecture, qui a le plus oublié ?",
     "reponse": "Ceux qui étaient les plus sûrs d’eux",
     "precision": "C’étaient aussi ceux qui avaient le plus relu.",
     "leurres": [
@@ -2437,7 +2437,7 @@
    },
    "autres": [
     {
-     "demande": "Dans l’étude de 2006, qui retrouve le plus de texte au bout de cinq minutes ?",
+     "demande": "Dans l’étude de 2006 sur la relecture, qui retrouve le plus de texte au bout de cinq minutes ?",
      "reponse": "Ceux qui ont relu",
      "precision": "81 %, contre 75 %. Une semaine plus tard, c’est l’inverse.",
      "leurres": [
@@ -2458,7 +2458,7 @@
      ]
     },
     {
-     "demande": "Comment les étudiants de 2006 se testent-ils ?",
+     "demande": "Dans l’étude de 2006 sur la relecture, comment les étudiants se testent-ils ?",
      "reponse": "Ils écrivent ce qui leur revient",
      "precision": "La page est fermée.",
      "leurres": [
@@ -3484,7 +3484,7 @@
     ]
    },
    "quiz": {
-    "demande": "Au tout premier tour, que fait le programme qui gagne ?",
+    "demande": "Au tout premier tour, que fait le programme qui gagne les tournois d’Axelrod ?",
     "reponse": "Il coopère",
     "precision": "Ensuite, il refait ce que l’autre vient de faire.",
     "leurres": [
@@ -3755,7 +3755,7 @@
      ]
     },
     {
-     "demande": "De quelle hypothèse part Abraham Wald ?",
+     "demande": "De quelle hypothèse Abraham Wald part-il pour étudier les avions de guerre ?",
      "reponse": "Les tirs touchent à peu près partout",
      "precision": "Une zone intacte n’est donc pas une zone épargnée.",
      "leurres": [
@@ -4128,7 +4128,7 @@
      ]
     },
     {
-     "demande": "Où est conservé le cahier à l’insecte ?",
+     "demande": "Où est conservé aujourd’hui l’insecte de Harvard ?",
      "reponse": "Au Smithsonian, à Washington",
      "leurres": [
       "Au Science Museum, à Londres",
@@ -4383,7 +4383,7 @@
      },
      "autres": [
       {
-       "demande": "Quelle machine chiffre les messages allemands que lisent les Britanniques ?",
+       "demande": "En 1944, quelle machine chiffre les messages allemands que lisent les Britanniques ?",
        "reponse": "Enigma",
        "precision": "Les Allemands ignorent qu’elle a été cassée.",
        "leurres": [
@@ -4394,7 +4394,7 @@
        ]
       },
       {
-       "demande": "Depuis quand un groupe d’officiers prépare-t-il ce mensonge à Londres ?",
+       "demande": "Depuis quand prépare-t-on à Londres le mensonge qui couvrira le débarquement ?",
        "reponse": "Juillet 1943",
        "leurres": [
         "Septembre 1939",
@@ -4404,7 +4404,7 @@
        ]
       },
       {
-       "demande": "Pour quoi la Normandie doit-elle passer aux yeux de l’ennemi ?",
+       "demande": "Dans le plan Fortitude, pour quoi la Normandie doit-elle passer ?",
        "reponse": "Pour une diversion",
        "leurres": [
         "Pour un exercice",
@@ -4625,7 +4625,7 @@
      ],
      "retenir": "Une histoire inventée convainc quand plusieurs signes différents la confirment.",
      "question": {
-      "demande": "Qui commande l’armée imaginaire installée face à Calais ?",
+      "demande": "En 1944, qui commande l’armée imaginaire installée face à Calais ?",
       "reponse": "Le général Patton",
       "precision": "De tous les généraux américains, c’est celui que les Allemands redoutent le plus.",
       "leurres": [
@@ -4635,7 +4635,7 @@
       ]
      },
      "quiz": {
-      "demande": "Combien de fausses péniches de débarquement sont montées ?",
+      "demande": "Combien de fausses péniches de débarquement les Alliés montent-ils en 1944 ?",
       "reponse": "255",
       "precision": "Elles sont amarrées le long de la côte, comme des vraies.",
       "leurres": [
@@ -4646,7 +4646,7 @@
      },
      "autres": [
       {
-       "demande": "Avec quoi monte-t-on les fausses péniches ?",
+       "demande": "Avec quoi monte-t-on les fausses péniches de débarquement de 1944 ?",
        "reponse": "Des tubes, de la toile et des bidons vides",
        "leurres": [
         "Du carton et du fil de fer",
@@ -4656,7 +4656,7 @@
        ]
       },
       {
-       "demande": "D’où partent les faux messages de cette armée ?",
+       "demande": "D’où partent les faux messages de l’armée imaginaire de 1944 ?",
        "reponse": "Des tunnels du château de Douvres",
        "leurres": [
         "D’un sous-marin dans la Manche",
@@ -4666,7 +4666,7 @@
        ]
       },
       {
-       "demande": "Quelle ruse les pilotes allemands repèrent-ils presque à chaque fois ?",
+       "demande": "En 1944, quelle ruse des Alliés les pilotes allemands repèrent-ils presque à chaque fois ?",
        "reponse": "Les faux aérodromes",
        "leurres": [
         "Les chars gonflables",
@@ -5189,7 +5189,7 @@
      ],
      "retenir": "Dix témoins qui ont la même source ne font qu’un seul témoin.",
      "question": {
-      "demande": "Qui sont les vingt-sept agents de Garbo ?",
+      "demande": "Qui sont les vingt-sept agents de l’espion Garbo ?",
       "reponse": "Des personnages inventés",
       "precision": "Garbo et son officier leur ont écrit une vie et un caractère.",
       "leurres": [
@@ -5199,7 +5199,7 @@
       ]
      },
      "quiz": {
-      "demande": "D’où Juan Pujol écrit-il ses premiers rapports sur l’Angleterre ?",
+      "demande": "D’où l’espion Juan Pujol écrit-il ses premiers rapports sur l’Angleterre ?",
       "reponse": "De Lisbonne",
       "leurres": [
        "De Londres",
@@ -5209,7 +5209,7 @@
      },
      "autres": [
       {
-       "demande": "Sur quoi s’appuie Pujol, au début, pour décrire l’Angleterre ?",
+       "demande": "À ses débuts, sur quoi l’espion Juan Pujol s’appuie-t-il pour décrire l’Angleterre ?",
        "reponse": "Un guide touristique",
        "precision": "Et les livres d’une bibliothèque de Lisbonne.",
        "leurres": [
@@ -5220,7 +5220,7 @@
        ]
       },
       {
-       "demande": "Que raconte-t-il, à tort, sur des hommes de Glasgow ?",
+       "demande": "Que raconte l’espion Juan Pujol, à tort, sur des hommes de Glasgow ?",
        "reponse": "Qu’ils feraient tout pour un litre de vin",
        "leurres": [
         "Qu’ils parleraient tous le gallois",
@@ -5230,7 +5230,7 @@
        ]
       },
       {
-       "demande": "Qui décore Garbo en 1944 ?",
+       "demande": "Qui décore l’espion Garbo en 1944 ?",
        "reponse": "Les deux camps",
        "precision": "Les Allemands en juillet, les Britanniques en décembre.",
        "leurres": [
@@ -5357,7 +5357,7 @@
      "retenir": "Pour cacher quelque chose, montre autre chose.",
      "legende": "Certains de ces mannequins auraient explosé en touchant le sol. L’Imperial War Museum le donne comme une hypothèse.",
      "question": {
-      "demande": "De quoi sont faits les mannequins largués sur la Normandie ?",
+      "demande": "De quoi sont faits les mannequins largués sur la Normandie en juin 1944 ?",
       "reponse": "De toile de jute",
       "precision": "Avec de la corde et des œillets de laiton. Ils sont plus petits qu’un homme.",
       "leurres": [
@@ -5367,7 +5367,7 @@
       ]
      },
      "quiz": {
-      "demande": "Combien de vrais parachutistes sautent avec les mannequins ?",
+      "demande": "Combien de vrais parachutistes sautent avec les mannequins, en juin 1944 ?",
       "reponse": "Douze",
       "precision": "Des SAS britanniques, chargés d’ajouter les bruits du combat.",
       "leurres": [
@@ -5378,7 +5378,7 @@
      },
      "autres": [
       {
-       "demande": "Qu’est-ce qui dessine deux fausses flottes sur les radars allemands ?",
+       "demande": "La nuit du débarquement, qu’est-ce qui dessine deux fausses flottes sur les radars allemands ?",
        "reponse": "Des bandes d’aluminium",
        "precision": "Des avions les lâchent au-dessus de la Manche.",
        "leurres": [
@@ -5389,7 +5389,7 @@
        ]
       },
       {
-       "demande": "À quelle vitesse avancent les flottes fantômes ?",
+       "demande": "La nuit du débarquement, à quelle vitesse avancent les flottes fantômes ?",
        "reponse": "Huit nœuds",
        "leurres": [
         "Deux nœuds",
@@ -5399,7 +5399,7 @@
        ]
       },
       {
-       "demande": "Que fait l’armée allemande face aux faux parachutistes ?",
+       "demande": "Que fait l’armée allemande face aux faux parachutistes du 6 juin 1944 ?",
        "reponse": "Elle envoie une brigade les chercher",
        "leurres": [
         "Elle évacue les plages",
@@ -5898,7 +5898,7 @@
      ],
      "retenir": "Quand on tient à une idée, même ce qui la contredit semble la confirmer.",
      "question": {
-      "demande": "Comment Garbo explique-t-il aux Allemands le débarquement du 6 juin ?",
+      "demande": "Comment l’espion Garbo explique-t-il aux Allemands le débarquement du 6 juin ?",
       "reponse": "C’est une diversion",
       "precision": "Le vrai, dit-il, viendra au Pas-de-Calais.",
       "leurres": [
@@ -5908,7 +5908,7 @@
       ]
      },
      "quiz": {
-      "demande": "Combien de jours les Alliés espéraient-ils gagner après le débarquement ?",
+      "demande": "Grâce à l’opération Fortitude, combien de jours les Alliés espéraient-ils gagner ?",
       "reponse": "Quatorze",
       "precision": "La 15e armée allemande n’est partie, en partie seulement, que le 28 juillet.",
       "leurres": [
@@ -5919,7 +5919,7 @@
      },
      "autres": [
       {
-       "demande": "Quelle preuve Garbo donne-t-il aux Allemands le 9 juin ?",
+       "demande": "Le 9 juin 1944, sur quelle preuve l’espion Garbo s’appuie-t-il pour tromper les Allemands ?",
        "reponse": "L’armée de Patton n’a pas bougé",
        "precision": "Elle n’existe pas. Elle ne risquait pas de partir.",
        "leurres": [
@@ -5930,7 +5930,7 @@
        ]
       },
       {
-       "demande": "Quel maréchal refuse d’envoyer ces troupes en Normandie ?",
+       "demande": "En 1944, quel maréchal refuse d’envoyer en Normandie les troupes du Pas-de-Calais ?",
        "reponse": "Von Rundstedt",
        "leurres": [
         "Rommel",
@@ -5940,7 +5940,7 @@
        ]
       },
       {
-       "demande": "Combien de divisions d’infanterie attendent encore au Pas-de-Calais en juillet ?",
+       "demande": "En juillet 1944, combien de divisions d’infanterie attendent encore au Pas-de-Calais ?",
        "reponse": "Dix-neuf",
        "leurres": [
         "Quatre",
